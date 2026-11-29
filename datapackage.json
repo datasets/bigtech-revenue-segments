@@ -223,11 +223,6 @@
             "name": "headline",
             "type": "boolean",
             "description": "True for 13 series safe to quote on their own (see README)."
-          },
-          {
-            "name": "break_before",
-            "type": "boolean",
-            "description": "True if this quarter and the one before come from filings on different bases (different fiscal years' filings, with one of the two periods re-cast and the other not), so the change between them is partly a reporting change. Quarters of one fiscal year taken from the same year's filings are treated as one basis."
           }
         ],
         "primaryKey": [
@@ -370,11 +365,6 @@
             "name": "headline",
             "type": "boolean",
             "description": "True for 13 series safe to quote on their own (see README)."
-          },
-          {
-            "name": "break_before",
-            "type": "boolean",
-            "description": "True if this year and the year before come from different 10-Ks and the later one restated this year but not the previous one (a basis break)."
           }
         ],
         "primaryKey": [
