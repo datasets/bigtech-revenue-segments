@@ -5,9 +5,9 @@
 // one's revenue facts (total, by segment, by product or service) with the company's labels.
 //
 // Writes:
-//   data/revenue-quarterly.csv      one row per company, fiscal quarter and series (latest reported value)
+//   data/revenue-quarterly.csv      one row per company, fiscal quarter and series (value by the filing-vintage rules below)
 //   data/revenue-annual.csv         one row per company, fiscal year and series, from the 10-Ks
-//   data/revenue-all-reported.csv   audit: every fact from every filing used
+//   data/revenue-all-reported.csv   audit: the selected facts from every filing used
 //
 // Quarters 1-3 are reported directly in the 10-Qs. Fourth quarters are derived: the full year in a
 // 10-K minus the first nine months in the 10-Q for the third quarter of the same fiscal year, both
@@ -82,6 +82,7 @@ for (const f of filings) {
 }
 
 const rows = [];
+const conceptConflicts = [];
 for (const f of filings) {
   const [company, , fyEnd] = COMPANIES[f.ticker];
   const lab = (m) => {
@@ -89,11 +90,25 @@ for (const f of filings) {
     return own ? (own.segment === m ? own.segment_label : own.product_label) : companyLabels[f.ticker][m];
   };
   // one fact per period and breakdown: prefer the first concept in CONCEPTS, and the plain fact over the ASU 2023-07 duplicate
-  const best = new Map();
+  // Where two concepts give different values for the same breakdown they are different measures, not
+  // duplicates: Alphabet's 2017-2018 filings tag the Google segment's full revenue as `Revenues` and its
+  // "other revenues" (no product member) as RevenueFromContractWithCustomerExcludingAssessedTax on the
+  // same segment member. Then take `Revenues`, the segment's whole revenue, and record the choice.
+  const candidates = new Map();
   for (const x of factsOf[f.accession]) {
     const key = [x.period, x.start, x.end, x.segment, x.product].join("|");
-    const rank = CONCEPTS.indexOf(x.concept) * 2 + (x.consolidated === "true" ? 1 : 0);
-    if (!best.has(key) || rank < best.get(key).rank) best.set(key, { ...x, rank });
+    if (!candidates.has(key)) candidates.set(key, []);
+    candidates.get(key).push(x);
+  }
+  const best = new Map();
+  for (const [key, xs] of candidates) {
+    const plain = xs.filter((x) => x.consolidated !== "true");
+    const pool = plain.length ? plain : xs;
+    const conflict = new Set(pool.map((x) => x.value)).size > 1 && pool.some((x) => x.concept === "Revenues");
+    const rank = (x) => (conflict && x.concept === "Revenues" ? -1 : CONCEPTS.indexOf(x.concept)) * 2 + (x.consolidated === "true" ? 1 : 0);
+    const x = [...xs].sort((a, b) => rank(a) - rank(b))[0];
+    if (conflict) conceptConflicts.push(`${f.accession} ${key}: ${pool.map((y) => `${y.concept}=${y.value}`).join(", ")}; took Revenues`);
+    best.set(key, x);
   }
   for (const x of best.values()) {
     const { fy, q } = fiscal(x.end, fyEnd);
@@ -119,8 +134,7 @@ const series = {};
 for (const r of [...rows].sort((a, b) => a.filed.localeCompare(b.filed))) series[`${r.company}|${r.kind}|${r.member}`] = SERIES_NAMES[`${r.company}|${r.member}`] ?? r.label_as_reported;
 for (const r of rows) {
   r.series = series[`${r.company}|${r.kind}|${r.member}`];
-  r.is_aggregate = AGGREGATES.has(r.member) || AGGREGATES.has(`${r.member}@${r.company}`)
-    || (r.member === "nvda:DataCenterMember" && r.fiscal_year >= 2027); // from FY2027 = Hyperscale + AI Clouds, Industrial, & Enterprise
+  r.is_aggregate = AGGREGATES.has(r.member) || AGGREGATES.has(`${r.member}@${r.company}`);
   r.headline = HEADLINE.has(`${r.company}|${r.kind}|${r.member}`);
 }
 
@@ -246,6 +260,14 @@ function markBreaks(list, order) {
   }
 }
 const qnum = (a) => a.fiscal_year * 4 + +a.fiscal_quarter.slice(1);
+
+// Nvidia Data Center is an aggregate wherever its constituent market platforms (Hyperscale; AI Clouds,
+// Industrial, & Enterprise) are reported for the same period, including recast FY2026 comparatives.
+const DC_PARTS = ["nvda:HyperscaleMember", "nvda:AICloudsIndustrialEnterpriseMember"];
+for (const list of [quarterly, annual]) {
+  const have = new Set(list.filter((a) => DC_PARTS.includes(a.member)).map((a) => `${a.member}|${a.period_end ?? a.fiscal_year_end}`));
+  for (const a of list) if (a.member === "nvda:DataCenterMember" && DC_PARTS.every((m) => have.has(`${m}|${a.period_end ?? a.fiscal_year_end}`))) a.is_aggregate = true;
+}
 markBreaks(annual, (a, b) => a.fiscal_year - b.fiscal_year);
 markBreaks(quarterly, (a, b) => qnum(a) - qnum(b));
 
@@ -273,6 +295,20 @@ for (const c of Object.values(COMPANIES).map((x) => x[0])) {
   console.log(`${c}: latest quarter FY${t.fiscal_year} ${t.fiscal_quarter} (to ${t.period_end}), total revenue ${t.value}`);
 }
 
+// Sanity check: no segment or product line may exceed its company's total revenue for the same period.
+// (Catches a wrong concept or member being selected, as with Alphabet's Google segment in 2017-2018.)
+const overTotal = [];
+for (const [list, pk] of [[quarterly, (a) => `${a.company}|${a.period_start}|${a.period_end}`], [annual, (a) => `${a.company}|${a.fiscal_year_end}`]]) {
+  const totals = new Map(list.filter((a) => a.kind === "total").map((a) => [pk(a), a.value]));
+  for (const a of list) {
+    const t = totals.get(pk(a));
+    if (a.kind !== "total" && t !== undefined && a.value > t) overTotal.push(`${a.company} ${a.kind} ${a.series} FY${a.fiscal_year} ${a.fiscal_quarter ?? "FY"}: ${a.value} > total ${t}`);
+  }
+}
+if (overTotal.length) { console.error(`FAIL: ${overTotal.length} rows exceed their company's total revenue:\n  ` + overTotal.join("\n  ")); process.exit(1); }
+console.log(`checked: no segment or product row exceeds its company's total revenue for the period`);
+if (conceptConflicts.length) console.log(`concept conflicts resolved to Revenues: ${conceptConflicts.length}`);
+
 // ---- write
 mkdirSync(OUT, { recursive: true });
 const strip = (list) => list.map(({ _rs, ...r }) => r);
@@ -289,4 +325,4 @@ writeFileSync(join(OUT, "revenue-all-reported.csv"), toCsv(audit.map((r) => ({ .
 console.log(`${filings.length} filings, ${rows.length} reported facts; ${annual.length} annual rows (${annual.filter((a) => a.break_before).length} basis breaks); ${quarterly.length} quarterly rows (${quarterly.filter((q) => q.derived).length} derived Q4, checked against ${directOk} tagged directly, ${directOff} differ; ${quarterly.filter((q) => q.break_before).length} basis breaks)`);
 console.log(`four quarters vs the 10-K year used: ${sumOk} match, ${sumOff} differ; vs the latest annual figure: ${latestOff} differ (later re-casts)`);
 console.log(`fourth-quarter pairs not used (different bases): ${rejected.length}`);
-if (process.argv.includes("--verbose")) { for (const o of offs) console.log("  " + o); for (const o of rejected) console.log("  rejected " + o); }
+if (process.argv.includes("--verbose")) { for (const o of conceptConflicts) console.log("  concept " + o); for (const o of offs) console.log("  " + o); for (const o of rejected) console.log("  rejected " + o); }

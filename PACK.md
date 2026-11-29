@@ -8,7 +8,7 @@ Nvidia's Data Center revenue: $10.3bn in the quarter to July 2023, $89.0bn in th
 
 ## Longer post (~100 words)
 
-How fast are Big Tech's businesses growing? This dataset gives quarterly and annual revenue for Apple, Alphabet, Amazon, Microsoft, Meta and Nvidia, by segment and product line, named exactly as each company reports it, from fiscal 2016 to the latest 10-Q. Every figure links to its SEC filing and keeps the first-reported value. Over the three years to mid-2026, Nvidia's Data Center revenue grew 8.6 times, from $10,323m to $89,023m a quarter, the fastest of any line still reported. Google Cloud came next, up 3.7 times to $30,709m. New this quarter: Microsoft reports Azure as a line of its own, $33,165m. Public domain.
+Quarterly and annual revenue for Apple, Alphabet, Amazon, Microsoft, Meta and Nvidia, by segment and product line, from SEC filings. Comparing each still-reported line's latest archived quarter with twelve fiscal quarters earlier, among lines starting at $1bn or more, Nvidia Data Center ranks first at 8.6 times: $10,323m to $89,023m between July 2023 and July 2026. Compute & Networking ranks second at 8.5 times; Google Cloud ranks third at 3.7 times. Microsoft's latest filing separately tags quarterly Azure revenue of $33,165m. Fourth quarters are derived; reporting changes and gaps are documented. Public-domain factual data.
 
 ## Hook lines / alt texts
 

@@ -1,8 +1,10 @@
 # Fact check: bigtech-revenue-segments
 
-Claim (README "What stands out"): Nvidia's Data Center revenue was $89,023 million in the quarter to 26 July 2026 (fiscal Q2 2027), 8.6 times the $10,323 million of the same quarter three years earlier (to 30 July 2023). That is the fastest three-year growth of any segment or product line still reported (its series reaches the company's latest quarter) that had at least $1 billion of quarterly revenue at the start of the window. Compute & Networking (contains Data Center) 8.5 times; next, Alphabet Google Cloud segment 3.7 times, $8,411m (Q3 2023) to $30,709m (Q3 2026).
+Claim (README "What stands out"): Comparing each still-reported segment or product line at its company's latest archived quarter with the same fiscal quarter twelve quarters earlier, and requiring at least $1 billion of quarterly revenue at the start, Nvidia Data Center ranks first: $10,323 million to $89,023 million, or 8.6 times, between the quarters ending 30 July 2023 and 26 July 2026. Nvidia's Compute & Networking segment ranks second at 8.5 times. Alphabet's Google Cloud segment ranks third at 3.7 times, from $8,411 million in Q3 2023 to $30,709 million in Q3 2026. No `break_before` flags occur in these three comparison windows.
 
-"Three years" = the same fiscal quarter 12 quarters earlier, for each series ending at its company's latest quarter. No `break_before` in either window. Other numbers in README and PACK reproduced below: row counts, the headline table and year-earlier values.
+"Still reported" = the series reaches its company's latest quarter. Other numbers in README and PACK reproduced below: row counts, the headline table, year-earlier values, the corrected Alphabet Google segment quarters, the Nvidia Data Center aggregate comparatives, the segment-versus-total check and the Nvidia annual coverage. The Q4 rejection breakdown and concept-conflict count come from `node scripts/build.mjs --verbose` (second command).
+
+Correction (29 November 2026, after an independent fact check): the first build took Alphabet's Google segment "other revenues" (tagged `RevenueFromContractWithCustomerExcludingAssessedTax` on the segment member) instead of the segment's full revenue (`Revenues`) in its 2017-2019 10-Qs, so 2017 Q1 to 2019 Q3 Google segment values were wrong and two derived Q4s exceeded Alphabet's total. The build now takes `Revenues` where the two concepts disagree and fails if any segment or product row exceeds its company's total.
 
 Recompute (run in the dataset root; Node 18+, no dependencies):
 
@@ -21,20 +23,29 @@ const yago=r=>Q.find(x=>key(x)==key(r)&&qn(x)==qn(r)-4)?.value;
 console.log({quarterlyRows:Q.length,series:Object.keys(S).length,annualRows:Y.length,auditFacts:A.length,auditFilings:new Set(A.map(r=>r.accession)).size,derivedQ4:Q.filter(r=>r.derived=="true").length,quarterlyBreaks:Q.filter(r=>r.break_before=="true").length,annualBreaks:Y.filter(r=>r.break_before=="true").length,headlineSeries:new Set(Q.filter(r=>r.headline=="true").map(key)).size});
 console.log("Three-year growth to each company's latest quarter (lines still reported, >= $1bn at start):");for(const x of g.slice(0,5))console.log(" ",x.join(" | "));
 console.log("Headline series, latest quarter (value, same quarter a year earlier):");for(const r of Object.values(head))console.log(" ",r.company,"|",r.series,"| FY"+r.fiscal_year,r.fiscal_quarter,"to",r.period_end,"|",r.value,"|",yago(r));
+const tot={};for(const r of Q)if(r.kind=="total")tot[r.company+"|"+r.period_end]=+r.value;
+console.log("Quarterly segment/product rows above their company's total:",Q.filter(r=>r.kind!="total"&&+r.value>tot[r.company+"|"+r.period_end]).length);
+console.log("Alphabet Google segment (goog:GoogleInc.Member) quarters, value / Alphabet total:");for(const r of Q.filter(r=>r.member=="goog:GoogleInc.Member"))console.log(" ",r.fiscal_year,r.fiscal_quarter,r.value,"/",tot[r.company+"|"+r.period_end],r.derived=="true"?"(derived)":"");
+const nv=m=>Object.fromEntries(Q.filter(r=>r.member==m&&r.fiscal_year=="2026"&&["Q1","Q2"].includes(r.fiscal_quarter)).map(r=>[r.fiscal_quarter,r]));
+const dc=nv("nvda:DataCenterMember"),hy=nv("nvda:HyperscaleMember"),ai=nv("nvda:AICloudsIndustrialEnterpriseMember");
+for(const q of["Q1","Q2"])console.log(" Nvidia FY2026",q,"Data Center",dc[q].value,"= Hyperscale",hy[q].value,"+ AI Clouds",ai[q].value,"=",+hy[q].value+ +ai[q].value,"| is_aggregate",dc[q].is_aggregate);
+console.log("Nvidia product lines start: annual FY"+Math.min(...Y.filter(r=>r.company=="Nvidia"&&r.kind=="product").map(r=>+r.fiscal_year)),"quarterly FY"+Math.min(...Q.filter(r=>r.company=="Nvidia"&&r.kind=="product").map(r=>+r.fiscal_year)));
 JS
+
+node scripts/build.mjs --verbose | grep -E "^  rejected|concept conflicts|exceeds" | sed -E 's/^  rejected .*\((.*)\)$/rejected: \1/' | sort | uniq -c
 ```
 
 Output:
 
 ```
 {
-  quarterlyRows: 2473,
+  quarterlyRows: 2474,
   series: 90,
   annualRows: 691,
   auditFacts: 6197,
   auditFilings: 247,
-  derivedQ4: 567,
-  quarterlyBreaks: 91,
+  derivedQ4: 568,
+  quarterlyBreaks: 89,
   annualBreaks: 26,
   headlineSeries: 13
 }
@@ -58,6 +69,37 @@ Headline series, latest quarter (value, same quarter a year earlier):
   Microsoft | Azure | FY2027 Q1 to 2026-09-30 | 33165 | 22384
   Nvidia | Data Center | FY2027 Q2 to 2026-07-26 | 89023 | 41096
   Nvidia | Gaming | FY2026 Q4 to 2026-01-25 | 3727 | 2544
+Quarterly segment/product rows above their company's total: 0
+Alphabet Google segment (goog:GoogleInc.Member) quarters, value / Alphabet total:
+  2016 Q1 20092 / 20257 
+  2016 Q2 21315 / 21500 
+  2016 Q3 22254 / 22451 
+  2016 Q4 25802 / 26064 (derived)
+  2017 Q1 24618 / 24750 
+  2017 Q2 25913 / 26010 
+  2017 Q3 27655 / 27772 
+  2017 Q4 32192 / 32323 (derived)
+  2018 Q1 30996 / 31146 
+  2018 Q2 32512 / 32657 
+  2018 Q3 33594 / 33740 
+  2018 Q4 39122 / 39276 (derived)
+  2019 Q1 36169 / 36339 
+  2019 Q2 38782 / 38944 
+  2019 Q3 40344 / 40499 
+  2019 Q4 45448 / 46075 (derived)
+  2020 Q1 40975 / 41159 
+  2020 Q2 37998 / 38297 
+  2020 Q3 46017 / 46173 
+ Nvidia FY2026 Q1 Data Center 39112 = Hyperscale 17599 + AI Clouds 21513 = 39112 | is_aggregate true
+ Nvidia FY2026 Q2 Data Center 41096 = Hyperscale 24168 + AI Clouds 16928 = 41096 | is_aggregate true
+Nvidia product lines start: annual FY2017 quarterly FY2019
+   1 checked: no segment or product row exceeds its company's total revenue for the period
+   1 concept conflicts resolved to Revenues: 10
+   3 rejected: negative
+  12 rejected: only one re-cast
+   4 rejected: quarters do not sum to nine months
+  34 rejected: quarters missing
+   4 rejected: tagged differently
 ```
 
 Port check against the earlier version (`datasets/sec-filings` `data/bigtech-revenue/revenue-annual.csv`, live at datahub.io/datapressr/bigtech-revenue-segments): same 691 keys (company, kind, member, fiscal_year); `value`, `accession`, `series`, `filed`, `is_aggregate`, `headline` and `break_before` identical in every row. Differences: `first_reported_accession` in 40 rows (fiscal 2016-2017, now citing the FY2017 10-Ks, which the earlier build did not read), `first_reported_value` in 6 of them and `restated` in 5.
@@ -74,4 +116,5 @@ Things to check:
 - New reporting in the latest filings: Microsoft's 10-Q 0001193125-26-436133 (segments Agents and Infra, Devices and Consumer; product line Azure) and Nvidia's fiscal 2027 10-Qs (Hyperscale + AI Clouds, Industrial, & Enterprise = Data Center; Data Center + Edge Computing = total).
 - Member joins added for the 10-Qs (README Series notes): Alphabet GoogleCloudSegmentMember/GoogleServicesSegmentMember, Amazon AdvertisingServicesMember, Nvidia OEMIPMember, and Microsoft's Q3 FY2026 10-Q (0001193125-26-191507) tagging search and news advertising on SearchAdvertisingMember.
 - The licence quote against https://www.sec.gov/about/privacy-information, section "Website Dissemination".
-- Nvidia's 10-Q for the quarter to October 2026 was not on EDGAR on 29 November 2026 (submissions API checked), so Nvidia's latest quarter is Q2 FY2027.
+- The archive retrieved on 29 November 2026 contains Nvidia filings through the quarter ending 26 July 2026 (Q2 FY2027). Completeness against the live EDGAR submissions list requires network verification.
+- Alphabet Google segment, corrected: 2018 Q2 = 32,512 (`Revenues`, 10-Q 0001652044-18-000027; the 4,425 tagged `RevenueFromContractWithCustomerExcludingAssessedTax` on the same member is Google's other revenues); 2017 Q4 = 110,378 - 78,186 = 32,192; 2018 Q4 = 136,224 - 97,102 = 39,122.

@@ -1,7 +1,7 @@
 {
   "name": "bigtech-revenue-segments",
   "title": "Big Tech Revenue by Segment and Product, Quarterly and Annual (Apple, Alphabet, Amazon, Microsoft, Meta, Nvidia)",
-  "description": "Quarterly and annual revenue of Apple, Alphabet, Amazon, Microsoft, Meta and Nvidia, in total and by business segment and product or service line, exactly as each company tags it in the XBRL data of its 10-Q and 10-K filings with the US SEC, from fiscal 2016 to the latest quarter. Each row gives the value as most recently reported, keeps the first-reported value, and cites the filing's accession number and URL. Updated quarterly from SEC EDGAR.",
+  "description": "Quarterly and annual revenue of Apple, Alphabet, Amazon, Microsoft, Meta and Nvidia, in total and by business segment and product or service line, exactly as each company tags it in the XBRL data of its 10-Q and 10-K filings with the US SEC, from fiscal 2016 to the latest quarter. Quarterly values are selected by documented filing-vintage rules, which can retain an older report to keep a consistent full-year basis; annual values are from the most recent 10-K. Each row keeps the earliest reported value available in the archive and cites the filing's accession number and URL. Updated quarterly from SEC EDGAR.",
   "version": "1.0.0",
   "status": "monitored",
   "homepage": "https://github.com/datasets/bigtech-revenue-segments",
@@ -69,7 +69,7 @@
       "format": "csv",
       "mediatype": "text/csv",
       "encoding": "utf-8",
-      "description": "One row per company, fiscal quarter and series, USD millions: the value as most recently reported (fourth quarters derived as full year minus nine months), with the first-reported value.",
+      "description": "One row per company, fiscal quarter and series, in USD millions. Values follow the documented filing-vintage selection rules; fourth quarters are derived as full year minus nine months. The earliest available reported value is retained separately.",
       "schema": {
         "fields": [
           {
@@ -202,22 +202,22 @@
           {
             "name": "first_reported_value",
             "type": "integer",
-            "description": "The value as first reported, USD millions."
+            "description": "The earliest reported value available in this archive, USD millions (not necessarily the company's original disclosure)."
           },
           {
             "name": "first_reported_accession",
             "type": "string",
-            "description": "Accession number of the filing that first reported it (for a derived fourth quarter, the 10-K of the first pair used)."
+            "description": "Accession number of the earliest filing in this archive that reports it (for a derived fourth quarter, the 10-K of the first pair used)."
           },
           {
             "name": "restated",
             "type": "boolean",
-            "description": "True if a later filing changed the value."
+            "description": "True if the selected value differs from the earliest reported value."
           },
           {
             "name": "is_aggregate",
             "type": "boolean",
-            "description": "True for lines that sum or cut across other product lines (Products, Services, Google advertising, Microsoft Cloud, Nvidia Compute and Networking; Nvidia Data Center from FY2027). Do not add them to the lines within them."
+            "description": "True for lines that sum or cut across other product lines (Products, Services, Google advertising, Microsoft Cloud, Nvidia Compute and Networking; Nvidia Data Center where its constituent market-platform lines are present, including FY2026 Q1 and Q2 comparatives). Do not add them to the lines within them."
           },
           {
             "name": "headline",
@@ -349,12 +349,12 @@
           {
             "name": "first_reported_value",
             "type": "integer",
-            "description": "The value as first reported, USD millions."
+            "description": "The earliest reported value available in this archive, USD millions (not necessarily the company's original disclosure)."
           },
           {
             "name": "first_reported_accession",
             "type": "string",
-            "description": "Accession number of the 10-K that first reported it."
+            "description": "Accession number of the earliest 10-K in this archive that reports it."
           },
           {
             "name": "restated",
@@ -364,7 +364,7 @@
           {
             "name": "is_aggregate",
             "type": "boolean",
-            "description": "True for lines that sum or cut across other product lines (Products, Services, Google advertising, Microsoft Cloud, Nvidia Compute and Networking; Nvidia Data Center from FY2027). Do not add them to the lines within them."
+            "description": "True for lines that sum or cut across other product lines (Products, Services, Google advertising, Microsoft Cloud, Nvidia Compute and Networking; Nvidia Data Center where its constituent market-platform lines are present, including FY2026 Q1 and Q2 comparatives). Do not add them to the lines within them."
           },
           {
             "name": "headline",
@@ -388,11 +388,11 @@
     {
       "name": "revenue-all-reported",
       "path": "data/revenue-all-reported.csv",
-      "title": "Audit file: every revenue fact from every filing used",
+      "title": "Audit file: selected revenue facts from every filing used",
       "format": "csv",
       "mediatype": "text/csv",
       "encoding": "utf-8",
-      "description": "Every quarterly, nine-month and annual revenue fact (total, segment, product) in every 10-Q and 10-K used, with its XBRL concept and member, so any value can be found in the filing.",
+      "description": "Selected quarterly, nine-month and annual revenue facts after scope filtering and concept deduplication, with original XBRL members and filing references. The complete extracted candidate facts are retained in archive/facts/.",
       "schema": {
         "fields": [
           {
