@@ -1,0 +1,9 @@
+concept,period,start,end,segment,product,axis,consolidated,value,segment_label,product_label
+SalesRevenueNet,quarter,2017-01-01,2017-03-31,,,,false,35714000000,,
+SalesRevenueNet,quarter,2017-01-01,2017-03-31,amzn:AmazonWebServicesSegmentMember,,,false,3661000000,AWS,
+SalesRevenueNet,quarter,2017-01-01,2017-03-31,amzn:InternationalSegmentMember,,,false,11061000000,International,
+SalesRevenueNet,quarter,2017-01-01,2017-03-31,amzn:NorthAmericaSegmentMember,,,false,20992000000,North America,
+SalesRevenueNet,quarter,2018-01-01,2018-03-31,,,,false,51042000000,,
+SalesRevenueNet,quarter,2018-01-01,2018-03-31,amzn:AmazonWebServicesSegmentMember,,,false,5442000000,AWS,
+SalesRevenueNet,quarter,2018-01-01,2018-03-31,amzn:InternationalSegmentMember,,,false,14875000000,International,
+SalesRevenueNet,quarter,2018-01-01,2018-03-31,amzn:NorthAmericaSegmentMember,,,false,30725000000,North America,

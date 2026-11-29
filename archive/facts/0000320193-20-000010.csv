@@ -1,0 +1,29 @@
+concept,period,start,end,segment,product,axis,consolidated,value,segment_label,product_label
+RevenueFromContractWithCustomerExcludingAssessedTax,quarter,2018-09-30,2018-12-29,,,,false,84310000000,,
+RevenueFromContractWithCustomerExcludingAssessedTax,quarter,2018-09-30,2018-12-29,,,,false,84310000000,,
+RevenueFromContractWithCustomerExcludingAssessedTax,quarter,2018-09-30,2018-12-29,,aapl:IPadMember,srt:ProductOrServiceAxis,false,6729000000,,iPad
+RevenueFromContractWithCustomerExcludingAssessedTax,quarter,2018-09-30,2018-12-29,,aapl:IPhoneMember,srt:ProductOrServiceAxis,false,51982000000,,iPhone
+RevenueFromContractWithCustomerExcludingAssessedTax,quarter,2018-09-30,2018-12-29,,aapl:MacMember,srt:ProductOrServiceAxis,false,7416000000,,Mac
+RevenueFromContractWithCustomerExcludingAssessedTax,quarter,2018-09-30,2018-12-29,,aapl:WearablesHomeandAccessoriesMember,srt:ProductOrServiceAxis,false,7308000000,,"Wearables, Home and Accessories"
+RevenueFromContractWithCustomerExcludingAssessedTax,quarter,2018-09-30,2018-12-29,,us-gaap:ProductMember,srt:ProductOrServiceAxis,false,73435000000,,Products
+RevenueFromContractWithCustomerExcludingAssessedTax,quarter,2018-09-30,2018-12-29,,us-gaap:ServiceMember,srt:ProductOrServiceAxis,false,10875000000,,Services
+RevenueFromContractWithCustomerExcludingAssessedTax,quarter,2018-09-30,2018-12-29,,us-gaap:ServiceMember,srt:ProductOrServiceAxis,false,10875000000,,Services
+RevenueFromContractWithCustomerExcludingAssessedTax,quarter,2018-09-30,2018-12-29,aapl:AmericasSegmentMember,,,false,36940000000,Americas,
+RevenueFromContractWithCustomerExcludingAssessedTax,quarter,2018-09-30,2018-12-29,aapl:EuropeSegmentMember,,,false,20363000000,Europe,
+RevenueFromContractWithCustomerExcludingAssessedTax,quarter,2018-09-30,2018-12-29,aapl:GreaterChinaSegmentMember,,,false,13169000000,Greater China,
+RevenueFromContractWithCustomerExcludingAssessedTax,quarter,2018-09-30,2018-12-29,aapl:JapanSegmentMember,,,false,6910000000,Japan,
+RevenueFromContractWithCustomerExcludingAssessedTax,quarter,2018-09-30,2018-12-29,aapl:RestOfAsiaPacificSegmentMember,,,false,6928000000,Rest of Asia Pacific,
+RevenueFromContractWithCustomerExcludingAssessedTax,quarter,2019-09-29,2019-12-28,,,,false,91819000000,,
+RevenueFromContractWithCustomerExcludingAssessedTax,quarter,2019-09-29,2019-12-28,,,,false,91819000000,,
+RevenueFromContractWithCustomerExcludingAssessedTax,quarter,2019-09-29,2019-12-28,,aapl:IPadMember,srt:ProductOrServiceAxis,false,5977000000,,iPad
+RevenueFromContractWithCustomerExcludingAssessedTax,quarter,2019-09-29,2019-12-28,,aapl:IPhoneMember,srt:ProductOrServiceAxis,false,55957000000,,iPhone
+RevenueFromContractWithCustomerExcludingAssessedTax,quarter,2019-09-29,2019-12-28,,aapl:MacMember,srt:ProductOrServiceAxis,false,7160000000,,Mac
+RevenueFromContractWithCustomerExcludingAssessedTax,quarter,2019-09-29,2019-12-28,,aapl:WearablesHomeandAccessoriesMember,srt:ProductOrServiceAxis,false,10010000000,,"Wearables, Home and Accessories"
+RevenueFromContractWithCustomerExcludingAssessedTax,quarter,2019-09-29,2019-12-28,,us-gaap:ProductMember,srt:ProductOrServiceAxis,false,79104000000,,Products
+RevenueFromContractWithCustomerExcludingAssessedTax,quarter,2019-09-29,2019-12-28,,us-gaap:ServiceMember,srt:ProductOrServiceAxis,false,12715000000,,Services
+RevenueFromContractWithCustomerExcludingAssessedTax,quarter,2019-09-29,2019-12-28,,us-gaap:ServiceMember,srt:ProductOrServiceAxis,false,12715000000,,Services
+RevenueFromContractWithCustomerExcludingAssessedTax,quarter,2019-09-29,2019-12-28,aapl:AmericasSegmentMember,,,false,41367000000,Americas,
+RevenueFromContractWithCustomerExcludingAssessedTax,quarter,2019-09-29,2019-12-28,aapl:EuropeSegmentMember,,,false,23273000000,Europe,
+RevenueFromContractWithCustomerExcludingAssessedTax,quarter,2019-09-29,2019-12-28,aapl:GreaterChinaSegmentMember,,,false,13578000000,Greater China,
+RevenueFromContractWithCustomerExcludingAssessedTax,quarter,2019-09-29,2019-12-28,aapl:JapanSegmentMember,,,false,6223000000,Japan,
+RevenueFromContractWithCustomerExcludingAssessedTax,quarter,2019-09-29,2019-12-28,aapl:RestOfAsiaPacificSegmentMember,,,false,7378000000,Rest of Asia Pacific,

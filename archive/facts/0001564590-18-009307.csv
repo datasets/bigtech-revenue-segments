@@ -1,0 +1,21 @@
+concept,period,start,end,segment,product,axis,consolidated,value,segment_label,product_label
+SalesRevenueNet,nine_months,2016-07-01,2017-03-31,,,,false,70966000000,,
+SalesRevenueNet,nine_months,2016-07-01,2017-03-31,,msft:CommercialCloudMember,msft:ProductsOrServicesSecondaryCategorizationAxis,false,10400000000,,Commercial Cloud
+SalesRevenueNet,nine_months,2016-07-01,2017-03-31,msft:IntelligentCloudMember,,,false,19585000000,Intelligent Cloud,
+SalesRevenueNet,nine_months,2016-07-01,2017-03-31,msft:MorePersonalComputingMember,,,false,30059000000,More Personal Computing,
+SalesRevenueNet,nine_months,2016-07-01,2017-03-31,msft:ProductivityAndBusinessProcessesMember,,,false,21322000000,Productivity and Business Processes,
+SalesRevenueNet,quarter,2017-01-01,2017-03-31,,,,false,23212000000,,
+SalesRevenueNet,quarter,2017-01-01,2017-03-31,,msft:CommercialCloudMember,msft:ProductsOrServicesSecondaryCategorizationAxis,false,3800000000,,Commercial Cloud
+SalesRevenueNet,quarter,2017-01-01,2017-03-31,msft:IntelligentCloudMember,,,false,6730000000,Intelligent Cloud,
+SalesRevenueNet,quarter,2017-01-01,2017-03-31,msft:MorePersonalComputingMember,,,false,8775000000,More Personal Computing,
+SalesRevenueNet,quarter,2017-01-01,2017-03-31,msft:ProductivityAndBusinessProcessesMember,,,false,7707000000,Productivity and Business Processes,
+SalesRevenueNet,nine_months,2017-07-01,2018-03-31,,,,false,80275000000,,
+SalesRevenueNet,nine_months,2017-07-01,2018-03-31,,msft:CommercialCloudMember,msft:ProductsOrServicesSecondaryCategorizationAxis,false,16300000000,,Commercial Cloud
+SalesRevenueNet,nine_months,2017-07-01,2018-03-31,msft:IntelligentCloudMember,,,false,22613000000,Intelligent Cloud,
+SalesRevenueNet,nine_months,2017-07-01,2018-03-31,msft:MorePersonalComputingMember,,,false,31465000000,More Personal Computing,
+SalesRevenueNet,nine_months,2017-07-01,2018-03-31,msft:ProductivityAndBusinessProcessesMember,,,false,26197000000,Productivity and Business Processes,
+SalesRevenueNet,quarter,2018-01-01,2018-03-31,,,,false,26819000000,,
+SalesRevenueNet,quarter,2018-01-01,2018-03-31,,msft:CommercialCloudMember,msft:ProductsOrServicesSecondaryCategorizationAxis,false,6000000000,,Commercial Cloud
+SalesRevenueNet,quarter,2018-01-01,2018-03-31,msft:IntelligentCloudMember,,,false,7896000000,Intelligent Cloud,
+SalesRevenueNet,quarter,2018-01-01,2018-03-31,msft:MorePersonalComputingMember,,,false,9917000000,More Personal Computing,
+SalesRevenueNet,quarter,2018-01-01,2018-03-31,msft:ProductivityAndBusinessProcessesMember,,,false,9006000000,Productivity and Business Processes,

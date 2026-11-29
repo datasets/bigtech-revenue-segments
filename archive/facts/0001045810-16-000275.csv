@@ -1,0 +1,9 @@
+concept,period,start,end,segment,product,axis,consolidated,value,segment_label,product_label
+Revenues,quarter,2015-01-26,2015-04-26,,,,false,1151000000,,
+Revenues,quarter,2015-01-26,2015-04-26,nvda:AllOtherMember,,,false,66000000,All Other,
+Revenues,quarter,2015-01-26,2015-04-26,nvda:GpuMember,,,false,940000000,GPU,
+Revenues,quarter,2015-01-26,2015-04-26,nvda:TegraProcessorMember,,,false,145000000,Tegra Processor,
+Revenues,quarter,2016-02-01,2016-05-01,,,,false,1305000000,,
+Revenues,quarter,2016-02-01,2016-05-01,nvda:AllOtherMember,,,false,66000000,All Other,
+Revenues,quarter,2016-02-01,2016-05-01,nvda:GpuMember,,,false,1079000000,GPU,
+Revenues,quarter,2016-02-01,2016-05-01,nvda:TegraProcessorMember,,,false,160000000,Tegra Processor,

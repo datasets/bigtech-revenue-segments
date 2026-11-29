@@ -1,0 +1,34 @@
+concept,period,start,end,segment,product,axis,consolidated,value,segment_label,product_label
+RevenueFromContractWithCustomerExcludingAssessedTax,year,2018-01-29,2019-01-27,,,,false,11716000000,,
+RevenueFromContractWithCustomerExcludingAssessedTax,year,2018-01-29,2019-01-27,,,,false,11716000000,,
+RevenueFromContractWithCustomerExcludingAssessedTax,year,2018-01-29,2019-01-27,,,,false,11716000000,,
+RevenueFromContractWithCustomerExcludingAssessedTax,year,2018-01-29,2019-01-27,,,,false,11716000000,,
+RevenueFromContractWithCustomerExcludingAssessedTax,year,2018-01-29,2019-01-27,,nvda:AutomotiveMember,srt:ProductOrServiceAxis,false,641000000,,Automotive
+RevenueFromContractWithCustomerExcludingAssessedTax,year,2018-01-29,2019-01-27,,nvda:DataCenterMember,srt:ProductOrServiceAxis,false,2932000000,,Data Center
+RevenueFromContractWithCustomerExcludingAssessedTax,year,2018-01-29,2019-01-27,,nvda:GamingMember,srt:ProductOrServiceAxis,false,6246000000,,Gaming
+RevenueFromContractWithCustomerExcludingAssessedTax,year,2018-01-29,2019-01-27,,nvda:OEMAndOtherMember,srt:ProductOrServiceAxis,false,767000000,,OEM & Other
+RevenueFromContractWithCustomerExcludingAssessedTax,year,2018-01-29,2019-01-27,,nvda:ProfessionalVisualizationMember,srt:ProductOrServiceAxis,false,1130000000,,Professional Visualization
+RevenueFromContractWithCustomerExcludingAssessedTax,year,2018-01-29,2019-01-27,nvda:ComputeAndNetworkingMember,,,true,3557000000,Compute & Networking,
+RevenueFromContractWithCustomerExcludingAssessedTax,year,2018-01-29,2019-01-27,nvda:GraphicsMember,,,true,8159000000,Graphics,
+RevenueFromContractWithCustomerExcludingAssessedTax,year,2019-01-28,2020-01-26,,,,false,10918000000,,
+RevenueFromContractWithCustomerExcludingAssessedTax,year,2019-01-28,2020-01-26,,,,false,10918000000,,
+RevenueFromContractWithCustomerExcludingAssessedTax,year,2019-01-28,2020-01-26,,,,false,10918000000,,
+RevenueFromContractWithCustomerExcludingAssessedTax,year,2019-01-28,2020-01-26,,,,false,10918000000,,
+RevenueFromContractWithCustomerExcludingAssessedTax,year,2019-01-28,2020-01-26,,nvda:AutomotiveMember,srt:ProductOrServiceAxis,false,700000000,,Automotive
+RevenueFromContractWithCustomerExcludingAssessedTax,year,2019-01-28,2020-01-26,,nvda:DataCenterMember,srt:ProductOrServiceAxis,false,2983000000,,Data Center
+RevenueFromContractWithCustomerExcludingAssessedTax,year,2019-01-28,2020-01-26,,nvda:GamingMember,srt:ProductOrServiceAxis,false,5518000000,,Gaming
+RevenueFromContractWithCustomerExcludingAssessedTax,year,2019-01-28,2020-01-26,,nvda:OEMAndOtherMember,srt:ProductOrServiceAxis,false,505000000,,OEM & Other
+RevenueFromContractWithCustomerExcludingAssessedTax,year,2019-01-28,2020-01-26,,nvda:ProfessionalVisualizationMember,srt:ProductOrServiceAxis,false,1212000000,,Professional Visualization
+RevenueFromContractWithCustomerExcludingAssessedTax,year,2019-01-28,2020-01-26,nvda:ComputeAndNetworkingMember,,,true,3279000000,Compute & Networking,
+RevenueFromContractWithCustomerExcludingAssessedTax,year,2019-01-28,2020-01-26,nvda:GraphicsMember,,,true,7639000000,Graphics,
+RevenueFromContractWithCustomerExcludingAssessedTax,year,2020-01-27,2021-01-31,,,,false,16675000000,,
+RevenueFromContractWithCustomerExcludingAssessedTax,year,2020-01-27,2021-01-31,,,,false,16675000000,,
+RevenueFromContractWithCustomerExcludingAssessedTax,year,2020-01-27,2021-01-31,,,,false,16675000000,,
+RevenueFromContractWithCustomerExcludingAssessedTax,year,2020-01-27,2021-01-31,,,,false,16675000000,,
+RevenueFromContractWithCustomerExcludingAssessedTax,year,2020-01-27,2021-01-31,,nvda:AutomotiveMember,srt:ProductOrServiceAxis,false,536000000,,Automotive
+RevenueFromContractWithCustomerExcludingAssessedTax,year,2020-01-27,2021-01-31,,nvda:DataCenterMember,srt:ProductOrServiceAxis,false,6696000000,,Data Center
+RevenueFromContractWithCustomerExcludingAssessedTax,year,2020-01-27,2021-01-31,,nvda:GamingMember,srt:ProductOrServiceAxis,false,7759000000,,Gaming
+RevenueFromContractWithCustomerExcludingAssessedTax,year,2020-01-27,2021-01-31,,nvda:OEMAndOtherMember,srt:ProductOrServiceAxis,false,631000000,,OEM & Other
+RevenueFromContractWithCustomerExcludingAssessedTax,year,2020-01-27,2021-01-31,,nvda:ProfessionalVisualizationMember,srt:ProductOrServiceAxis,false,1053000000,,Professional Visualization
+RevenueFromContractWithCustomerExcludingAssessedTax,year,2020-01-27,2021-01-31,nvda:ComputeAndNetworkingMember,,,true,6841000000,Compute & Networking,
+RevenueFromContractWithCustomerExcludingAssessedTax,year,2020-01-27,2021-01-31,nvda:GraphicsMember,,,true,9834000000,Graphics,

@@ -1,0 +1,33 @@
+concept,period,start,end,segment,product,axis,consolidated,value,segment_label,product_label
+RevenueFromContractWithCustomerExcludingAssessedTax,year,2016-02-01,2017-01-29,,,,false,6910000000,,
+RevenueFromContractWithCustomerExcludingAssessedTax,year,2016-02-01,2017-01-29,,nvda:AutomotiveMember,srt:ProductOrServiceAxis,false,487000000,,Automotive
+RevenueFromContractWithCustomerExcludingAssessedTax,year,2016-02-01,2017-01-29,,nvda:DatacenterMember,srt:ProductOrServiceAxis,false,830000000,,Datacenter
+RevenueFromContractWithCustomerExcludingAssessedTax,year,2016-02-01,2017-01-29,,nvda:GamingMember,srt:ProductOrServiceAxis,false,4060000000,,Gaming
+RevenueFromContractWithCustomerExcludingAssessedTax,year,2016-02-01,2017-01-29,,nvda:OEMandIPMember,srt:ProductOrServiceAxis,false,698000000,,OEM & IP
+RevenueFromContractWithCustomerExcludingAssessedTax,year,2016-02-01,2017-01-29,,nvda:ProfessionalVisualizationMember,srt:ProductOrServiceAxis,false,835000000,,Professional Visualization
+RevenueFromContractWithCustomerExcludingAssessedTax,year,2016-02-01,2017-01-29,nvda:GpuMember,,,true,5822000000,GPU,
+RevenueFromContractWithCustomerExcludingAssessedTax,year,2016-02-01,2017-01-29,nvda:TegraProcessorMember,,,true,824000000,Tegra Processor,
+RevenueFromContractWithCustomerExcludingAssessedTax,quarter,2017-01-30,2017-04-30,,,,false,1937000000,,
+RevenueFromContractWithCustomerExcludingAssessedTax,quarter,2017-05-01,2017-07-30,,,,false,2230000000,,
+RevenueFromContractWithCustomerExcludingAssessedTax,quarter,2017-07-31,2017-10-29,,,,false,2636000000,,
+RevenueFromContractWithCustomerExcludingAssessedTax,quarter,2017-10-30,2018-01-28,,,,false,2911000000,,
+RevenueFromContractWithCustomerExcludingAssessedTax,year,2017-01-30,2018-01-28,,,,false,9714000000,,
+RevenueFromContractWithCustomerExcludingAssessedTax,year,2017-01-30,2018-01-28,,nvda:AutomotiveMember,srt:ProductOrServiceAxis,false,558000000,,Automotive
+RevenueFromContractWithCustomerExcludingAssessedTax,year,2017-01-30,2018-01-28,,nvda:DatacenterMember,srt:ProductOrServiceAxis,false,1932000000,,Datacenter
+RevenueFromContractWithCustomerExcludingAssessedTax,year,2017-01-30,2018-01-28,,nvda:GamingMember,srt:ProductOrServiceAxis,false,5513000000,,Gaming
+RevenueFromContractWithCustomerExcludingAssessedTax,year,2017-01-30,2018-01-28,,nvda:OEMandIPMember,srt:ProductOrServiceAxis,false,777000000,,OEM & IP
+RevenueFromContractWithCustomerExcludingAssessedTax,year,2017-01-30,2018-01-28,,nvda:ProfessionalVisualizationMember,srt:ProductOrServiceAxis,false,934000000,,Professional Visualization
+RevenueFromContractWithCustomerExcludingAssessedTax,year,2017-01-30,2018-01-28,nvda:GpuMember,,,true,8137000000,GPU,
+RevenueFromContractWithCustomerExcludingAssessedTax,year,2017-01-30,2018-01-28,nvda:TegraProcessorMember,,,true,1534000000,Tegra Processor,
+RevenueFromContractWithCustomerExcludingAssessedTax,quarter,2018-01-29,2018-04-29,,,,false,3207000000,,
+RevenueFromContractWithCustomerExcludingAssessedTax,quarter,2018-04-30,2018-07-29,,,,false,3123000000,,
+RevenueFromContractWithCustomerExcludingAssessedTax,quarter,2018-07-30,2018-10-28,,,,false,3181000000,,
+RevenueFromContractWithCustomerExcludingAssessedTax,quarter,2018-10-29,2019-01-27,,,,false,2205000000,,
+RevenueFromContractWithCustomerExcludingAssessedTax,year,2018-01-29,2019-01-27,,,,false,11716000000,,
+RevenueFromContractWithCustomerExcludingAssessedTax,year,2018-01-29,2019-01-27,,nvda:AutomotiveMember,srt:ProductOrServiceAxis,false,641000000,,Automotive
+RevenueFromContractWithCustomerExcludingAssessedTax,year,2018-01-29,2019-01-27,,nvda:DatacenterMember,srt:ProductOrServiceAxis,false,2932000000,,Datacenter
+RevenueFromContractWithCustomerExcludingAssessedTax,year,2018-01-29,2019-01-27,,nvda:GamingMember,srt:ProductOrServiceAxis,false,6246000000,,Gaming
+RevenueFromContractWithCustomerExcludingAssessedTax,year,2018-01-29,2019-01-27,,nvda:OEMandIPMember,srt:ProductOrServiceAxis,false,767000000,,OEM & IP
+RevenueFromContractWithCustomerExcludingAssessedTax,year,2018-01-29,2019-01-27,,nvda:ProfessionalVisualizationMember,srt:ProductOrServiceAxis,false,1130000000,,Professional Visualization
+RevenueFromContractWithCustomerExcludingAssessedTax,year,2018-01-29,2019-01-27,nvda:GpuMember,,,true,10175000000,GPU,
+RevenueFromContractWithCustomerExcludingAssessedTax,year,2018-01-29,2019-01-27,nvda:TegraProcessorMember,,,true,1541000000,Tegra Processor,

@@ -1,0 +1,65 @@
+concept,period,start,end,segment,product,axis,consolidated,value,segment_label,product_label
+RevenueFromContractWithCustomerExcludingAssessedTax,nine_months,2019-01-01,2019-09-30,,,,false,115782000000,,
+RevenueFromContractWithCustomerExcludingAssessedTax,nine_months,2019-01-01,2019-09-30,,,,false,115782000000,,
+RevenueFromContractWithCustomerExcludingAssessedTax,nine_months,2019-01-01,2019-09-30,,,,false,115782000000,,
+RevenueFromContractWithCustomerExcludingAssessedTax,nine_months,2019-01-01,2019-09-30,,,,false,115782000000,,
+RevenueFromContractWithCustomerExcludingAssessedTax,nine_months,2019-01-01,2019-09-30,,,,false,115782000000,,
+RevenueFromContractWithCustomerExcludingAssessedTax,nine_months,2019-01-01,2019-09-30,goog:GoogleInc.Member,,,false,114931000000,Google,
+RevenueFromContractWithCustomerExcludingAssessedTax,nine_months,2019-01-01,2019-09-30,goog:GoogleInc.Member,,,false,114931000000,Google,
+RevenueFromContractWithCustomerExcludingAssessedTax,nine_months,2019-01-01,2019-09-30,goog:GoogleInc.Member,goog:GoogleAdvertisingRevenueMember,srt:ProductOrServiceAxis,false,96877000000,Google,Google advertising
+RevenueFromContractWithCustomerExcludingAssessedTax,nine_months,2019-01-01,2019-09-30,goog:GoogleInc.Member,goog:GoogleCloudMember,srt:ProductOrServiceAxis,false,6304000000,Google,Google Cloud
+RevenueFromContractWithCustomerExcludingAssessedTax,nine_months,2019-01-01,2019-09-30,goog:GoogleInc.Member,goog:GoogleNetworkMembersPropertiesMember,srt:ProductOrServiceAxis,false,15515000000,Google,Google Network Members' properties
+RevenueFromContractWithCustomerExcludingAssessedTax,nine_months,2019-01-01,2019-09-30,goog:GoogleInc.Member,goog:GooglePropertiesMember,srt:ProductOrServiceAxis,false,81362000000,Google,Google properties
+RevenueFromContractWithCustomerExcludingAssessedTax,nine_months,2019-01-01,2019-09-30,goog:GoogleInc.Member,goog:GoogleSearchOtherMember,srt:ProductOrServiceAxis,false,70930000000,Google,Google Search & other
+RevenueFromContractWithCustomerExcludingAssessedTax,nine_months,2019-01-01,2019-09-30,goog:GoogleInc.Member,goog:OtherRevenuesMember,srt:ProductOrServiceAxis,false,11750000000,Google,Google other
+RevenueFromContractWithCustomerExcludingAssessedTax,nine_months,2019-01-01,2019-09-30,goog:GoogleInc.Member,goog:YouTubeAdvertisingRevenueMember,srt:ProductOrServiceAxis,false,10432000000,Google,YouTube ads
+RevenueFromContractWithCustomerExcludingAssessedTax,nine_months,2019-01-01,2019-09-30,us-gaap:AllOtherSegmentsMember,,,false,487000000,Other Bets,
+RevenueFromContractWithCustomerExcludingAssessedTax,nine_months,2019-01-01,2019-09-30,us-gaap:AllOtherSegmentsMember,,,false,487000000,Other Bets,
+RevenueFromContractWithCustomerExcludingAssessedTax,quarter,2019-07-01,2019-09-30,,,,false,40499000000,,
+RevenueFromContractWithCustomerExcludingAssessedTax,quarter,2019-07-01,2019-09-30,,,,false,40499000000,,
+RevenueFromContractWithCustomerExcludingAssessedTax,quarter,2019-07-01,2019-09-30,,,,false,40499000000,,
+RevenueFromContractWithCustomerExcludingAssessedTax,quarter,2019-07-01,2019-09-30,,,,false,40499000000,,
+RevenueFromContractWithCustomerExcludingAssessedTax,quarter,2019-07-01,2019-09-30,,,,false,40499000000,,
+RevenueFromContractWithCustomerExcludingAssessedTax,quarter,2019-07-01,2019-09-30,goog:GoogleInc.Member,,,false,40225000000,Google,
+RevenueFromContractWithCustomerExcludingAssessedTax,quarter,2019-07-01,2019-09-30,goog:GoogleInc.Member,,,false,40225000000,Google,
+RevenueFromContractWithCustomerExcludingAssessedTax,quarter,2019-07-01,2019-09-30,goog:GoogleInc.Member,goog:GoogleAdvertisingRevenueMember,srt:ProductOrServiceAxis,false,33796000000,Google,Google advertising
+RevenueFromContractWithCustomerExcludingAssessedTax,quarter,2019-07-01,2019-09-30,goog:GoogleInc.Member,goog:GoogleCloudMember,srt:ProductOrServiceAxis,false,2379000000,Google,Google Cloud
+RevenueFromContractWithCustomerExcludingAssessedTax,quarter,2019-07-01,2019-09-30,goog:GoogleInc.Member,goog:GoogleNetworkMembersPropertiesMember,srt:ProductOrServiceAxis,false,5251000000,Google,Google Network Members' properties
+RevenueFromContractWithCustomerExcludingAssessedTax,quarter,2019-07-01,2019-09-30,goog:GoogleInc.Member,goog:GooglePropertiesMember,srt:ProductOrServiceAxis,false,28545000000,Google,Google properties
+RevenueFromContractWithCustomerExcludingAssessedTax,quarter,2019-07-01,2019-09-30,goog:GoogleInc.Member,goog:GoogleSearchOtherMember,srt:ProductOrServiceAxis,false,24741000000,Google,Google Search & other
+RevenueFromContractWithCustomerExcludingAssessedTax,quarter,2019-07-01,2019-09-30,goog:GoogleInc.Member,goog:OtherRevenuesMember,srt:ProductOrServiceAxis,false,4050000000,Google,Google other
+RevenueFromContractWithCustomerExcludingAssessedTax,quarter,2019-07-01,2019-09-30,goog:GoogleInc.Member,goog:YouTubeAdvertisingRevenueMember,srt:ProductOrServiceAxis,false,3804000000,Google,YouTube ads
+RevenueFromContractWithCustomerExcludingAssessedTax,quarter,2019-07-01,2019-09-30,us-gaap:AllOtherSegmentsMember,,,false,155000000,Other Bets,
+RevenueFromContractWithCustomerExcludingAssessedTax,quarter,2019-07-01,2019-09-30,us-gaap:AllOtherSegmentsMember,,,false,155000000,Other Bets,
+RevenueFromContractWithCustomerExcludingAssessedTax,nine_months,2020-01-01,2020-09-30,,,,false,125629000000,,
+RevenueFromContractWithCustomerExcludingAssessedTax,nine_months,2020-01-01,2020-09-30,,,,false,125629000000,,
+RevenueFromContractWithCustomerExcludingAssessedTax,nine_months,2020-01-01,2020-09-30,,,,false,125629000000,,
+RevenueFromContractWithCustomerExcludingAssessedTax,nine_months,2020-01-01,2020-09-30,,,,false,125629000000,,
+RevenueFromContractWithCustomerExcludingAssessedTax,nine_months,2020-01-01,2020-09-30,,,,false,125629000000,,
+RevenueFromContractWithCustomerExcludingAssessedTax,nine_months,2020-01-01,2020-09-30,goog:GoogleInc.Member,,,false,124990000000,Google,
+RevenueFromContractWithCustomerExcludingAssessedTax,nine_months,2020-01-01,2020-09-30,goog:GoogleInc.Member,,,false,124990000000,Google,
+RevenueFromContractWithCustomerExcludingAssessedTax,nine_months,2020-01-01,2020-09-30,goog:GoogleInc.Member,goog:GoogleAdvertisingRevenueMember,srt:ProductOrServiceAxis,false,100725000000,Google,Google advertising
+RevenueFromContractWithCustomerExcludingAssessedTax,nine_months,2020-01-01,2020-09-30,goog:GoogleInc.Member,goog:GoogleCloudMember,srt:ProductOrServiceAxis,false,9228000000,Google,Google Cloud
+RevenueFromContractWithCustomerExcludingAssessedTax,nine_months,2020-01-01,2020-09-30,goog:GoogleInc.Member,goog:GoogleNetworkMembersPropertiesMember,srt:ProductOrServiceAxis,false,15679000000,Google,Google Network Members' properties
+RevenueFromContractWithCustomerExcludingAssessedTax,nine_months,2020-01-01,2020-09-30,goog:GoogleInc.Member,goog:GooglePropertiesMember,srt:ProductOrServiceAxis,false,85046000000,Google,Google properties
+RevenueFromContractWithCustomerExcludingAssessedTax,nine_months,2020-01-01,2020-09-30,goog:GoogleInc.Member,goog:GoogleSearchOtherMember,srt:ProductOrServiceAxis,false,72159000000,Google,Google Search & other
+RevenueFromContractWithCustomerExcludingAssessedTax,nine_months,2020-01-01,2020-09-30,goog:GoogleInc.Member,goog:OtherRevenuesMember,srt:ProductOrServiceAxis,false,15037000000,Google,Google other
+RevenueFromContractWithCustomerExcludingAssessedTax,nine_months,2020-01-01,2020-09-30,goog:GoogleInc.Member,goog:YouTubeAdvertisingRevenueMember,srt:ProductOrServiceAxis,false,12887000000,Google,YouTube ads
+RevenueFromContractWithCustomerExcludingAssessedTax,nine_months,2020-01-01,2020-09-30,us-gaap:AllOtherSegmentsMember,,,false,461000000,Other Bets,
+RevenueFromContractWithCustomerExcludingAssessedTax,nine_months,2020-01-01,2020-09-30,us-gaap:AllOtherSegmentsMember,,,false,461000000,Other Bets,
+RevenueFromContractWithCustomerExcludingAssessedTax,quarter,2020-07-01,2020-09-30,,,,false,46173000000,,
+RevenueFromContractWithCustomerExcludingAssessedTax,quarter,2020-07-01,2020-09-30,,,,false,46173000000,,
+RevenueFromContractWithCustomerExcludingAssessedTax,quarter,2020-07-01,2020-09-30,,,,false,46173000000,,
+RevenueFromContractWithCustomerExcludingAssessedTax,quarter,2020-07-01,2020-09-30,,,,false,46173000000,,
+RevenueFromContractWithCustomerExcludingAssessedTax,quarter,2020-07-01,2020-09-30,,,,false,46173000000,,
+RevenueFromContractWithCustomerExcludingAssessedTax,quarter,2020-07-01,2020-09-30,goog:GoogleInc.Member,,,false,46017000000,Google,
+RevenueFromContractWithCustomerExcludingAssessedTax,quarter,2020-07-01,2020-09-30,goog:GoogleInc.Member,,,false,46017000000,Google,
+RevenueFromContractWithCustomerExcludingAssessedTax,quarter,2020-07-01,2020-09-30,goog:GoogleInc.Member,goog:GoogleAdvertisingRevenueMember,srt:ProductOrServiceAxis,false,37095000000,Google,Google advertising
+RevenueFromContractWithCustomerExcludingAssessedTax,quarter,2020-07-01,2020-09-30,goog:GoogleInc.Member,goog:GoogleCloudMember,srt:ProductOrServiceAxis,false,3444000000,Google,Google Cloud
+RevenueFromContractWithCustomerExcludingAssessedTax,quarter,2020-07-01,2020-09-30,goog:GoogleInc.Member,goog:GoogleNetworkMembersPropertiesMember,srt:ProductOrServiceAxis,false,5720000000,Google,Google Network Members' properties
+RevenueFromContractWithCustomerExcludingAssessedTax,quarter,2020-07-01,2020-09-30,goog:GoogleInc.Member,goog:GooglePropertiesMember,srt:ProductOrServiceAxis,false,31375000000,Google,Google properties
+RevenueFromContractWithCustomerExcludingAssessedTax,quarter,2020-07-01,2020-09-30,goog:GoogleInc.Member,goog:GoogleSearchOtherMember,srt:ProductOrServiceAxis,false,26338000000,Google,Google Search & other
+RevenueFromContractWithCustomerExcludingAssessedTax,quarter,2020-07-01,2020-09-30,goog:GoogleInc.Member,goog:OtherRevenuesMember,srt:ProductOrServiceAxis,false,5478000000,Google,Google other
+RevenueFromContractWithCustomerExcludingAssessedTax,quarter,2020-07-01,2020-09-30,goog:GoogleInc.Member,goog:YouTubeAdvertisingRevenueMember,srt:ProductOrServiceAxis,false,5037000000,Google,YouTube ads
+RevenueFromContractWithCustomerExcludingAssessedTax,quarter,2020-07-01,2020-09-30,us-gaap:AllOtherSegmentsMember,,,false,178000000,Other Bets,
+RevenueFromContractWithCustomerExcludingAssessedTax,quarter,2020-07-01,2020-09-30,us-gaap:AllOtherSegmentsMember,,,false,178000000,Other Bets,

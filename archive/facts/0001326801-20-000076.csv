@@ -1,0 +1,11 @@
+concept,period,start,end,segment,product,axis,consolidated,value,segment_label,product_label
+RevenueFromContractWithCustomerExcludingAssessedTax,quarter,2019-04-01,2019-06-30,,,,false,16886000000,,
+RevenueFromContractWithCustomerExcludingAssessedTax,quarter,2019-04-01,2019-06-30,,,,false,16886000000,,
+RevenueFromContractWithCustomerExcludingAssessedTax,quarter,2019-04-01,2019-06-30,,,,false,16886000000,,
+RevenueFromContractWithCustomerExcludingAssessedTax,quarter,2019-04-01,2019-06-30,,us-gaap:AdvertisingMember,srt:ProductOrServiceAxis,false,16624000000,,Advertising
+RevenueFromContractWithCustomerExcludingAssessedTax,quarter,2019-04-01,2019-06-30,,us-gaap:ServiceOtherMember,srt:ProductOrServiceAxis,false,262000000,,Other revenue
+RevenueFromContractWithCustomerExcludingAssessedTax,quarter,2020-04-01,2020-06-30,,,,false,18687000000,,
+RevenueFromContractWithCustomerExcludingAssessedTax,quarter,2020-04-01,2020-06-30,,,,false,18687000000,,
+RevenueFromContractWithCustomerExcludingAssessedTax,quarter,2020-04-01,2020-06-30,,,,false,18687000000,,
+RevenueFromContractWithCustomerExcludingAssessedTax,quarter,2020-04-01,2020-06-30,,us-gaap:AdvertisingMember,srt:ProductOrServiceAxis,false,18321000000,,Advertising
+RevenueFromContractWithCustomerExcludingAssessedTax,quarter,2020-04-01,2020-06-30,,us-gaap:ServiceOtherMember,srt:ProductOrServiceAxis,false,366000000,,Other revenue

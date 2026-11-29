@@ -1,0 +1,45 @@
+concept,period,start,end,segment,product,axis,consolidated,value,segment_label,product_label
+Revenues,nine_months,2019-01-28,2019-10-27,,,,false,7813000000,,
+Revenues,nine_months,2019-01-28,2019-10-27,,,,false,7813000000,,
+Revenues,nine_months,2019-01-28,2019-10-27,,,,false,7813000000,,
+Revenues,nine_months,2019-01-28,2019-10-27,,,,false,7813000000,,
+Revenues,nine_months,2019-01-28,2019-10-27,,nvda:AutomotiveMember,srt:ProductOrServiceAxis,false,537000000,,Automotive
+Revenues,nine_months,2019-01-28,2019-10-27,,nvda:DataCenterMember,srt:ProductOrServiceAxis,false,2015000000,,Data Center
+Revenues,nine_months,2019-01-28,2019-10-27,,nvda:GamingMember,srt:ProductOrServiceAxis,false,4027000000,,Gaming
+Revenues,nine_months,2019-01-28,2019-10-27,,nvda:OEMAndOtherMember,srt:ProductOrServiceAxis,false,353000000,,OEM and Other
+Revenues,nine_months,2019-01-28,2019-10-27,,nvda:ProfessionalVisualizationMember,srt:ProductOrServiceAxis,false,881000000,,Professional Visualization
+Revenues,nine_months,2019-01-28,2019-10-27,nvda:ComputeAndNetworkingMember,,,true,2258000000,Compute & Networking,
+Revenues,nine_months,2019-01-28,2019-10-27,nvda:GraphicsMember,,,true,5555000000,Graphics,
+Revenues,quarter,2019-07-29,2019-10-27,,,,false,3014000000,,
+Revenues,quarter,2019-07-29,2019-10-27,,,,false,3014000000,,
+Revenues,quarter,2019-07-29,2019-10-27,,,,false,3014000000,,
+Revenues,quarter,2019-07-29,2019-10-27,,,,false,3014000000,,
+Revenues,quarter,2019-07-29,2019-10-27,,nvda:AutomotiveMember,srt:ProductOrServiceAxis,false,162000000,,Automotive
+Revenues,quarter,2019-07-29,2019-10-27,,nvda:DataCenterMember,srt:ProductOrServiceAxis,false,726000000,,Data Center
+Revenues,quarter,2019-07-29,2019-10-27,,nvda:GamingMember,srt:ProductOrServiceAxis,false,1659000000,,Gaming
+Revenues,quarter,2019-07-29,2019-10-27,,nvda:OEMAndOtherMember,srt:ProductOrServiceAxis,false,143000000,,OEM and Other
+Revenues,quarter,2019-07-29,2019-10-27,,nvda:ProfessionalVisualizationMember,srt:ProductOrServiceAxis,false,324000000,,Professional Visualization
+Revenues,quarter,2019-07-29,2019-10-27,nvda:ComputeAndNetworkingMember,,,true,788000000,Compute & Networking,
+Revenues,quarter,2019-07-29,2019-10-27,nvda:GraphicsMember,,,true,2226000000,Graphics,
+Revenues,nine_months,2020-01-27,2020-10-25,,,,false,11672000000,,
+Revenues,nine_months,2020-01-27,2020-10-25,,,,false,11672000000,,
+Revenues,nine_months,2020-01-27,2020-10-25,,,,false,11672000000,,
+Revenues,nine_months,2020-01-27,2020-10-25,,,,false,11672000000,,
+Revenues,nine_months,2020-01-27,2020-10-25,,nvda:AutomotiveMember,srt:ProductOrServiceAxis,false,391000000,,Automotive
+Revenues,nine_months,2020-01-27,2020-10-25,,nvda:DataCenterMember,srt:ProductOrServiceAxis,false,4793000000,,Data Center
+Revenues,nine_months,2020-01-27,2020-10-25,,nvda:GamingMember,srt:ProductOrServiceAxis,false,5264000000,,Gaming
+Revenues,nine_months,2020-01-27,2020-10-25,,nvda:OEMAndOtherMember,srt:ProductOrServiceAxis,false,478000000,,OEM and Other
+Revenues,nine_months,2020-01-27,2020-10-25,,nvda:ProfessionalVisualizationMember,srt:ProductOrServiceAxis,false,746000000,,Professional Visualization
+Revenues,nine_months,2020-01-27,2020-10-25,nvda:ComputeAndNetworkingMember,,,true,4894000000,Compute & Networking,
+Revenues,nine_months,2020-01-27,2020-10-25,nvda:GraphicsMember,,,true,6778000000,Graphics,
+Revenues,quarter,2020-07-27,2020-10-25,,,,false,4726000000,,
+Revenues,quarter,2020-07-27,2020-10-25,,,,false,4726000000,,
+Revenues,quarter,2020-07-27,2020-10-25,,,,false,4726000000,,
+Revenues,quarter,2020-07-27,2020-10-25,,,,false,4726000000,,
+Revenues,quarter,2020-07-27,2020-10-25,,nvda:AutomotiveMember,srt:ProductOrServiceAxis,false,125000000,,Automotive
+Revenues,quarter,2020-07-27,2020-10-25,,nvda:DataCenterMember,srt:ProductOrServiceAxis,false,1900000000,,Data Center
+Revenues,quarter,2020-07-27,2020-10-25,,nvda:GamingMember,srt:ProductOrServiceAxis,false,2271000000,,Gaming
+Revenues,quarter,2020-07-27,2020-10-25,,nvda:OEMAndOtherMember,srt:ProductOrServiceAxis,false,194000000,,OEM and Other
+Revenues,quarter,2020-07-27,2020-10-25,,nvda:ProfessionalVisualizationMember,srt:ProductOrServiceAxis,false,236000000,,Professional Visualization
+Revenues,quarter,2020-07-27,2020-10-25,nvda:ComputeAndNetworkingMember,,,true,1939000000,Compute & Networking,
+Revenues,quarter,2020-07-27,2020-10-25,nvda:GraphicsMember,,,true,2787000000,Graphics,

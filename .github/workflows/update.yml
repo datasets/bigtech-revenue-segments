@@ -1,0 +1,40 @@
+# Refetches the six companies' 10-Q and 10-K filings from SEC EDGAR and rebuilds the CSVs.
+# The companies file at different times (Alphabet, Amazon, Meta and Microsoft in the last week of
+# January, April, July and October; Apple in early February, May, August and November; Nvidia in late
+# February, May, August and November), so this runs on the 5th and the 25th of every month and commits
+# only when the data changed. Only filings not yet in archive/filings.csv are downloaded.
+# The refresh cadence declared in datapackage.json is quarterly (each company reports once a quarter).
+# EDGAR requests send the User-Agent in scripts/fetch.mjs (SEC requires a contact email).
+name: update
+on:
+  schedule:
+    - cron: "37 13 5,25 * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: update
+  cancel-in-progress: false
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Fetch new 10-Q and 10-K filings from SEC EDGAR
+        run: node scripts/fetch.mjs
+      - name: Build CSVs
+        run: node scripts/build.mjs
+      - name: Commit if the data changed
+        run: |
+          if git diff --quiet -- data/; then
+            echo "Revenue data unchanged; nothing to commit"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/ archive/
+          git commit -m "Update Big Tech revenue by segment from SEC EDGAR ($(date -u +%Y-%m-%d))"
+          git push

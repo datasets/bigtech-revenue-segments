@@ -1,0 +1,21 @@
+concept,period,start,end,segment,product,axis,consolidated,value,segment_label,product_label
+Revenues,quarter,2025-01-27,2025-04-27,,,,false,44062000000,,
+Revenues,quarter,2025-01-27,2025-04-27,,,,true,44062000000,,
+Revenues,quarter,2025-01-27,2025-04-27,,,,false,44062000000,,
+Revenues,quarter,2025-01-27,2025-04-27,,,,false,44062000000,,
+Revenues,quarter,2025-01-27,2025-04-27,,nvda:AICloudsIndustrialEnterpriseMember,srt:ProductOrServiceAxis,false,21513000000,,"AI Clouds, Industrial, & Enterprise"
+Revenues,quarter,2025-01-27,2025-04-27,,nvda:DataCenterMember,srt:ProductOrServiceAxis,false,39112000000,,Data Center
+Revenues,quarter,2025-01-27,2025-04-27,,nvda:EdgeComputingMember,srt:ProductOrServiceAxis,false,4950000000,,Edge Computing
+Revenues,quarter,2025-01-27,2025-04-27,,nvda:HyperscaleMember,srt:ProductOrServiceAxis,false,17599000000,,Hyperscale
+Revenues,quarter,2025-01-27,2025-04-27,nvda:ComputeAndNetworkingSegmentMember,,,true,39589000000,Compute & Networking,
+Revenues,quarter,2025-01-27,2025-04-27,nvda:GraphicsSegmentMember,,,true,4473000000,Graphics,
+Revenues,quarter,2026-01-26,2026-04-26,,,,false,81615000000,,
+Revenues,quarter,2026-01-26,2026-04-26,,,,true,81615000000,,
+Revenues,quarter,2026-01-26,2026-04-26,,,,false,81615000000,,
+Revenues,quarter,2026-01-26,2026-04-26,,,,false,81615000000,,
+Revenues,quarter,2026-01-26,2026-04-26,,nvda:AICloudsIndustrialEnterpriseMember,srt:ProductOrServiceAxis,false,37377000000,,"AI Clouds, Industrial, & Enterprise"
+Revenues,quarter,2026-01-26,2026-04-26,,nvda:DataCenterMember,srt:ProductOrServiceAxis,false,75246000000,,Data Center
+Revenues,quarter,2026-01-26,2026-04-26,,nvda:EdgeComputingMember,srt:ProductOrServiceAxis,false,6369000000,,Edge Computing
+Revenues,quarter,2026-01-26,2026-04-26,,nvda:HyperscaleMember,srt:ProductOrServiceAxis,false,37869000000,,Hyperscale
+Revenues,quarter,2026-01-26,2026-04-26,nvda:ComputeAndNetworkingSegmentMember,,,true,74550000000,Compute & Networking,
+Revenues,quarter,2026-01-26,2026-04-26,nvda:GraphicsSegmentMember,,,true,7065000000,Graphics,

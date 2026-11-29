@@ -1,0 +1,42 @@
+concept,period,start,end,segment,product,axis,consolidated,value,segment_label,product_label
+Revenues,year,2015-09-27,2016-09-24,,,,false,215639000000,,
+Revenues,year,2015-09-27,2016-09-24,,aapl:IPadMember,srt:ProductOrServiceAxis,false,20628000000,,iPad
+Revenues,year,2015-09-27,2016-09-24,,aapl:IPhoneMember,srt:ProductOrServiceAxis,false,136700000000,,iPhone
+Revenues,year,2015-09-27,2016-09-24,,aapl:MacMember,srt:ProductOrServiceAxis,false,22831000000,,Mac
+Revenues,year,2015-09-27,2016-09-24,,us-gaap:ManufacturedProductOtherMember,srt:ProductOrServiceAxis,false,11132000000,,Other Products
+Revenues,year,2015-09-27,2016-09-24,,us-gaap:ServiceMember,srt:ProductOrServiceAxis,false,24348000000,,Services
+Revenues,year,2015-09-27,2016-09-24,aapl:AmericasSegmentMember,,,false,86613000000,Americas,
+Revenues,year,2015-09-27,2016-09-24,aapl:EuropeSegmentMember,,,false,49952000000,Europe,
+Revenues,year,2015-09-27,2016-09-24,aapl:GreaterChinaSegmentMember,,,false,48492000000,Greater China,
+Revenues,year,2015-09-27,2016-09-24,aapl:JapanSegmentMember,,,false,16928000000,Japan,
+Revenues,year,2015-09-27,2016-09-24,aapl:RestOfAsiaPacificSegmentMember,,,false,13654000000,Rest of Asia Pacific,
+Revenues,quarter,2016-09-25,2016-12-31,,,,false,78351000000,,
+Revenues,quarter,2017-01-01,2017-04-01,,,,false,52896000000,,
+Revenues,quarter,2017-04-02,2017-07-01,,,,false,45408000000,,
+Revenues,quarter,2017-07-02,2017-09-30,,,,false,52579000000,,
+Revenues,year,2016-09-25,2017-09-30,,,,false,229234000000,,
+Revenues,year,2016-09-25,2017-09-30,,aapl:IPadMember,srt:ProductOrServiceAxis,false,19222000000,,iPad
+Revenues,year,2016-09-25,2017-09-30,,aapl:IPhoneMember,srt:ProductOrServiceAxis,false,141319000000,,iPhone
+Revenues,year,2016-09-25,2017-09-30,,aapl:MacMember,srt:ProductOrServiceAxis,false,25850000000,,Mac
+Revenues,year,2016-09-25,2017-09-30,,us-gaap:ManufacturedProductOtherMember,srt:ProductOrServiceAxis,false,12863000000,,Other Products
+Revenues,year,2016-09-25,2017-09-30,,us-gaap:ServiceMember,srt:ProductOrServiceAxis,false,29980000000,,Services
+Revenues,year,2016-09-25,2017-09-30,aapl:AmericasSegmentMember,,,false,96600000000,Americas,
+Revenues,year,2016-09-25,2017-09-30,aapl:EuropeSegmentMember,,,false,54938000000,Europe,
+Revenues,year,2016-09-25,2017-09-30,aapl:GreaterChinaSegmentMember,,,false,44764000000,Greater China,
+Revenues,year,2016-09-25,2017-09-30,aapl:JapanSegmentMember,,,false,17733000000,Japan,
+Revenues,year,2016-09-25,2017-09-30,aapl:RestOfAsiaPacificSegmentMember,,,false,15199000000,Rest of Asia Pacific,
+Revenues,quarter,2017-10-01,2017-12-30,,,,false,88293000000,,
+Revenues,quarter,2017-12-31,2018-03-31,,,,false,61137000000,,
+Revenues,quarter,2018-04-01,2018-06-30,,,,false,53265000000,,
+Revenues,quarter,2018-07-01,2018-09-29,,,,false,62900000000,,
+Revenues,year,2017-10-01,2018-09-29,,,,false,265595000000,,
+Revenues,year,2017-10-01,2018-09-29,,aapl:IPadMember,srt:ProductOrServiceAxis,false,18805000000,,iPad
+Revenues,year,2017-10-01,2018-09-29,,aapl:IPhoneMember,srt:ProductOrServiceAxis,false,166699000000,,iPhone
+Revenues,year,2017-10-01,2018-09-29,,aapl:MacMember,srt:ProductOrServiceAxis,false,25484000000,,Mac
+Revenues,year,2017-10-01,2018-09-29,,us-gaap:ManufacturedProductOtherMember,srt:ProductOrServiceAxis,false,17417000000,,Other Products
+Revenues,year,2017-10-01,2018-09-29,,us-gaap:ServiceMember,srt:ProductOrServiceAxis,false,37190000000,,Services
+Revenues,year,2017-10-01,2018-09-29,aapl:AmericasSegmentMember,,,false,112093000000,Americas,
+Revenues,year,2017-10-01,2018-09-29,aapl:EuropeSegmentMember,,,false,62420000000,Europe,
+Revenues,year,2017-10-01,2018-09-29,aapl:GreaterChinaSegmentMember,,,false,51942000000,Greater China,
+Revenues,year,2017-10-01,2018-09-29,aapl:JapanSegmentMember,,,false,21733000000,Japan,
+Revenues,year,2017-10-01,2018-09-29,aapl:RestOfAsiaPacificSegmentMember,,,false,17407000000,Rest of Asia Pacific,

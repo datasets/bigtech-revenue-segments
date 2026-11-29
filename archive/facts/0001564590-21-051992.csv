@@ -1,0 +1,39 @@
+concept,period,start,end,segment,product,axis,consolidated,value,segment_label,product_label
+RevenueFromContractWithCustomerExcludingAssessedTax,quarter,2020-07-01,2020-09-30,,,,false,37154000000,,
+RevenueFromContractWithCustomerExcludingAssessedTax,quarter,2020-07-01,2020-09-30,,,,false,37154000000,,
+RevenueFromContractWithCustomerExcludingAssessedTax,quarter,2020-07-01,2020-09-30,,,,false,37154000000,,
+RevenueFromContractWithCustomerExcludingAssessedTax,quarter,2020-07-01,2020-09-30,,,,false,37154000000,,
+RevenueFromContractWithCustomerExcludingAssessedTax,quarter,2020-07-01,2020-09-30,,msft:DevicesMember,srt:ProductOrServiceAxis,false,1620000000,,Devices
+RevenueFromContractWithCustomerExcludingAssessedTax,quarter,2020-07-01,2020-09-30,,msft:EnterpriseServicesMember,srt:ProductOrServiceAxis,false,1637000000,,Enterprise Services
+RevenueFromContractWithCustomerExcludingAssessedTax,quarter,2020-07-01,2020-09-30,,msft:GamingMember,srt:ProductOrServiceAxis,false,3092000000,,Gaming
+RevenueFromContractWithCustomerExcludingAssessedTax,quarter,2020-07-01,2020-09-30,,msft:LinkedInCorporationMember,srt:ProductOrServiceAxis,false,2206000000,,LinkedIn
+RevenueFromContractWithCustomerExcludingAssessedTax,quarter,2020-07-01,2020-09-30,,msft:MicrosoftCloudMember,msft:ProductsOrServicesSecondaryCategorizationAxis,false,15200000000,,Microsoft Cloud
+RevenueFromContractWithCustomerExcludingAssessedTax,quarter,2020-07-01,2020-09-30,,msft:OfficeProductsAndCloudServicesMember,srt:ProductOrServiceAxis,false,9278000000,,Office Products and Cloud Services
+RevenueFromContractWithCustomerExcludingAssessedTax,quarter,2020-07-01,2020-09-30,,msft:OtherProductsAndServicesMember,srt:ProductOrServiceAxis,false,1032000000,,Other
+RevenueFromContractWithCustomerExcludingAssessedTax,quarter,2020-07-01,2020-09-30,,msft:SearchAndNewsAdvertisingMember,srt:ProductOrServiceAxis,false,1943000000,,Search and News Advertising
+RevenueFromContractWithCustomerExcludingAssessedTax,quarter,2020-07-01,2020-09-30,,msft:ServerProductsAndCloudServicesMember,srt:ProductOrServiceAxis,false,11195000000,,Server Products and Cloud Services
+RevenueFromContractWithCustomerExcludingAssessedTax,quarter,2020-07-01,2020-09-30,,msft:WindowsMember,srt:ProductOrServiceAxis,false,5151000000,,Windows
+RevenueFromContractWithCustomerExcludingAssessedTax,quarter,2020-07-01,2020-09-30,,us-gaap:ProductMember,srt:ProductOrServiceAxis,false,15803000000,,Product
+RevenueFromContractWithCustomerExcludingAssessedTax,quarter,2020-07-01,2020-09-30,,us-gaap:ServiceOtherMember,srt:ProductOrServiceAxis,false,21351000000,,Service and Other
+RevenueFromContractWithCustomerExcludingAssessedTax,quarter,2020-07-01,2020-09-30,msft:IntelligentCloudMember,,,false,12986000000,Intelligent Cloud,
+RevenueFromContractWithCustomerExcludingAssessedTax,quarter,2020-07-01,2020-09-30,msft:MorePersonalComputingMember,,,false,11849000000,More Personal Computing,
+RevenueFromContractWithCustomerExcludingAssessedTax,quarter,2020-07-01,2020-09-30,msft:ProductivityAndBusinessProcessesMember,,,false,12319000000,Productivity and Business Processes,
+RevenueFromContractWithCustomerExcludingAssessedTax,quarter,2021-07-01,2021-09-30,,,,false,45317000000,,
+RevenueFromContractWithCustomerExcludingAssessedTax,quarter,2021-07-01,2021-09-30,,,,false,45317000000,,
+RevenueFromContractWithCustomerExcludingAssessedTax,quarter,2021-07-01,2021-09-30,,,,false,45317000000,,
+RevenueFromContractWithCustomerExcludingAssessedTax,quarter,2021-07-01,2021-09-30,,,,false,45317000000,,
+RevenueFromContractWithCustomerExcludingAssessedTax,quarter,2021-07-01,2021-09-30,,msft:DevicesMember,srt:ProductOrServiceAxis,false,1361000000,,Devices
+RevenueFromContractWithCustomerExcludingAssessedTax,quarter,2021-07-01,2021-09-30,,msft:EnterpriseServicesMember,srt:ProductOrServiceAxis,false,1791000000,,Enterprise Services
+RevenueFromContractWithCustomerExcludingAssessedTax,quarter,2021-07-01,2021-09-30,,msft:GamingMember,srt:ProductOrServiceAxis,false,3593000000,,Gaming
+RevenueFromContractWithCustomerExcludingAssessedTax,quarter,2021-07-01,2021-09-30,,msft:LinkedInCorporationMember,srt:ProductOrServiceAxis,false,3136000000,,LinkedIn
+RevenueFromContractWithCustomerExcludingAssessedTax,quarter,2021-07-01,2021-09-30,,msft:MicrosoftCloudMember,msft:ProductsOrServicesSecondaryCategorizationAxis,false,20700000000,,Microsoft Cloud
+RevenueFromContractWithCustomerExcludingAssessedTax,quarter,2021-07-01,2021-09-30,,msft:OfficeProductsAndCloudServicesMember,srt:ProductOrServiceAxis,false,10808000000,,Office Products and Cloud Services
+RevenueFromContractWithCustomerExcludingAssessedTax,quarter,2021-07-01,2021-09-30,,msft:OtherProductsAndServicesMember,srt:ProductOrServiceAxis,false,1227000000,,Other
+RevenueFromContractWithCustomerExcludingAssessedTax,quarter,2021-07-01,2021-09-30,,msft:SearchAndNewsAdvertisingMember,srt:ProductOrServiceAxis,false,2656000000,,Search and News Advertising
+RevenueFromContractWithCustomerExcludingAssessedTax,quarter,2021-07-01,2021-09-30,,msft:ServerProductsAndCloudServicesMember,srt:ProductOrServiceAxis,false,15069000000,,Server Products and Cloud Services
+RevenueFromContractWithCustomerExcludingAssessedTax,quarter,2021-07-01,2021-09-30,,msft:WindowsMember,srt:ProductOrServiceAxis,false,5676000000,,Windows
+RevenueFromContractWithCustomerExcludingAssessedTax,quarter,2021-07-01,2021-09-30,,us-gaap:ProductMember,srt:ProductOrServiceAxis,false,16631000000,,Product
+RevenueFromContractWithCustomerExcludingAssessedTax,quarter,2021-07-01,2021-09-30,,us-gaap:ServiceOtherMember,srt:ProductOrServiceAxis,false,28686000000,,Service and Other
+RevenueFromContractWithCustomerExcludingAssessedTax,quarter,2021-07-01,2021-09-30,msft:IntelligentCloudMember,,,false,16964000000,Intelligent Cloud,
+RevenueFromContractWithCustomerExcludingAssessedTax,quarter,2021-07-01,2021-09-30,msft:MorePersonalComputingMember,,,false,13314000000,More Personal Computing,
+RevenueFromContractWithCustomerExcludingAssessedTax,quarter,2021-07-01,2021-09-30,msft:ProductivityAndBusinessProcessesMember,,,false,15039000000,Productivity and Business Processes,

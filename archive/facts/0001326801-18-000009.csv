@@ -1,0 +1,4 @@
+concept,period,start,end,segment,product,axis,consolidated,value,segment_label,product_label
+Revenues,year,2015-01-01,2015-12-31,,,,false,17928000000,,
+Revenues,year,2016-01-01,2016-12-31,,,,false,27638000000,,
+Revenues,year,2017-01-01,2017-12-31,,,,false,40653000000,,

@@ -1,0 +1,7 @@
+concept,period,start,end,segment,product,axis,consolidated,value,segment_label,product_label
+RevenueFromContractWithCustomerExcludingAssessedTax,quarter,2018-01-01,2018-03-31,,,,false,11966000000,,
+RevenueFromContractWithCustomerExcludingAssessedTax,quarter,2018-01-01,2018-03-31,,fb:PaymentsandOtherFeesMember,srt:ProductOrServiceAxis,false,171000000,,Payments and other fees
+RevenueFromContractWithCustomerExcludingAssessedTax,quarter,2018-01-01,2018-03-31,,us-gaap:AdvertisingMember,srt:ProductOrServiceAxis,false,11795000000,,Advertising
+RevenueFromContractWithCustomerExcludingAssessedTax,quarter,2019-01-01,2019-03-31,,,,false,15077000000,,
+RevenueFromContractWithCustomerExcludingAssessedTax,quarter,2019-01-01,2019-03-31,,fb:PaymentsandOtherFeesMember,srt:ProductOrServiceAxis,false,165000000,,Payments and other fees
+RevenueFromContractWithCustomerExcludingAssessedTax,quarter,2019-01-01,2019-03-31,,us-gaap:AdvertisingMember,srt:ProductOrServiceAxis,false,14912000000,,Advertising

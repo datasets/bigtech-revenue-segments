@@ -1,0 +1,31 @@
+concept,period,start,end,segment,product,axis,consolidated,value,segment_label,product_label
+RevenueFromContractWithCustomerExcludingAssessedTax,year,2019-01-01,2019-12-31,,,,false,70697000000,,
+RevenueFromContractWithCustomerExcludingAssessedTax,year,2019-01-01,2019-12-31,,,,false,70697000000,,
+RevenueFromContractWithCustomerExcludingAssessedTax,year,2019-01-01,2019-12-31,,,,false,70697000000,,
+RevenueFromContractWithCustomerExcludingAssessedTax,year,2019-01-01,2019-12-31,,,,false,70697000000,,
+RevenueFromContractWithCustomerExcludingAssessedTax,year,2019-01-01,2019-12-31,fb:FamilyOfAppsMember,,,false,70196000000,Family of Apps,
+RevenueFromContractWithCustomerExcludingAssessedTax,year,2019-01-01,2019-12-31,fb:FamilyOfAppsMember,,,false,70196000000,Family of Apps,
+RevenueFromContractWithCustomerExcludingAssessedTax,year,2019-01-01,2019-12-31,fb:FamilyOfAppsMember,us-gaap:AdvertisingMember,srt:ProductOrServiceAxis,false,69655000000,Family of Apps,Advertising
+RevenueFromContractWithCustomerExcludingAssessedTax,year,2019-01-01,2019-12-31,fb:FamilyOfAppsMember,us-gaap:ServiceOtherMember,srt:ProductOrServiceAxis,false,541000000,Family of Apps,Other revenue
+RevenueFromContractWithCustomerExcludingAssessedTax,year,2019-01-01,2019-12-31,fb:RealityLabsMember,,,false,501000000,Reality Labs,
+RevenueFromContractWithCustomerExcludingAssessedTax,year,2019-01-01,2019-12-31,fb:RealityLabsMember,,,false,501000000,Reality Labs,
+RevenueFromContractWithCustomerExcludingAssessedTax,year,2020-01-01,2020-12-31,,,,false,85965000000,,
+RevenueFromContractWithCustomerExcludingAssessedTax,year,2020-01-01,2020-12-31,,,,false,85965000000,,
+RevenueFromContractWithCustomerExcludingAssessedTax,year,2020-01-01,2020-12-31,,,,false,85965000000,,
+RevenueFromContractWithCustomerExcludingAssessedTax,year,2020-01-01,2020-12-31,,,,false,85965000000,,
+RevenueFromContractWithCustomerExcludingAssessedTax,year,2020-01-01,2020-12-31,fb:FamilyOfAppsMember,,,false,84826000000,Family of Apps,
+RevenueFromContractWithCustomerExcludingAssessedTax,year,2020-01-01,2020-12-31,fb:FamilyOfAppsMember,,,false,84826000000,Family of Apps,
+RevenueFromContractWithCustomerExcludingAssessedTax,year,2020-01-01,2020-12-31,fb:FamilyOfAppsMember,us-gaap:AdvertisingMember,srt:ProductOrServiceAxis,false,84169000000,Family of Apps,Advertising
+RevenueFromContractWithCustomerExcludingAssessedTax,year,2020-01-01,2020-12-31,fb:FamilyOfAppsMember,us-gaap:ServiceOtherMember,srt:ProductOrServiceAxis,false,657000000,Family of Apps,Other revenue
+RevenueFromContractWithCustomerExcludingAssessedTax,year,2020-01-01,2020-12-31,fb:RealityLabsMember,,,false,1139000000,Reality Labs,
+RevenueFromContractWithCustomerExcludingAssessedTax,year,2020-01-01,2020-12-31,fb:RealityLabsMember,,,false,1139000000,Reality Labs,
+RevenueFromContractWithCustomerExcludingAssessedTax,year,2021-01-01,2021-12-31,,,,false,117929000000,,
+RevenueFromContractWithCustomerExcludingAssessedTax,year,2021-01-01,2021-12-31,,,,false,117929000000,,
+RevenueFromContractWithCustomerExcludingAssessedTax,year,2021-01-01,2021-12-31,,,,false,117929000000,,
+RevenueFromContractWithCustomerExcludingAssessedTax,year,2021-01-01,2021-12-31,,,,false,117929000000,,
+RevenueFromContractWithCustomerExcludingAssessedTax,year,2021-01-01,2021-12-31,fb:FamilyOfAppsMember,,,false,115655000000,Family of Apps,
+RevenueFromContractWithCustomerExcludingAssessedTax,year,2021-01-01,2021-12-31,fb:FamilyOfAppsMember,,,false,115655000000,Family of Apps,
+RevenueFromContractWithCustomerExcludingAssessedTax,year,2021-01-01,2021-12-31,fb:FamilyOfAppsMember,us-gaap:AdvertisingMember,srt:ProductOrServiceAxis,false,114934000000,Family of Apps,Advertising
+RevenueFromContractWithCustomerExcludingAssessedTax,year,2021-01-01,2021-12-31,fb:FamilyOfAppsMember,us-gaap:ServiceOtherMember,srt:ProductOrServiceAxis,false,721000000,Family of Apps,Other revenue
+RevenueFromContractWithCustomerExcludingAssessedTax,year,2021-01-01,2021-12-31,fb:RealityLabsMember,,,false,2274000000,Reality Labs,
+RevenueFromContractWithCustomerExcludingAssessedTax,year,2021-01-01,2021-12-31,fb:RealityLabsMember,,,false,2274000000,Reality Labs,

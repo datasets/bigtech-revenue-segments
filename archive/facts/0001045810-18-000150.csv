@@ -1,0 +1,5 @@
+concept,period,start,end,segment,product,axis,consolidated,value,segment_label,product_label
+Revenues,nine_months,2017-01-30,2017-10-29,,,,false,6803000000,,
+Revenues,quarter,2017-07-31,2017-10-29,,,,false,2636000000,,
+Revenues,nine_months,2018-01-29,2018-10-28,,,,false,9511000000,,
+Revenues,quarter,2018-07-30,2018-10-28,,,,false,3181000000,,

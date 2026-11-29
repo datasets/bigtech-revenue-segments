@@ -1,0 +1,14 @@
+{
+  "retrieved": "2026-11-29",
+  "user_agent": "DataHub Research hello@datahub.io",
+  "submissions": [
+    "https://data.sec.gov/submissions/CIK0000320193.json",
+    "https://data.sec.gov/submissions/CIK0001018724.json",
+    "https://data.sec.gov/submissions/CIK0001652044.json",
+    "https://data.sec.gov/submissions/CIK0001326801.json",
+    "https://data.sec.gov/submissions/CIK0000789019.json",
+    "https://data.sec.gov/submissions/CIK0001045810.json"
+  ],
+  "filings": 247,
+  "extracts": 247
+}

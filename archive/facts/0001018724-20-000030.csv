@@ -1,0 +1,57 @@
+concept,period,start,end,segment,product,axis,consolidated,value,segment_label,product_label
+RevenueFromContractWithCustomerExcludingAssessedTax,nine_months,2019-01-01,2019-09-30,,,,false,193086000000,,
+RevenueFromContractWithCustomerExcludingAssessedTax,nine_months,2019-01-01,2019-09-30,,,,false,193086000000,,
+RevenueFromContractWithCustomerExcludingAssessedTax,nine_months,2019-01-01,2019-09-30,,,,false,193086000000,,
+RevenueFromContractWithCustomerExcludingAssessedTax,nine_months,2019-01-01,2019-09-30,,amzn:AmazonWebServicesMember,srt:ProductOrServiceAxis,false,25072000000,,AWS
+RevenueFromContractWithCustomerExcludingAssessedTax,nine_months,2019-01-01,2019-09-30,,amzn:OnlineStoresMember,srt:ProductOrServiceAxis,false,95590000000,,Online stores
+RevenueFromContractWithCustomerExcludingAssessedTax,nine_months,2019-01-01,2019-09-30,,amzn:OtherServicesMember,srt:ProductOrServiceAxis,false,9304000000,,Other
+RevenueFromContractWithCustomerExcludingAssessedTax,nine_months,2019-01-01,2019-09-30,,amzn:PhysicalStoresMember,srt:ProductOrServiceAxis,false,12829000000,,Physical stores
+RevenueFromContractWithCustomerExcludingAssessedTax,nine_months,2019-01-01,2019-09-30,,amzn:SubscriptionServicesMember,srt:ProductOrServiceAxis,false,13975000000,,Subscription services
+RevenueFromContractWithCustomerExcludingAssessedTax,nine_months,2019-01-01,2019-09-30,,amzn:ThirdPartySellerServicesMember,srt:ProductOrServiceAxis,false,36316000000,,Third-party seller services
+RevenueFromContractWithCustomerExcludingAssessedTax,nine_months,2019-01-01,2019-09-30,,us-gaap:ProductMember,srt:ProductOrServiceAxis,false,109866000000,,Product
+RevenueFromContractWithCustomerExcludingAssessedTax,nine_months,2019-01-01,2019-09-30,,us-gaap:ServiceMember,srt:ProductOrServiceAxis,false,83220000000,,Service
+RevenueFromContractWithCustomerExcludingAssessedTax,nine_months,2019-01-01,2019-09-30,amzn:AmazonWebServicesSegmentMember,,,false,25072000000,AWS,
+RevenueFromContractWithCustomerExcludingAssessedTax,nine_months,2019-01-01,2019-09-30,amzn:InternationalSegmentMember,,,false,50910000000,International,
+RevenueFromContractWithCustomerExcludingAssessedTax,nine_months,2019-01-01,2019-09-30,amzn:NorthAmericaSegmentMember,,,false,117104000000,North America,
+RevenueFromContractWithCustomerExcludingAssessedTax,quarter,2019-07-01,2019-09-30,,,,false,69981000000,,
+RevenueFromContractWithCustomerExcludingAssessedTax,quarter,2019-07-01,2019-09-30,,,,false,69981000000,,
+RevenueFromContractWithCustomerExcludingAssessedTax,quarter,2019-07-01,2019-09-30,,,,false,69981000000,,
+RevenueFromContractWithCustomerExcludingAssessedTax,quarter,2019-07-01,2019-09-30,,amzn:AmazonWebServicesMember,srt:ProductOrServiceAxis,false,8995000000,,AWS
+RevenueFromContractWithCustomerExcludingAssessedTax,quarter,2019-07-01,2019-09-30,,amzn:OnlineStoresMember,srt:ProductOrServiceAxis,false,35039000000,,Online stores
+RevenueFromContractWithCustomerExcludingAssessedTax,quarter,2019-07-01,2019-09-30,,amzn:OtherServicesMember,srt:ProductOrServiceAxis,false,3586000000,,Other
+RevenueFromContractWithCustomerExcludingAssessedTax,quarter,2019-07-01,2019-09-30,,amzn:PhysicalStoresMember,srt:ProductOrServiceAxis,false,4192000000,,Physical stores
+RevenueFromContractWithCustomerExcludingAssessedTax,quarter,2019-07-01,2019-09-30,,amzn:SubscriptionServicesMember,srt:ProductOrServiceAxis,false,4957000000,,Subscription services
+RevenueFromContractWithCustomerExcludingAssessedTax,quarter,2019-07-01,2019-09-30,,amzn:ThirdPartySellerServicesMember,srt:ProductOrServiceAxis,false,13212000000,,Third-party seller services
+RevenueFromContractWithCustomerExcludingAssessedTax,quarter,2019-07-01,2019-09-30,,us-gaap:ProductMember,srt:ProductOrServiceAxis,false,39726000000,,Product
+RevenueFromContractWithCustomerExcludingAssessedTax,quarter,2019-07-01,2019-09-30,,us-gaap:ServiceMember,srt:ProductOrServiceAxis,false,30255000000,,Service
+RevenueFromContractWithCustomerExcludingAssessedTax,quarter,2019-07-01,2019-09-30,amzn:AmazonWebServicesSegmentMember,,,false,8995000000,AWS,
+RevenueFromContractWithCustomerExcludingAssessedTax,quarter,2019-07-01,2019-09-30,amzn:InternationalSegmentMember,,,false,18348000000,International,
+RevenueFromContractWithCustomerExcludingAssessedTax,quarter,2019-07-01,2019-09-30,amzn:NorthAmericaSegmentMember,,,false,42638000000,North America,
+RevenueFromContractWithCustomerExcludingAssessedTax,nine_months,2020-01-01,2020-09-30,,,,false,260509000000,,
+RevenueFromContractWithCustomerExcludingAssessedTax,nine_months,2020-01-01,2020-09-30,,,,false,260509000000,,
+RevenueFromContractWithCustomerExcludingAssessedTax,nine_months,2020-01-01,2020-09-30,,,,false,260509000000,,
+RevenueFromContractWithCustomerExcludingAssessedTax,nine_months,2020-01-01,2020-09-30,,amzn:AmazonWebServicesMember,srt:ProductOrServiceAxis,false,32628000000,,AWS
+RevenueFromContractWithCustomerExcludingAssessedTax,nine_months,2020-01-01,2020-09-30,,amzn:OnlineStoresMember,srt:ProductOrServiceAxis,false,130899000000,,Online stores
+RevenueFromContractWithCustomerExcludingAssessedTax,nine_months,2020-01-01,2020-09-30,,amzn:OtherServicesMember,srt:ProductOrServiceAxis,false,13514000000,,Other
+RevenueFromContractWithCustomerExcludingAssessedTax,nine_months,2020-01-01,2020-09-30,,amzn:PhysicalStoresMember,srt:ProductOrServiceAxis,false,12201000000,,Physical stores
+RevenueFromContractWithCustomerExcludingAssessedTax,nine_months,2020-01-01,2020-09-30,,amzn:SubscriptionServicesMember,srt:ProductOrServiceAxis,false,18146000000,,Subscription services
+RevenueFromContractWithCustomerExcludingAssessedTax,nine_months,2020-01-01,2020-09-30,,amzn:ThirdPartySellerServicesMember,srt:ProductOrServiceAxis,false,53121000000,,Third-party seller services
+RevenueFromContractWithCustomerExcludingAssessedTax,nine_months,2020-01-01,2020-09-30,,us-gaap:ProductMember,srt:ProductOrServiceAxis,false,144859000000,,Product
+RevenueFromContractWithCustomerExcludingAssessedTax,nine_months,2020-01-01,2020-09-30,,us-gaap:ServiceMember,srt:ProductOrServiceAxis,false,115650000000,,Service
+RevenueFromContractWithCustomerExcludingAssessedTax,nine_months,2020-01-01,2020-09-30,amzn:AmazonWebServicesSegmentMember,,,false,32628000000,AWS,
+RevenueFromContractWithCustomerExcludingAssessedTax,nine_months,2020-01-01,2020-09-30,amzn:InternationalSegmentMember,,,false,66945000000,International,
+RevenueFromContractWithCustomerExcludingAssessedTax,nine_months,2020-01-01,2020-09-30,amzn:NorthAmericaSegmentMember,,,false,160936000000,North America,
+RevenueFromContractWithCustomerExcludingAssessedTax,quarter,2020-07-01,2020-09-30,,,,false,96145000000,,
+RevenueFromContractWithCustomerExcludingAssessedTax,quarter,2020-07-01,2020-09-30,,,,false,96145000000,,
+RevenueFromContractWithCustomerExcludingAssessedTax,quarter,2020-07-01,2020-09-30,,,,false,96145000000,,
+RevenueFromContractWithCustomerExcludingAssessedTax,quarter,2020-07-01,2020-09-30,,amzn:AmazonWebServicesMember,srt:ProductOrServiceAxis,false,11601000000,,AWS
+RevenueFromContractWithCustomerExcludingAssessedTax,quarter,2020-07-01,2020-09-30,,amzn:OnlineStoresMember,srt:ProductOrServiceAxis,false,48350000000,,Online stores
+RevenueFromContractWithCustomerExcludingAssessedTax,quarter,2020-07-01,2020-09-30,,amzn:OtherServicesMember,srt:ProductOrServiceAxis,false,5398000000,,Other
+RevenueFromContractWithCustomerExcludingAssessedTax,quarter,2020-07-01,2020-09-30,,amzn:PhysicalStoresMember,srt:ProductOrServiceAxis,false,3788000000,,Physical stores
+RevenueFromContractWithCustomerExcludingAssessedTax,quarter,2020-07-01,2020-09-30,,amzn:SubscriptionServicesMember,srt:ProductOrServiceAxis,false,6572000000,,Subscription services
+RevenueFromContractWithCustomerExcludingAssessedTax,quarter,2020-07-01,2020-09-30,,amzn:ThirdPartySellerServicesMember,srt:ProductOrServiceAxis,false,20436000000,,Third-party seller services
+RevenueFromContractWithCustomerExcludingAssessedTax,quarter,2020-07-01,2020-09-30,,us-gaap:ProductMember,srt:ProductOrServiceAxis,false,52774000000,,Product
+RevenueFromContractWithCustomerExcludingAssessedTax,quarter,2020-07-01,2020-09-30,,us-gaap:ServiceMember,srt:ProductOrServiceAxis,false,43371000000,,Service
+RevenueFromContractWithCustomerExcludingAssessedTax,quarter,2020-07-01,2020-09-30,amzn:AmazonWebServicesSegmentMember,,,false,11601000000,AWS,
+RevenueFromContractWithCustomerExcludingAssessedTax,quarter,2020-07-01,2020-09-30,amzn:InternationalSegmentMember,,,false,25171000000,International,
+RevenueFromContractWithCustomerExcludingAssessedTax,quarter,2020-07-01,2020-09-30,amzn:NorthAmericaSegmentMember,,,false,59373000000,North America,

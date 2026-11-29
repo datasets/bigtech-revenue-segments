@@ -1,0 +1,35 @@
+concept,period,start,end,segment,product,axis,consolidated,value,segment_label,product_label
+RevenueFromContractWithCustomerExcludingAssessedTax,quarter,2025-07-01,2025-09-30,,,,false,77673000000,,
+RevenueFromContractWithCustomerExcludingAssessedTax,quarter,2025-07-01,2025-09-30,,,,false,77673000000,,
+RevenueFromContractWithCustomerExcludingAssessedTax,quarter,2025-07-01,2025-09-30,,,,false,77673000000,,
+RevenueFromContractWithCustomerExcludingAssessedTax,quarter,2025-07-01,2025-09-30,,,,false,77673000000,,
+RevenueFromContractWithCustomerExcludingAssessedTax,quarter,2025-07-01,2025-09-30,,msft:AzureMember,srt:ProductOrServiceAxis,false,22384000000,,Azure
+RevenueFromContractWithCustomerExcludingAssessedTax,quarter,2025-07-01,2025-09-30,,msft:FrontierAndSupportServicesMember,srt:ProductOrServiceAxis,false,2022000000,,Frontier and support services
+RevenueFromContractWithCustomerExcludingAssessedTax,quarter,2025-07-01,2025-09-30,,msft:IndustrySolutionsMember,srt:ProductOrServiceAxis,false,4894000000,,Industry solutions
+RevenueFromContractWithCustomerExcludingAssessedTax,quarter,2025-07-01,2025-09-30,,msft:MicrosoftCloudMember,msft:ProductsOrServicesSecondaryCategorizationAxis,false,49100000000,,Microsoft Cloud
+RevenueFromContractWithCustomerExcludingAssessedTax,quarter,2025-07-01,2025-09-30,,msft:MicrosoftThreeSixFiveCloudMember,srt:ProductOrServiceAxis,false,23694000000,,Microsoft 365 cloud
+RevenueFromContractWithCustomerExcludingAssessedTax,quarter,2025-07-01,2025-09-30,,msft:ProductivityAndServerLicensingMember,srt:ProductOrServiceAxis,false,8678000000,,Productivity and server licensing
+RevenueFromContractWithCustomerExcludingAssessedTax,quarter,2025-07-01,2025-09-30,,msft:SearchAndAdvertisingMember,srt:ProductOrServiceAxis,false,5942000000,,Search and advertising
+RevenueFromContractWithCustomerExcludingAssessedTax,quarter,2025-07-01,2025-09-30,,msft:WindowsOEMAndDevicesMember,srt:ProductOrServiceAxis,false,4551000000,,Windows OEM and devices
+RevenueFromContractWithCustomerExcludingAssessedTax,quarter,2025-07-01,2025-09-30,,msft:XBOXMember,srt:ProductOrServiceAxis,false,5508000000,,XBOX
+RevenueFromContractWithCustomerExcludingAssessedTax,quarter,2025-07-01,2025-09-30,,us-gaap:ProductMember,srt:ProductOrServiceAxis,false,15922000000,,Product
+RevenueFromContractWithCustomerExcludingAssessedTax,quarter,2025-07-01,2025-09-30,,us-gaap:ServiceOtherMember,srt:ProductOrServiceAxis,false,61751000000,,Service and Other
+RevenueFromContractWithCustomerExcludingAssessedTax,quarter,2025-07-01,2025-09-30,msft:AgentsAndInfraMember,,,false,61672000000,Agents and Infra,
+RevenueFromContractWithCustomerExcludingAssessedTax,quarter,2025-07-01,2025-09-30,msft:DevicesAndConsumerMember,,,false,16001000000,Devices and Consumer,
+RevenueFromContractWithCustomerExcludingAssessedTax,quarter,2026-07-01,2026-09-30,,,,false,92279000000,,
+RevenueFromContractWithCustomerExcludingAssessedTax,quarter,2026-07-01,2026-09-30,,,,false,92279000000,,
+RevenueFromContractWithCustomerExcludingAssessedTax,quarter,2026-07-01,2026-09-30,,,,false,92279000000,,
+RevenueFromContractWithCustomerExcludingAssessedTax,quarter,2026-07-01,2026-09-30,,,,false,92279000000,,
+RevenueFromContractWithCustomerExcludingAssessedTax,quarter,2026-07-01,2026-09-30,,msft:AzureMember,srt:ProductOrServiceAxis,false,33165000000,,Azure
+RevenueFromContractWithCustomerExcludingAssessedTax,quarter,2026-07-01,2026-09-30,,msft:FrontierAndSupportServicesMember,srt:ProductOrServiceAxis,false,2108000000,,Frontier and support services
+RevenueFromContractWithCustomerExcludingAssessedTax,quarter,2026-07-01,2026-09-30,,msft:IndustrySolutionsMember,srt:ProductOrServiceAxis,false,5337000000,,Industry solutions
+RevenueFromContractWithCustomerExcludingAssessedTax,quarter,2026-07-01,2026-09-30,,msft:MicrosoftCloudMember,msft:ProductsOrServicesSecondaryCategorizationAxis,false,63900000000,,Microsoft Cloud
+RevenueFromContractWithCustomerExcludingAssessedTax,quarter,2026-07-01,2026-09-30,,msft:MicrosoftThreeSixFiveCloudMember,srt:ProductOrServiceAxis,false,27778000000,,Microsoft 365 cloud
+RevenueFromContractWithCustomerExcludingAssessedTax,quarter,2026-07-01,2026-09-30,,msft:ProductivityAndServerLicensingMember,srt:ProductOrServiceAxis,false,8407000000,,Productivity and server licensing
+RevenueFromContractWithCustomerExcludingAssessedTax,quarter,2026-07-01,2026-09-30,,msft:SearchAndAdvertisingMember,srt:ProductOrServiceAxis,false,6554000000,,Search and advertising
+RevenueFromContractWithCustomerExcludingAssessedTax,quarter,2026-07-01,2026-09-30,,msft:WindowsOEMAndDevicesMember,srt:ProductOrServiceAxis,false,3551000000,,Windows OEM and devices
+RevenueFromContractWithCustomerExcludingAssessedTax,quarter,2026-07-01,2026-09-30,,msft:XBOXMember,srt:ProductOrServiceAxis,false,5379000000,,XBOX
+RevenueFromContractWithCustomerExcludingAssessedTax,quarter,2026-07-01,2026-09-30,,us-gaap:ProductMember,srt:ProductOrServiceAxis,false,14631000000,,Product
+RevenueFromContractWithCustomerExcludingAssessedTax,quarter,2026-07-01,2026-09-30,,us-gaap:ServiceOtherMember,srt:ProductOrServiceAxis,false,77648000000,,Service and Other
+RevenueFromContractWithCustomerExcludingAssessedTax,quarter,2026-07-01,2026-09-30,msft:AgentsAndInfraMember,,,false,76795000000,Agents and Infra,
+RevenueFromContractWithCustomerExcludingAssessedTax,quarter,2026-07-01,2026-09-30,msft:DevicesAndConsumerMember,,,false,15484000000,Devices and Consumer,

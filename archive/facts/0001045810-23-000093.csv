@@ -1,0 +1,23 @@
+concept,period,start,end,segment,product,axis,consolidated,value,segment_label,product_label
+Revenues,quarter,2022-01-31,2022-05-01,,,,false,8288000000,,
+Revenues,quarter,2022-01-31,2022-05-01,,,,false,8288000000,,
+Revenues,quarter,2022-01-31,2022-05-01,,,,false,8288000000,,
+Revenues,quarter,2022-01-31,2022-05-01,,,,false,8288000000,,
+Revenues,quarter,2022-01-31,2022-05-01,,nvda:AutomotiveMember,srt:ProductOrServiceAxis,false,138000000,,Automotive
+Revenues,quarter,2022-01-31,2022-05-01,,nvda:DataCenterMember,srt:ProductOrServiceAxis,false,3750000000,,Data Center
+Revenues,quarter,2022-01-31,2022-05-01,,nvda:GamingMember,srt:ProductOrServiceAxis,false,3620000000,,Gaming
+Revenues,quarter,2022-01-31,2022-05-01,,nvda:OEMAndOtherMember,srt:ProductOrServiceAxis,false,158000000,,OEM and Other
+Revenues,quarter,2022-01-31,2022-05-01,,nvda:ProfessionalVisualizationMember,srt:ProductOrServiceAxis,false,622000000,,Professional Visualization
+Revenues,quarter,2022-01-31,2022-05-01,nvda:ComputeAndNetworkingMember,,,true,3672000000,Compute & Networking,
+Revenues,quarter,2022-01-31,2022-05-01,nvda:GraphicsMember,,,true,4616000000,Graphics,
+Revenues,quarter,2023-01-30,2023-04-30,,,,false,7192000000,,
+Revenues,quarter,2023-01-30,2023-04-30,,,,false,7192000000,,
+Revenues,quarter,2023-01-30,2023-04-30,,,,false,7192000000,,
+Revenues,quarter,2023-01-30,2023-04-30,,,,false,7192000000,,
+Revenues,quarter,2023-01-30,2023-04-30,,nvda:AutomotiveMember,srt:ProductOrServiceAxis,false,296000000,,Automotive
+Revenues,quarter,2023-01-30,2023-04-30,,nvda:DataCenterMember,srt:ProductOrServiceAxis,false,4284000000,,Data Center
+Revenues,quarter,2023-01-30,2023-04-30,,nvda:GamingMember,srt:ProductOrServiceAxis,false,2240000000,,Gaming
+Revenues,quarter,2023-01-30,2023-04-30,,nvda:OEMAndOtherMember,srt:ProductOrServiceAxis,false,77000000,,OEM and Other
+Revenues,quarter,2023-01-30,2023-04-30,,nvda:ProfessionalVisualizationMember,srt:ProductOrServiceAxis,false,295000000,,Professional Visualization
+Revenues,quarter,2023-01-30,2023-04-30,nvda:ComputeAndNetworkingMember,,,true,4460000000,Compute & Networking,
+Revenues,quarter,2023-01-30,2023-04-30,nvda:GraphicsMember,,,true,2732000000,Graphics,

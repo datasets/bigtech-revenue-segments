@@ -1,0 +1,632 @@
+{
+  "name": "bigtech-revenue-segments",
+  "title": "Big Tech Revenue by Segment and Product, Quarterly and Annual (Apple, Alphabet, Amazon, Microsoft, Meta, Nvidia)",
+  "description": "Quarterly and annual revenue of Apple, Alphabet, Amazon, Microsoft, Meta and Nvidia, in total and by business segment and product or service line, exactly as each company tags it in the XBRL data of its 10-Q and 10-K filings with the US SEC, from fiscal 2016 to the latest quarter. Each row gives the value as most recently reported, keeps the first-reported value, and cites the filing's accession number and URL. Updated quarterly from SEC EDGAR.",
+  "version": "1.0.0",
+  "status": "monitored",
+  "homepage": "https://github.com/datasets/bigtech-revenue-segments",
+  "licenses": [
+    {
+      "name": "other-pd",
+      "title": "Public domain factual revenue figures. Source: the companies' filings, via SEC EDGAR. This label does not assert that the companies' complete filings are public domain. Revenue figures are facts, which US copyright does not protect, and the SEC says \"Information presented on sec.gov is considered public information and may be copied or further distributed by users of the web site without the SEC's permission. Please consider appropriate citation to the SEC as the source.\"",
+      "path": "https://www.sec.gov/about/privacy-information"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Apple 10-K and 10-Q filings, SEC EDGAR (CIK 0000320193)",
+      "path": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000320193"
+    },
+    {
+      "title": "Alphabet 10-K and 10-Q filings, SEC EDGAR (CIK 0001652044)",
+      "path": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001652044"
+    },
+    {
+      "title": "Amazon 10-K and 10-Q filings, SEC EDGAR (CIK 0001018724)",
+      "path": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001018724"
+    },
+    {
+      "title": "Microsoft 10-K and 10-Q filings, SEC EDGAR (CIK 0000789019)",
+      "path": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000789019"
+    },
+    {
+      "title": "Meta 10-K and 10-Q filings, SEC EDGAR (CIK 0001326801)",
+      "path": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001326801"
+    },
+    {
+      "title": "Nvidia 10-K and 10-Q filings, SEC EDGAR (CIK 0001045810)",
+      "path": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001045810"
+    }
+  ],
+  "keywords": [
+    "apple",
+    "alphabet",
+    "google",
+    "amazon",
+    "aws",
+    "microsoft",
+    "azure",
+    "meta",
+    "nvidia",
+    "revenue",
+    "segments",
+    "quarterly",
+    "xbrl",
+    "sec",
+    "edgar",
+    "company data"
+  ],
+  "upkeep": {
+    "mode": "living",
+    "refresh": "quarterly",
+    "workflow": ".github/workflows/update.yml"
+  },
+  "resources": [
+    {
+      "name": "revenue-quarterly",
+      "path": "data/revenue-quarterly.csv",
+      "title": "Revenue by company, fiscal quarter and segment or product line",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "description": "One row per company, fiscal quarter and series, USD millions: the value as most recently reported (fourth quarters derived as full year minus nine months), with the first-reported value.",
+      "schema": {
+        "fields": [
+          {
+            "name": "company",
+            "type": "string",
+            "description": "Company.",
+            "constraints": {
+              "required": true,
+              "enum": [
+                "Apple",
+                "Alphabet",
+                "Amazon",
+                "Microsoft",
+                "Meta",
+                "Nvidia"
+              ]
+            }
+          },
+          {
+            "name": "fiscal_year",
+            "type": "integer",
+            "description": "Fiscal year, named after the calendar year in which it ends (each company's own numbering): Apple's ends in late September, Microsoft's on 30 June, Nvidia's in late January; Alphabet, Amazon and Meta use the calendar year.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "fiscal_quarter",
+            "type": "string",
+            "description": "Fiscal quarter of the company's fiscal year.",
+            "constraints": {
+              "required": true,
+              "enum": [
+                "Q1",
+                "Q2",
+                "Q3",
+                "Q4"
+              ]
+            }
+          },
+          {
+            "name": "period_start",
+            "type": "date",
+            "description": "First day of the quarter."
+          },
+          {
+            "name": "period_end",
+            "type": "date",
+            "description": "Last day of the quarter."
+          },
+          {
+            "name": "kind",
+            "type": "string",
+            "description": "total: total revenue; segment: a business segment (StatementBusinessSegmentsAxis); product: a product or service line (ProductOrServiceAxis, or Microsoft's Microsoft Cloud axis).",
+            "constraints": {
+              "required": true,
+              "enum": [
+                "total",
+                "segment",
+                "product"
+              ]
+            }
+          },
+          {
+            "name": "series",
+            "type": "string",
+            "description": "Series name: the company's own label for the line in its latest filing that uses it."
+          },
+          {
+            "name": "label_as_reported",
+            "type": "string",
+            "description": "The company's label for the line in the cited filing."
+          },
+          {
+            "name": "parent_segment",
+            "type": "string",
+            "description": "For product lines tagged within a segment (e.g. Alphabet's within Google Services), the segment."
+          },
+          {
+            "name": "member",
+            "type": "string",
+            "description": "XBRL member (QName), with renamed members joined into one series (see README); 'total' for total revenue.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "value",
+            "type": "integer",
+            "description": "Revenue, USD millions.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "unit",
+            "type": "string",
+            "description": "Always 'USD millions'."
+          },
+          {
+            "name": "derived",
+            "type": "boolean",
+            "description": "True for fourth quarters, which no filing reports by segment: the 10-K's full year minus the nine months to the end of the third quarter in the 10-Q of the same fiscal year (minus_accession)."
+          },
+          {
+            "name": "accession",
+            "type": "string",
+            "description": "SEC accession number of the filing the value comes from (for a derived fourth quarter, the 10-K).",
+            "constraints": {
+              "required": true,
+              "pattern": "^\\d{10}-\\d{2}-\\d{6}$"
+            }
+          },
+          {
+            "name": "filing_url",
+            "type": "string",
+            "description": "Link to that filing's main document on SEC EDGAR.",
+            "format": "uri"
+          },
+          {
+            "name": "filed",
+            "type": "date",
+            "description": "Date the filing was made."
+          },
+          {
+            "name": "minus_accession",
+            "type": "string",
+            "description": "For a derived fourth quarter: accession number of the 10-Q whose nine-month figure was subtracted."
+          },
+          {
+            "name": "first_reported_value",
+            "type": "integer",
+            "description": "The value as first reported, USD millions."
+          },
+          {
+            "name": "first_reported_accession",
+            "type": "string",
+            "description": "Accession number of the filing that first reported it (for a derived fourth quarter, the 10-K of the first pair used)."
+          },
+          {
+            "name": "restated",
+            "type": "boolean",
+            "description": "True if a later filing changed the value."
+          },
+          {
+            "name": "is_aggregate",
+            "type": "boolean",
+            "description": "True for lines that sum or cut across other product lines (Products, Services, Google advertising, Microsoft Cloud, Nvidia Compute and Networking; Nvidia Data Center from FY2027). Do not add them to the lines within them."
+          },
+          {
+            "name": "headline",
+            "type": "boolean",
+            "description": "True for 13 series safe to quote on their own (see README)."
+          },
+          {
+            "name": "break_before",
+            "type": "boolean",
+            "description": "True if this quarter and the one before come from filings on different bases: a filing re-cast this quarter but not the previous one, so the change between them is partly a reporting change."
+          }
+        ],
+        "primaryKey": [
+          "company",
+          "fiscal_year",
+          "fiscal_quarter",
+          "kind",
+          "member"
+        ]
+      }
+    },
+    {
+      "name": "revenue-annual",
+      "path": "data/revenue-annual.csv",
+      "title": "Revenue by company, fiscal year and segment or product line (10-K)",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "description": "One row per company, fiscal year and series, USD millions: the value in the most recent 10-K that reports the year, with the first-reported value.",
+      "schema": {
+        "fields": [
+          {
+            "name": "company",
+            "type": "string",
+            "description": "Company.",
+            "constraints": {
+              "required": true,
+              "enum": [
+                "Apple",
+                "Alphabet",
+                "Amazon",
+                "Microsoft",
+                "Meta",
+                "Nvidia"
+              ]
+            }
+          },
+          {
+            "name": "fiscal_year",
+            "type": "integer",
+            "description": "Fiscal year, named after the calendar year in which it ends (each company's own numbering): Apple's ends in late September, Microsoft's on 30 June, Nvidia's in late January; Alphabet, Amazon and Meta use the calendar year.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "fiscal_year_end",
+            "type": "date",
+            "description": "Last day of the fiscal year."
+          },
+          {
+            "name": "kind",
+            "type": "string",
+            "description": "total: total revenue; segment: a business segment (StatementBusinessSegmentsAxis); product: a product or service line (ProductOrServiceAxis, or Microsoft's Microsoft Cloud axis).",
+            "constraints": {
+              "required": true,
+              "enum": [
+                "total",
+                "segment",
+                "product"
+              ]
+            }
+          },
+          {
+            "name": "series",
+            "type": "string",
+            "description": "Series name: the company's own label for the line in its latest filing that uses it."
+          },
+          {
+            "name": "label_as_reported",
+            "type": "string",
+            "description": "The company's label for the line in the cited filing."
+          },
+          {
+            "name": "parent_segment",
+            "type": "string",
+            "description": "For product lines tagged within a segment (e.g. Alphabet's within Google Services), the segment."
+          },
+          {
+            "name": "member",
+            "type": "string",
+            "description": "XBRL member (QName), with renamed members joined into one series (see README); 'total' for total revenue.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "value",
+            "type": "integer",
+            "description": "Revenue, USD millions.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "unit",
+            "type": "string",
+            "description": "Always 'USD millions'."
+          },
+          {
+            "name": "accession",
+            "type": "string",
+            "description": "SEC accession number of the most recent 10-K that reports the year.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "filing_url",
+            "type": "string",
+            "description": "Link to that filing's main document on SEC EDGAR.",
+            "format": "uri"
+          },
+          {
+            "name": "filed",
+            "type": "date",
+            "description": "Date the filing was made."
+          },
+          {
+            "name": "first_reported_value",
+            "type": "integer",
+            "description": "The value as first reported, USD millions."
+          },
+          {
+            "name": "first_reported_accession",
+            "type": "string",
+            "description": "Accession number of the 10-K that first reported it."
+          },
+          {
+            "name": "restated",
+            "type": "boolean",
+            "description": "True if a later 10-K changed the value."
+          },
+          {
+            "name": "is_aggregate",
+            "type": "boolean",
+            "description": "True for lines that sum or cut across other product lines (Products, Services, Google advertising, Microsoft Cloud, Nvidia Compute and Networking; Nvidia Data Center from FY2027). Do not add them to the lines within them."
+          },
+          {
+            "name": "headline",
+            "type": "boolean",
+            "description": "True for 13 series safe to quote on their own (see README)."
+          },
+          {
+            "name": "break_before",
+            "type": "boolean",
+            "description": "True if this year and the year before come from different 10-Ks and the later one restated this year but not the previous one (a basis break)."
+          }
+        ],
+        "primaryKey": [
+          "company",
+          "kind",
+          "member",
+          "fiscal_year"
+        ]
+      }
+    },
+    {
+      "name": "revenue-all-reported",
+      "path": "data/revenue-all-reported.csv",
+      "title": "Audit file: every revenue fact from every filing used",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "description": "Every quarterly, nine-month and annual revenue fact (total, segment, product) in every 10-Q and 10-K used, with its XBRL concept and member, so any value can be found in the filing.",
+      "schema": {
+        "fields": [
+          {
+            "name": "company",
+            "type": "string",
+            "description": "Company.",
+            "constraints": {
+              "required": true,
+              "enum": [
+                "Apple",
+                "Alphabet",
+                "Amazon",
+                "Microsoft",
+                "Meta",
+                "Nvidia"
+              ]
+            }
+          },
+          {
+            "name": "period",
+            "type": "string",
+            "description": "Length of the period the fact covers.",
+            "constraints": {
+              "required": true,
+              "enum": [
+                "quarter",
+                "nine_months",
+                "year"
+              ]
+            }
+          },
+          {
+            "name": "fiscal_year",
+            "type": "integer",
+            "description": "Fiscal year, named after the calendar year in which it ends (each company's own numbering): Apple's ends in late September, Microsoft's on 30 June, Nvidia's in late January; Alphabet, Amazon and Meta use the calendar year."
+          },
+          {
+            "name": "fiscal_quarter",
+            "type": "string",
+            "description": "Q1 to Q4 for a quarter, Q1-Q3 for nine months, FY for a year.",
+            "constraints": {
+              "enum": [
+                "Q1",
+                "Q2",
+                "Q3",
+                "Q4",
+                "Q1-Q3",
+                "FY"
+              ]
+            }
+          },
+          {
+            "name": "period_start",
+            "type": "date"
+          },
+          {
+            "name": "period_end",
+            "type": "date",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "kind",
+            "type": "string",
+            "description": "total: total revenue; segment: a business segment (StatementBusinessSegmentsAxis); product: a product or service line (ProductOrServiceAxis, or Microsoft's Microsoft Cloud axis).",
+            "constraints": {
+              "required": true,
+              "enum": [
+                "total",
+                "segment",
+                "product"
+              ]
+            }
+          },
+          {
+            "name": "series",
+            "type": "string",
+            "description": "Series name: the company's own label for the line in its latest filing that uses it."
+          },
+          {
+            "name": "label_as_reported",
+            "type": "string",
+            "description": "The company's label for the line in the cited filing."
+          },
+          {
+            "name": "parent_segment",
+            "type": "string",
+            "description": "For product lines tagged within a segment (e.g. Alphabet's within Google Services), the segment."
+          },
+          {
+            "name": "segment_member",
+            "type": "string",
+            "description": "XBRL segment member the fact is tagged with; 'none' if it has no segment.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "member",
+            "type": "string",
+            "description": "XBRL member (QName), with renamed members joined into one series (see README); 'total' for total revenue.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "member_as_reported",
+            "type": "string",
+            "description": "XBRL member as tagged in the filing ('total' for total revenue).",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "value",
+            "type": "integer",
+            "description": "Revenue, USD millions.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "unit",
+            "type": "string",
+            "description": "Always 'USD millions'."
+          },
+          {
+            "name": "concept",
+            "type": "string",
+            "description": "XBRL revenue concept."
+          },
+          {
+            "name": "form",
+            "type": "string",
+            "description": "10-K or 10-Q.",
+            "constraints": {
+              "enum": [
+                "10-K",
+                "10-Q"
+              ]
+            }
+          },
+          {
+            "name": "filed",
+            "type": "date",
+            "description": "Date the filing was made."
+          },
+          {
+            "name": "accession",
+            "type": "string",
+            "description": "SEC accession number of the filing.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "filing_url",
+            "type": "string",
+            "description": "Link to that filing's main document on SEC EDGAR.",
+            "format": "uri"
+          }
+        ],
+        "primaryKey": [
+          "accession",
+          "period",
+          "period_end",
+          "kind",
+          "member_as_reported",
+          "segment_member"
+        ]
+      }
+    }
+  ],
+  "views": [
+    {
+      "name": "nvidia-data-center",
+      "title": "Nvidia Data Center revenue by fiscal quarter (USD millions)",
+      "resources": [
+        "revenue-quarterly"
+      ],
+      "specType": "vega-lite",
+      "spec": {
+        "width": "container",
+        "height": 320,
+        "transform": [
+          {
+            "filter": "datum.company === 'Nvidia' && datum.series === 'Data Center'"
+          }
+        ],
+        "mark": {
+          "type": "bar"
+        },
+        "encoding": {
+          "x": {
+            "field": "period_end",
+            "type": "temporal",
+            "axis": {
+              "title": "Quarter ending"
+            }
+          },
+          "y": {
+            "field": "value",
+            "type": "quantitative",
+            "axis": {
+              "title": "Revenue, USD millions"
+            }
+          },
+          "tooltip": [
+            {
+              "field": "fiscal_year",
+              "type": "quantitative",
+              "format": "d",
+              "title": "Fiscal year"
+            },
+            {
+              "field": "fiscal_quarter",
+              "type": "nominal",
+              "title": "Quarter"
+            },
+            {
+              "field": "period_end",
+              "type": "temporal",
+              "title": "Quarter ending"
+            },
+            {
+              "field": "value",
+              "type": "quantitative",
+              "format": ",",
+              "title": "USD millions"
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

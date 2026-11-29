@@ -1,0 +1,5 @@
+concept,period,start,end,segment,product,axis,consolidated,value,segment_label,product_label
+RevenueFromContractWithCustomerExcludingAssessedTax,quarter,2017-01-01,2017-03-31,,,,false,8032000000,,
+Revenues,quarter,2017-01-01,2017-03-31,,,,false,8032000000,,
+RevenueFromContractWithCustomerExcludingAssessedTax,quarter,2018-01-01,2018-03-31,,,,false,11966000000,,
+Revenues,quarter,2018-01-01,2018-03-31,,,,false,11966000000,,

@@ -1,0 +1,13 @@
+concept,period,start,end,segment,product,axis,consolidated,value,segment_label,product_label
+SalesRevenueNet,quarter,2015-12-27,2016-03-26,,,,false,50557000000,,
+SalesRevenueNet,quarter,2015-12-27,2016-03-26,aapl:AmericasSegmentMember,,,false,19096000000,Americas,
+SalesRevenueNet,quarter,2015-12-27,2016-03-26,aapl:EuropeSegmentMember,,,false,11535000000,Europe,
+SalesRevenueNet,quarter,2015-12-27,2016-03-26,aapl:GreaterChinaSegmentMember,,,false,12486000000,Greater China,
+SalesRevenueNet,quarter,2015-12-27,2016-03-26,aapl:JapanSegmentMember,,,false,4281000000,Japan,
+SalesRevenueNet,quarter,2015-12-27,2016-03-26,aapl:RestOfAsiaPacificSegmentMember,,,false,3159000000,Rest of Asia Pacific,
+SalesRevenueNet,quarter,2017-01-01,2017-04-01,,,,false,52896000000,,
+SalesRevenueNet,quarter,2017-01-01,2017-04-01,aapl:AmericasSegmentMember,,,false,21157000000,Americas,
+SalesRevenueNet,quarter,2017-01-01,2017-04-01,aapl:EuropeSegmentMember,,,false,12733000000,Europe,
+SalesRevenueNet,quarter,2017-01-01,2017-04-01,aapl:GreaterChinaSegmentMember,,,false,10726000000,Greater China,
+SalesRevenueNet,quarter,2017-01-01,2017-04-01,aapl:JapanSegmentMember,,,false,4485000000,Japan,
+SalesRevenueNet,quarter,2017-01-01,2017-04-01,aapl:RestOfAsiaPacificSegmentMember,,,false,3795000000,Rest of Asia Pacific,

@@ -1,0 +1,61 @@
+concept,period,start,end,segment,product,axis,consolidated,value,segment_label,product_label
+RevenueFromContractWithCustomerExcludingAssessedTax,nine_months,2024-09-29,2025-06-28,,,,false,313695000000,,
+RevenueFromContractWithCustomerExcludingAssessedTax,nine_months,2024-09-29,2025-06-28,,,,false,313695000000,,
+RevenueFromContractWithCustomerExcludingAssessedTax,nine_months,2024-09-29,2025-06-28,,,,false,313695000000,,
+RevenueFromContractWithCustomerExcludingAssessedTax,nine_months,2024-09-29,2025-06-28,,aapl:IPadMember,srt:ProductOrServiceAxis,false,21071000000,,iPad
+RevenueFromContractWithCustomerExcludingAssessedTax,nine_months,2024-09-29,2025-06-28,,aapl:IPhoneMember,srt:ProductOrServiceAxis,false,160561000000,,iPhone
+RevenueFromContractWithCustomerExcludingAssessedTax,nine_months,2024-09-29,2025-06-28,,aapl:MacMember,srt:ProductOrServiceAxis,false,24982000000,,Mac
+RevenueFromContractWithCustomerExcludingAssessedTax,nine_months,2024-09-29,2025-06-28,,aapl:WearablesHomeandAccessoriesMember,srt:ProductOrServiceAxis,false,26673000000,,"Wearables, Home and Accessories"
+RevenueFromContractWithCustomerExcludingAssessedTax,nine_months,2024-09-29,2025-06-28,,us-gaap:ProductMember,srt:ProductOrServiceAxis,false,233287000000,,Products
+RevenueFromContractWithCustomerExcludingAssessedTax,nine_months,2024-09-29,2025-06-28,,us-gaap:ServiceMember,srt:ProductOrServiceAxis,false,80408000000,,Services
+RevenueFromContractWithCustomerExcludingAssessedTax,nine_months,2024-09-29,2025-06-28,,us-gaap:ServiceMember,srt:ProductOrServiceAxis,false,80408000000,,Services
+RevenueFromContractWithCustomerExcludingAssessedTax,nine_months,2024-09-29,2025-06-28,aapl:AmericasSegmentMember,,,true,134161000000,Americas,
+RevenueFromContractWithCustomerExcludingAssessedTax,nine_months,2024-09-29,2025-06-28,aapl:EuropeSegmentMember,,,true,82329000000,Europe,
+RevenueFromContractWithCustomerExcludingAssessedTax,nine_months,2024-09-29,2025-06-28,aapl:GreaterChinaSegmentMember,,,true,49884000000,Greater China,
+RevenueFromContractWithCustomerExcludingAssessedTax,nine_months,2024-09-29,2025-06-28,aapl:JapanSegmentMember,,,true,22067000000,Japan,
+RevenueFromContractWithCustomerExcludingAssessedTax,nine_months,2024-09-29,2025-06-28,aapl:RestOfAsiaPacificSegmentMember,,,true,25254000000,Rest of Asia Pacific,
+RevenueFromContractWithCustomerExcludingAssessedTax,quarter,2025-03-30,2025-06-28,,,,false,94036000000,,
+RevenueFromContractWithCustomerExcludingAssessedTax,quarter,2025-03-30,2025-06-28,,,,false,94036000000,,
+RevenueFromContractWithCustomerExcludingAssessedTax,quarter,2025-03-30,2025-06-28,,,,false,94036000000,,
+RevenueFromContractWithCustomerExcludingAssessedTax,quarter,2025-03-30,2025-06-28,,aapl:IPadMember,srt:ProductOrServiceAxis,false,6581000000,,iPad
+RevenueFromContractWithCustomerExcludingAssessedTax,quarter,2025-03-30,2025-06-28,,aapl:IPhoneMember,srt:ProductOrServiceAxis,false,44582000000,,iPhone
+RevenueFromContractWithCustomerExcludingAssessedTax,quarter,2025-03-30,2025-06-28,,aapl:MacMember,srt:ProductOrServiceAxis,false,8046000000,,Mac
+RevenueFromContractWithCustomerExcludingAssessedTax,quarter,2025-03-30,2025-06-28,,aapl:WearablesHomeandAccessoriesMember,srt:ProductOrServiceAxis,false,7404000000,,"Wearables, Home and Accessories"
+RevenueFromContractWithCustomerExcludingAssessedTax,quarter,2025-03-30,2025-06-28,,us-gaap:ProductMember,srt:ProductOrServiceAxis,false,66613000000,,Products
+RevenueFromContractWithCustomerExcludingAssessedTax,quarter,2025-03-30,2025-06-28,,us-gaap:ServiceMember,srt:ProductOrServiceAxis,false,27423000000,,Services
+RevenueFromContractWithCustomerExcludingAssessedTax,quarter,2025-03-30,2025-06-28,,us-gaap:ServiceMember,srt:ProductOrServiceAxis,false,27423000000,,Services
+RevenueFromContractWithCustomerExcludingAssessedTax,quarter,2025-03-30,2025-06-28,aapl:AmericasSegmentMember,,,true,41198000000,Americas,
+RevenueFromContractWithCustomerExcludingAssessedTax,quarter,2025-03-30,2025-06-28,aapl:EuropeSegmentMember,,,true,24014000000,Europe,
+RevenueFromContractWithCustomerExcludingAssessedTax,quarter,2025-03-30,2025-06-28,aapl:GreaterChinaSegmentMember,,,true,15369000000,Greater China,
+RevenueFromContractWithCustomerExcludingAssessedTax,quarter,2025-03-30,2025-06-28,aapl:JapanSegmentMember,,,true,5782000000,Japan,
+RevenueFromContractWithCustomerExcludingAssessedTax,quarter,2025-03-30,2025-06-28,aapl:RestOfAsiaPacificSegmentMember,,,true,7673000000,Rest of Asia Pacific,
+RevenueFromContractWithCustomerExcludingAssessedTax,nine_months,2025-09-28,2026-06-27,,,,false,364357000000,,
+RevenueFromContractWithCustomerExcludingAssessedTax,nine_months,2025-09-28,2026-06-27,,,,false,364357000000,,
+RevenueFromContractWithCustomerExcludingAssessedTax,nine_months,2025-09-28,2026-06-27,,,,false,364357000000,,
+RevenueFromContractWithCustomerExcludingAssessedTax,nine_months,2025-09-28,2026-06-27,,aapl:IPadMember,srt:ProductOrServiceAxis,false,21700000000,,iPad
+RevenueFromContractWithCustomerExcludingAssessedTax,nine_months,2025-09-28,2026-06-27,,aapl:IPhoneMember,srt:ProductOrServiceAxis,false,196515000000,,iPhone
+RevenueFromContractWithCustomerExcludingAssessedTax,nine_months,2025-09-28,2026-06-27,,aapl:MacMember,srt:ProductOrServiceAxis,false,27137000000,,Mac
+RevenueFromContractWithCustomerExcludingAssessedTax,nine_months,2025-09-28,2026-06-27,,aapl:WearablesHomeandAccessoriesMember,srt:ProductOrServiceAxis,false,27277000000,,"Wearables, Home and Accessories"
+RevenueFromContractWithCustomerExcludingAssessedTax,nine_months,2025-09-28,2026-06-27,,us-gaap:ProductMember,srt:ProductOrServiceAxis,false,272629000000,,Products
+RevenueFromContractWithCustomerExcludingAssessedTax,nine_months,2025-09-28,2026-06-27,,us-gaap:ServiceMember,srt:ProductOrServiceAxis,false,91728000000,,Services
+RevenueFromContractWithCustomerExcludingAssessedTax,nine_months,2025-09-28,2026-06-27,,us-gaap:ServiceMember,srt:ProductOrServiceAxis,false,91728000000,,Services
+RevenueFromContractWithCustomerExcludingAssessedTax,nine_months,2025-09-28,2026-06-27,aapl:AmericasSegmentMember,,,true,149403000000,Americas,
+RevenueFromContractWithCustomerExcludingAssessedTax,nine_months,2025-09-28,2026-06-27,aapl:EuropeSegmentMember,,,true,95596000000,Europe,
+RevenueFromContractWithCustomerExcludingAssessedTax,nine_months,2025-09-28,2026-06-27,aapl:GreaterChinaSegmentMember,,,true,64839000000,Greater China,
+RevenueFromContractWithCustomerExcludingAssessedTax,nine_months,2025-09-28,2026-06-27,aapl:JapanSegmentMember,,,true,24368000000,Japan,
+RevenueFromContractWithCustomerExcludingAssessedTax,nine_months,2025-09-28,2026-06-27,aapl:RestOfAsiaPacificSegmentMember,,,true,30151000000,Rest of Asia Pacific,
+RevenueFromContractWithCustomerExcludingAssessedTax,quarter,2026-03-29,2026-06-27,,,,false,109417000000,,
+RevenueFromContractWithCustomerExcludingAssessedTax,quarter,2026-03-29,2026-06-27,,,,false,109417000000,,
+RevenueFromContractWithCustomerExcludingAssessedTax,quarter,2026-03-29,2026-06-27,,,,false,109417000000,,
+RevenueFromContractWithCustomerExcludingAssessedTax,quarter,2026-03-29,2026-06-27,,aapl:IPadMember,srt:ProductOrServiceAxis,false,6191000000,,iPad
+RevenueFromContractWithCustomerExcludingAssessedTax,quarter,2026-03-29,2026-06-27,,aapl:IPhoneMember,srt:ProductOrServiceAxis,false,54252000000,,iPhone
+RevenueFromContractWithCustomerExcludingAssessedTax,quarter,2026-03-29,2026-06-27,,aapl:MacMember,srt:ProductOrServiceAxis,false,10352000000,,Mac
+RevenueFromContractWithCustomerExcludingAssessedTax,quarter,2026-03-29,2026-06-27,,aapl:WearablesHomeandAccessoriesMember,srt:ProductOrServiceAxis,false,7883000000,,"Wearables, Home and Accessories"
+RevenueFromContractWithCustomerExcludingAssessedTax,quarter,2026-03-29,2026-06-27,,us-gaap:ProductMember,srt:ProductOrServiceAxis,false,78678000000,,Products
+RevenueFromContractWithCustomerExcludingAssessedTax,quarter,2026-03-29,2026-06-27,,us-gaap:ServiceMember,srt:ProductOrServiceAxis,false,30739000000,,Services
+RevenueFromContractWithCustomerExcludingAssessedTax,quarter,2026-03-29,2026-06-27,,us-gaap:ServiceMember,srt:ProductOrServiceAxis,false,30739000000,,Services
+RevenueFromContractWithCustomerExcludingAssessedTax,quarter,2026-03-29,2026-06-27,aapl:AmericasSegmentMember,,,true,45781000000,Americas,
+RevenueFromContractWithCustomerExcludingAssessedTax,quarter,2026-03-29,2026-06-27,aapl:EuropeSegmentMember,,,true,29395000000,Europe,
+RevenueFromContractWithCustomerExcludingAssessedTax,quarter,2026-03-29,2026-06-27,aapl:GreaterChinaSegmentMember,,,true,18816000000,Greater China,
+RevenueFromContractWithCustomerExcludingAssessedTax,quarter,2026-03-29,2026-06-27,aapl:JapanSegmentMember,,,true,6554000000,Japan,
+RevenueFromContractWithCustomerExcludingAssessedTax,quarter,2026-03-29,2026-06-27,aapl:RestOfAsiaPacificSegmentMember,,,true,8871000000,Rest of Asia Pacific,

@@ -1,0 +1,53 @@
+concept,period,start,end,segment,product,axis,consolidated,value,segment_label,product_label
+Revenues,nine_months,2023-01-30,2023-10-29,,,,false,38819000000,,
+Revenues,nine_months,2023-01-30,2023-10-29,,,,false,38819000000,,
+Revenues,nine_months,2023-01-30,2023-10-29,,,,false,38819000000,,
+Revenues,nine_months,2023-01-30,2023-10-29,,,,false,38819000000,,
+Revenues,nine_months,2023-01-30,2023-10-29,,nvda:AutomotiveMember,srt:ProductOrServiceAxis,false,810000000,,Automotive
+Revenues,nine_months,2023-01-30,2023-10-29,,nvda:ComputeMember,srt:ProductOrServiceAxis,false,23877000000,,Compute
+Revenues,nine_months,2023-01-30,2023-10-29,,nvda:DataCenterMember,srt:ProductOrServiceAxis,false,29121000000,,Data Center
+Revenues,nine_months,2023-01-30,2023-10-29,,nvda:GamingMember,srt:ProductOrServiceAxis,false,7582000000,,Gaming
+Revenues,nine_months,2023-01-30,2023-10-29,,nvda:NetworkingMember,srt:ProductOrServiceAxis,false,5244000000,,Networking
+Revenues,nine_months,2023-01-30,2023-10-29,,nvda:OEMAndOtherMember,srt:ProductOrServiceAxis,false,216000000,,OEM and Other
+Revenues,nine_months,2023-01-30,2023-10-29,,nvda:ProfessionalVisualizationMember,srt:ProductOrServiceAxis,false,1090000000,,Professional Visualization
+Revenues,nine_months,2023-01-30,2023-10-29,nvda:ComputeAndNetworkingMember,,,true,29507000000,Compute & Networking,
+Revenues,nine_months,2023-01-30,2023-10-29,nvda:GraphicsMember,,,true,9312000000,Graphics,
+Revenues,quarter,2023-07-31,2023-10-29,,,,false,18120000000,,
+Revenues,quarter,2023-07-31,2023-10-29,,,,false,18120000000,,
+Revenues,quarter,2023-07-31,2023-10-29,,,,false,18120000000,,
+Revenues,quarter,2023-07-31,2023-10-29,,,,false,18120000000,,
+Revenues,quarter,2023-07-31,2023-10-29,,nvda:AutomotiveMember,srt:ProductOrServiceAxis,false,261000000,,Automotive
+Revenues,quarter,2023-07-31,2023-10-29,,nvda:ComputeMember,srt:ProductOrServiceAxis,false,11908000000,,Compute
+Revenues,quarter,2023-07-31,2023-10-29,,nvda:DataCenterMember,srt:ProductOrServiceAxis,false,14514000000,,Data Center
+Revenues,quarter,2023-07-31,2023-10-29,,nvda:GamingMember,srt:ProductOrServiceAxis,false,2856000000,,Gaming
+Revenues,quarter,2023-07-31,2023-10-29,,nvda:NetworkingMember,srt:ProductOrServiceAxis,false,2606000000,,Networking
+Revenues,quarter,2023-07-31,2023-10-29,,nvda:OEMAndOtherMember,srt:ProductOrServiceAxis,false,73000000,,OEM and Other
+Revenues,quarter,2023-07-31,2023-10-29,,nvda:ProfessionalVisualizationMember,srt:ProductOrServiceAxis,false,416000000,,Professional Visualization
+Revenues,quarter,2023-07-31,2023-10-29,nvda:ComputeAndNetworkingMember,,,true,14645000000,Compute & Networking,
+Revenues,quarter,2023-07-31,2023-10-29,nvda:GraphicsMember,,,true,3475000000,Graphics,
+Revenues,nine_months,2024-01-29,2024-10-27,,,,false,91166000000,,
+Revenues,nine_months,2024-01-29,2024-10-27,,,,false,91166000000,,
+Revenues,nine_months,2024-01-29,2024-10-27,,,,false,91166000000,,
+Revenues,nine_months,2024-01-29,2024-10-27,,,,false,91166000000,,
+Revenues,nine_months,2024-01-29,2024-10-27,,nvda:AutomotiveMember,srt:ProductOrServiceAxis,false,1124000000,,Automotive
+Revenues,nine_months,2024-01-29,2024-10-27,,nvda:ComputeMember,srt:ProductOrServiceAxis,false,69640000000,,Compute
+Revenues,nine_months,2024-01-29,2024-10-27,,nvda:DataCenterMember,srt:ProductOrServiceAxis,false,79606000000,,Data Center
+Revenues,nine_months,2024-01-29,2024-10-27,,nvda:GamingMember,srt:ProductOrServiceAxis,false,8806000000,,Gaming
+Revenues,nine_months,2024-01-29,2024-10-27,,nvda:NetworkingMember,srt:ProductOrServiceAxis,false,9966000000,,Networking
+Revenues,nine_months,2024-01-29,2024-10-27,,nvda:OEMAndOtherMember,srt:ProductOrServiceAxis,false,263000000,,OEM and Other
+Revenues,nine_months,2024-01-29,2024-10-27,,nvda:ProfessionalVisualizationMember,srt:ProductOrServiceAxis,false,1367000000,,Professional Visualization
+Revenues,nine_months,2024-01-29,2024-10-27,nvda:ComputeAndNetworkingMember,,,true,80157000000,Compute & Networking,
+Revenues,nine_months,2024-01-29,2024-10-27,nvda:GraphicsMember,,,true,11009000000,Graphics,
+Revenues,quarter,2024-07-29,2024-10-27,,,,false,35082000000,,
+Revenues,quarter,2024-07-29,2024-10-27,,,,false,35082000000,,
+Revenues,quarter,2024-07-29,2024-10-27,,,,false,35082000000,,
+Revenues,quarter,2024-07-29,2024-10-27,,,,false,35082000000,,
+Revenues,quarter,2024-07-29,2024-10-27,,nvda:AutomotiveMember,srt:ProductOrServiceAxis,false,449000000,,Automotive
+Revenues,quarter,2024-07-29,2024-10-27,,nvda:ComputeMember,srt:ProductOrServiceAxis,false,27644000000,,Compute
+Revenues,quarter,2024-07-29,2024-10-27,,nvda:DataCenterMember,srt:ProductOrServiceAxis,false,30771000000,,Data Center
+Revenues,quarter,2024-07-29,2024-10-27,,nvda:GamingMember,srt:ProductOrServiceAxis,false,3279000000,,Gaming
+Revenues,quarter,2024-07-29,2024-10-27,,nvda:NetworkingMember,srt:ProductOrServiceAxis,false,3127000000,,Networking
+Revenues,quarter,2024-07-29,2024-10-27,,nvda:OEMAndOtherMember,srt:ProductOrServiceAxis,false,97000000,,OEM and Other
+Revenues,quarter,2024-07-29,2024-10-27,,nvda:ProfessionalVisualizationMember,srt:ProductOrServiceAxis,false,486000000,,Professional Visualization
+Revenues,quarter,2024-07-29,2024-10-27,nvda:ComputeAndNetworkingMember,,,true,31036000000,Compute & Networking,
+Revenues,quarter,2024-07-29,2024-10-27,nvda:GraphicsMember,,,true,4046000000,Graphics,

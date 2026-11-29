@@ -1,0 +1,21 @@
+concept,period,start,end,segment,product,axis,consolidated,value,segment_label,product_label
+RevenueFromContractWithCustomerExcludingAssessedTax,quarter,2023-04-01,2023-06-30,,,,false,31999000000,,
+RevenueFromContractWithCustomerExcludingAssessedTax,quarter,2023-04-01,2023-06-30,,,,false,31999000000,,
+RevenueFromContractWithCustomerExcludingAssessedTax,quarter,2023-04-01,2023-06-30,,,,false,31999000000,,
+RevenueFromContractWithCustomerExcludingAssessedTax,quarter,2023-04-01,2023-06-30,,,,false,31999000000,,
+RevenueFromContractWithCustomerExcludingAssessedTax,quarter,2023-04-01,2023-06-30,meta:FamilyOfAppsMember,,,false,31723000000,Family of Apps,
+RevenueFromContractWithCustomerExcludingAssessedTax,quarter,2023-04-01,2023-06-30,meta:FamilyOfAppsMember,,,false,31723000000,Family of Apps,
+RevenueFromContractWithCustomerExcludingAssessedTax,quarter,2023-04-01,2023-06-30,meta:FamilyOfAppsMember,us-gaap:AdvertisingMember,srt:ProductOrServiceAxis,false,31498000000,Family of Apps,Advertising
+RevenueFromContractWithCustomerExcludingAssessedTax,quarter,2023-04-01,2023-06-30,meta:FamilyOfAppsMember,us-gaap:ServiceOtherMember,srt:ProductOrServiceAxis,false,225000000,Family of Apps,Other revenue
+RevenueFromContractWithCustomerExcludingAssessedTax,quarter,2023-04-01,2023-06-30,meta:RealityLabsMember,,,false,276000000,Reality Labs,
+RevenueFromContractWithCustomerExcludingAssessedTax,quarter,2023-04-01,2023-06-30,meta:RealityLabsMember,,,false,276000000,Reality Labs,
+RevenueFromContractWithCustomerExcludingAssessedTax,quarter,2024-04-01,2024-06-30,,,,false,39071000000,,
+RevenueFromContractWithCustomerExcludingAssessedTax,quarter,2024-04-01,2024-06-30,,,,false,39071000000,,
+RevenueFromContractWithCustomerExcludingAssessedTax,quarter,2024-04-01,2024-06-30,,,,false,39071000000,,
+RevenueFromContractWithCustomerExcludingAssessedTax,quarter,2024-04-01,2024-06-30,,,,false,39071000000,,
+RevenueFromContractWithCustomerExcludingAssessedTax,quarter,2024-04-01,2024-06-30,meta:FamilyOfAppsMember,,,false,38718000000,Family of Apps,
+RevenueFromContractWithCustomerExcludingAssessedTax,quarter,2024-04-01,2024-06-30,meta:FamilyOfAppsMember,,,false,38718000000,Family of Apps,
+RevenueFromContractWithCustomerExcludingAssessedTax,quarter,2024-04-01,2024-06-30,meta:FamilyOfAppsMember,us-gaap:AdvertisingMember,srt:ProductOrServiceAxis,false,38329000000,Family of Apps,Advertising
+RevenueFromContractWithCustomerExcludingAssessedTax,quarter,2024-04-01,2024-06-30,meta:FamilyOfAppsMember,us-gaap:ServiceOtherMember,srt:ProductOrServiceAxis,false,389000000,Family of Apps,Other revenue
+RevenueFromContractWithCustomerExcludingAssessedTax,quarter,2024-04-01,2024-06-30,meta:RealityLabsMember,,,false,353000000,Reality Labs,
+RevenueFromContractWithCustomerExcludingAssessedTax,quarter,2024-04-01,2024-06-30,meta:RealityLabsMember,,,false,353000000,Reality Labs,

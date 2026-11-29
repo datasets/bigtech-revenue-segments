@@ -1,0 +1,17 @@
+concept,period,start,end,segment,product,axis,consolidated,value,segment_label,product_label
+Revenues,quarter,2018-01-29,2018-04-29,,,,false,3207000000,,
+Revenues,quarter,2018-01-29,2018-04-29,,nvda:AutomotiveMember,srt:ProductOrServiceAxis,false,145000000,,Automotive
+Revenues,quarter,2018-01-29,2018-04-29,,nvda:DatacenterMember,srt:ProductOrServiceAxis,false,701000000,,Data Center
+Revenues,quarter,2018-01-29,2018-04-29,,nvda:GamingMember,srt:ProductOrServiceAxis,false,1723000000,,Gaming
+Revenues,quarter,2018-01-29,2018-04-29,,nvda:OEMIPMember,srt:ProductOrServiceAxis,false,387000000,,OEM and Other
+Revenues,quarter,2018-01-29,2018-04-29,,nvda:ProfessionalVisualizationMember,srt:ProductOrServiceAxis,false,251000000,,Professional Visualization
+Revenues,quarter,2018-01-29,2018-04-29,nvda:GpuMember,,,true,2765000000,GPU,
+Revenues,quarter,2018-01-29,2018-04-29,nvda:TegraProcessorMember,,,true,442000000,Tegra Processor,
+Revenues,quarter,2019-01-28,2019-04-28,,,,false,2220000000,,
+Revenues,quarter,2019-01-28,2019-04-28,,nvda:AutomotiveMember,srt:ProductOrServiceAxis,false,166000000,,Automotive
+Revenues,quarter,2019-01-28,2019-04-28,,nvda:DatacenterMember,srt:ProductOrServiceAxis,false,634000000,,Data Center
+Revenues,quarter,2019-01-28,2019-04-28,,nvda:GamingMember,srt:ProductOrServiceAxis,false,1055000000,,Gaming
+Revenues,quarter,2019-01-28,2019-04-28,,nvda:OEMIPMember,srt:ProductOrServiceAxis,false,99000000,,OEM and Other
+Revenues,quarter,2019-01-28,2019-04-28,,nvda:ProfessionalVisualizationMember,srt:ProductOrServiceAxis,false,266000000,,Professional Visualization
+Revenues,quarter,2019-01-28,2019-04-28,nvda:GpuMember,,,true,2022000000,GPU,
+Revenues,quarter,2019-01-28,2019-04-28,nvda:TegraProcessorMember,,,true,198000000,Tegra Processor,

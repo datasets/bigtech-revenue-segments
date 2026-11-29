@@ -1,0 +1,33 @@
+concept,period,start,end,segment,product,axis,consolidated,value,segment_label,product_label
+Revenues,quarter,2024-04-01,2024-06-30,,,,false,84742000000,,
+Revenues,quarter,2024-04-01,2024-06-30,,,,false,84742000000,,
+Revenues,quarter,2024-04-01,2024-06-30,,,,false,84742000000,,
+Revenues,quarter,2024-04-01,2024-06-30,,,,false,84742000000,,
+Revenues,quarter,2024-04-01,2024-06-30,,,,false,84742000000,,
+RevenueFromContractWithCustomerExcludingAssessedTax,quarter,2024-04-01,2024-06-30,goog:GoogleCloudMember,,,false,10347000000,Google Cloud,
+RevenueFromContractWithCustomerExcludingAssessedTax,quarter,2024-04-01,2024-06-30,goog:GoogleCloudMember,,,false,10347000000,Google Cloud,
+RevenueFromContractWithCustomerExcludingAssessedTax,quarter,2024-04-01,2024-06-30,goog:GoogleServicesMember,,,false,73928000000,Google Services,
+RevenueFromContractWithCustomerExcludingAssessedTax,quarter,2024-04-01,2024-06-30,goog:GoogleServicesMember,,,false,73928000000,Google Services,
+RevenueFromContractWithCustomerExcludingAssessedTax,quarter,2024-04-01,2024-06-30,goog:GoogleServicesMember,goog:GoogleAdvertisingRevenueMember,srt:ProductOrServiceAxis,false,64616000000,Google Services,Google advertising
+RevenueFromContractWithCustomerExcludingAssessedTax,quarter,2024-04-01,2024-06-30,goog:GoogleServicesMember,goog:GoogleNetworkMember,srt:ProductOrServiceAxis,false,7444000000,Google Services,Google Network
+RevenueFromContractWithCustomerExcludingAssessedTax,quarter,2024-04-01,2024-06-30,goog:GoogleServicesMember,goog:GoogleSearchOtherMember,srt:ProductOrServiceAxis,false,48509000000,Google Services,Google Search & other
+RevenueFromContractWithCustomerExcludingAssessedTax,quarter,2024-04-01,2024-06-30,goog:GoogleServicesMember,goog:SubscriptionsPlatformsAndDevicesRevenueMember,srt:ProductOrServiceAxis,false,9312000000,Google Services,"Google subscriptions, platforms, and devices"
+RevenueFromContractWithCustomerExcludingAssessedTax,quarter,2024-04-01,2024-06-30,goog:GoogleServicesMember,goog:YouTubeAdvertisingRevenueMember,srt:ProductOrServiceAxis,false,8663000000,Google Services,YouTube ads
+RevenueFromContractWithCustomerExcludingAssessedTax,quarter,2024-04-01,2024-06-30,us-gaap:AllOtherSegmentsMember,,,false,365000000,Other Bets,
+RevenueFromContractWithCustomerExcludingAssessedTax,quarter,2024-04-01,2024-06-30,us-gaap:AllOtherSegmentsMember,,,false,365000000,Other Bets,
+Revenues,quarter,2025-04-01,2025-06-30,,,,false,96428000000,,
+Revenues,quarter,2025-04-01,2025-06-30,,,,false,96428000000,,
+Revenues,quarter,2025-04-01,2025-06-30,,,,false,96428000000,,
+Revenues,quarter,2025-04-01,2025-06-30,,,,false,96428000000,,
+Revenues,quarter,2025-04-01,2025-06-30,,,,false,96428000000,,
+RevenueFromContractWithCustomerExcludingAssessedTax,quarter,2025-04-01,2025-06-30,goog:GoogleCloudMember,,,false,13624000000,Google Cloud,
+RevenueFromContractWithCustomerExcludingAssessedTax,quarter,2025-04-01,2025-06-30,goog:GoogleCloudMember,,,false,13624000000,Google Cloud,
+RevenueFromContractWithCustomerExcludingAssessedTax,quarter,2025-04-01,2025-06-30,goog:GoogleServicesMember,,,false,82543000000,Google Services,
+RevenueFromContractWithCustomerExcludingAssessedTax,quarter,2025-04-01,2025-06-30,goog:GoogleServicesMember,,,false,82543000000,Google Services,
+RevenueFromContractWithCustomerExcludingAssessedTax,quarter,2025-04-01,2025-06-30,goog:GoogleServicesMember,goog:GoogleAdvertisingRevenueMember,srt:ProductOrServiceAxis,false,71340000000,Google Services,Google advertising
+RevenueFromContractWithCustomerExcludingAssessedTax,quarter,2025-04-01,2025-06-30,goog:GoogleServicesMember,goog:GoogleNetworkMember,srt:ProductOrServiceAxis,false,7354000000,Google Services,Google Network
+RevenueFromContractWithCustomerExcludingAssessedTax,quarter,2025-04-01,2025-06-30,goog:GoogleServicesMember,goog:GoogleSearchOtherMember,srt:ProductOrServiceAxis,false,54190000000,Google Services,Google Search & other
+RevenueFromContractWithCustomerExcludingAssessedTax,quarter,2025-04-01,2025-06-30,goog:GoogleServicesMember,goog:SubscriptionsPlatformsAndDevicesRevenueMember,srt:ProductOrServiceAxis,false,11203000000,Google Services,"Google subscriptions, platforms, and devices"
+RevenueFromContractWithCustomerExcludingAssessedTax,quarter,2025-04-01,2025-06-30,goog:GoogleServicesMember,goog:YouTubeAdvertisingRevenueMember,srt:ProductOrServiceAxis,false,9796000000,Google Services,YouTube ads
+RevenueFromContractWithCustomerExcludingAssessedTax,quarter,2025-04-01,2025-06-30,us-gaap:AllOtherSegmentsMember,,,false,373000000,Other Bets,
+RevenueFromContractWithCustomerExcludingAssessedTax,quarter,2025-04-01,2025-06-30,us-gaap:AllOtherSegmentsMember,,,false,373000000,Other Bets,

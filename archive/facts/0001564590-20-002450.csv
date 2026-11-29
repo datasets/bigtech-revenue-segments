@@ -1,0 +1,39 @@
+concept,period,start,end,segment,product,axis,consolidated,value,segment_label,product_label
+RevenueFromContractWithCustomerExcludingAssessedTax,quarter,2018-10-01,2018-12-31,,,,false,32471000000,,
+RevenueFromContractWithCustomerExcludingAssessedTax,quarter,2018-10-01,2018-12-31,,,,false,32471000000,,
+RevenueFromContractWithCustomerExcludingAssessedTax,quarter,2018-10-01,2018-12-31,,,,false,32471000000,,
+RevenueFromContractWithCustomerExcludingAssessedTax,quarter,2018-10-01,2018-12-31,,,,false,32471000000,,
+RevenueFromContractWithCustomerExcludingAssessedTax,quarter,2018-10-01,2018-12-31,,msft:CommercialCloudMember,msft:ProductsOrServicesSecondaryCategorizationAxis,false,9000000000.0,,Commercial Cloud
+RevenueFromContractWithCustomerExcludingAssessedTax,quarter,2018-10-01,2018-12-31,,msft:DevicesMember,srt:ProductOrServiceAxis,false,1948000000,,Devices
+RevenueFromContractWithCustomerExcludingAssessedTax,quarter,2018-10-01,2018-12-31,,msft:EnterpriseServicesMember,srt:ProductOrServiceAxis,false,1521000000,,Enterprise Services
+RevenueFromContractWithCustomerExcludingAssessedTax,quarter,2018-10-01,2018-12-31,,msft:GamingMember,srt:ProductOrServiceAxis,false,4232000000,,Gaming
+RevenueFromContractWithCustomerExcludingAssessedTax,quarter,2018-10-01,2018-12-31,,msft:LinkedInCorporationMember,srt:ProductOrServiceAxis,false,1693000000,,LinkedIn
+RevenueFromContractWithCustomerExcludingAssessedTax,quarter,2018-10-01,2018-12-31,,msft:OfficeProductsAndCloudServicesMember,srt:ProductOrServiceAxis,false,7747000000,,Office Products and Cloud Services
+RevenueFromContractWithCustomerExcludingAssessedTax,quarter,2018-10-01,2018-12-31,,msft:OtherProductsAndServicesMember,srt:ProductOrServiceAxis,false,805000000,,Other
+RevenueFromContractWithCustomerExcludingAssessedTax,quarter,2018-10-01,2018-12-31,,msft:SearchAdvertisingMember,srt:ProductOrServiceAxis,false,1976000000,,Search Advertising
+RevenueFromContractWithCustomerExcludingAssessedTax,quarter,2018-10-01,2018-12-31,,msft:ServerProductsAndCloudServicesMember,srt:ProductOrServiceAxis,false,7791000000,,Server Products and Cloud Services
+RevenueFromContractWithCustomerExcludingAssessedTax,quarter,2018-10-01,2018-12-31,,msft:WindowsMember,srt:ProductOrServiceAxis,false,4758000000,,Windows
+RevenueFromContractWithCustomerExcludingAssessedTax,quarter,2018-10-01,2018-12-31,,us-gaap:ProductMember,srt:ProductOrServiceAxis,false,16219000000,,Product
+RevenueFromContractWithCustomerExcludingAssessedTax,quarter,2018-10-01,2018-12-31,,us-gaap:ServiceOtherMember,srt:ProductOrServiceAxis,false,16252000000,,Service and Other
+RevenueFromContractWithCustomerExcludingAssessedTax,quarter,2018-10-01,2018-12-31,msft:IntelligentCloudMember,,,false,9378000000,Intelligent Cloud,
+RevenueFromContractWithCustomerExcludingAssessedTax,quarter,2018-10-01,2018-12-31,msft:MorePersonalComputingMember,,,false,12993000000,More Personal Computing,
+RevenueFromContractWithCustomerExcludingAssessedTax,quarter,2018-10-01,2018-12-31,msft:ProductivityAndBusinessProcessesMember,,,false,10100000000,Productivity and Business Processes,
+RevenueFromContractWithCustomerExcludingAssessedTax,quarter,2019-10-01,2019-12-31,,,,false,36906000000,,
+RevenueFromContractWithCustomerExcludingAssessedTax,quarter,2019-10-01,2019-12-31,,,,false,36906000000,,
+RevenueFromContractWithCustomerExcludingAssessedTax,quarter,2019-10-01,2019-12-31,,,,false,36906000000,,
+RevenueFromContractWithCustomerExcludingAssessedTax,quarter,2019-10-01,2019-12-31,,,,false,36906000000,,
+RevenueFromContractWithCustomerExcludingAssessedTax,quarter,2019-10-01,2019-12-31,,msft:CommercialCloudMember,msft:ProductsOrServicesSecondaryCategorizationAxis,false,12500000000,,Commercial Cloud
+RevenueFromContractWithCustomerExcludingAssessedTax,quarter,2019-10-01,2019-12-31,,msft:DevicesMember,srt:ProductOrServiceAxis,false,2048000000,,Devices
+RevenueFromContractWithCustomerExcludingAssessedTax,quarter,2019-10-01,2019-12-31,,msft:EnterpriseServicesMember,srt:ProductOrServiceAxis,false,1612000000,,Enterprise Services
+RevenueFromContractWithCustomerExcludingAssessedTax,quarter,2019-10-01,2019-12-31,,msft:GamingMember,srt:ProductOrServiceAxis,false,3327000000,,Gaming
+RevenueFromContractWithCustomerExcludingAssessedTax,quarter,2019-10-01,2019-12-31,,msft:LinkedInCorporationMember,srt:ProductOrServiceAxis,false,2102000000,,LinkedIn
+RevenueFromContractWithCustomerExcludingAssessedTax,quarter,2019-10-01,2019-12-31,,msft:OfficeProductsAndCloudServicesMember,srt:ProductOrServiceAxis,false,8983000000,,Office Products and Cloud Services
+RevenueFromContractWithCustomerExcludingAssessedTax,quarter,2019-10-01,2019-12-31,,msft:OtherProductsAndServicesMember,srt:ProductOrServiceAxis,false,959000000,,Other
+RevenueFromContractWithCustomerExcludingAssessedTax,quarter,2019-10-01,2019-12-31,,msft:SearchAdvertisingMember,srt:ProductOrServiceAxis,false,2163000000,,Search Advertising
+RevenueFromContractWithCustomerExcludingAssessedTax,quarter,2019-10-01,2019-12-31,,msft:ServerProductsAndCloudServicesMember,srt:ProductOrServiceAxis,false,10119000000,,Server Products and Cloud Services
+RevenueFromContractWithCustomerExcludingAssessedTax,quarter,2019-10-01,2019-12-31,,msft:WindowsMember,srt:ProductOrServiceAxis,false,5593000000,,Windows
+RevenueFromContractWithCustomerExcludingAssessedTax,quarter,2019-10-01,2019-12-31,,us-gaap:ProductMember,srt:ProductOrServiceAxis,false,18255000000,,Product
+RevenueFromContractWithCustomerExcludingAssessedTax,quarter,2019-10-01,2019-12-31,,us-gaap:ServiceOtherMember,srt:ProductOrServiceAxis,false,18651000000,,Service and Other
+RevenueFromContractWithCustomerExcludingAssessedTax,quarter,2019-10-01,2019-12-31,msft:IntelligentCloudMember,,,false,11869000000,Intelligent Cloud,
+RevenueFromContractWithCustomerExcludingAssessedTax,quarter,2019-10-01,2019-12-31,msft:MorePersonalComputingMember,,,false,13211000000,More Personal Computing,
+RevenueFromContractWithCustomerExcludingAssessedTax,quarter,2019-10-01,2019-12-31,msft:ProductivityAndBusinessProcessesMember,,,false,11826000000,Productivity and Business Processes,

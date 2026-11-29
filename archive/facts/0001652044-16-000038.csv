@@ -1,0 +1,13 @@
+concept,period,start,end,segment,product,axis,consolidated,value,segment_label,product_label
+Revenues,nine_months,2015-01-01,2015-09-30,,,,false,53660000000,,
+Revenues,nine_months,2015-01-01,2015-09-30,goog:GoogleInc.Member,,,false,53365000000,Google,
+Revenues,nine_months,2015-01-01,2015-09-30,us-gaap:AllOtherSegmentsMember,,,false,295000000,Other Bets,
+Revenues,quarter,2015-07-01,2015-09-30,,,,false,18675000000,,
+Revenues,quarter,2015-07-01,2015-09-30,goog:GoogleInc.Member,,,false,18534000000,Google,
+Revenues,quarter,2015-07-01,2015-09-30,us-gaap:AllOtherSegmentsMember,,,false,141000000,Other Bets,
+Revenues,nine_months,2016-01-01,2016-09-30,,,,false,64208000000,,
+Revenues,nine_months,2016-01-01,2016-09-30,goog:GoogleInc.Member,,,false,63661000000,Google,
+Revenues,nine_months,2016-01-01,2016-09-30,us-gaap:AllOtherSegmentsMember,,,false,547000000,Other Bets,
+Revenues,quarter,2016-07-01,2016-09-30,,,,false,22451000000,,
+Revenues,quarter,2016-07-01,2016-09-30,goog:GoogleInc.Member,,,false,22254000000,Google,
+Revenues,quarter,2016-07-01,2016-09-30,us-gaap:AllOtherSegmentsMember,,,false,197000000,Other Bets,

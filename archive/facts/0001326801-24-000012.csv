@@ -1,0 +1,31 @@
+concept,period,start,end,segment,product,axis,consolidated,value,segment_label,product_label
+RevenueFromContractWithCustomerExcludingAssessedTax,year,2021-01-01,2021-12-31,,,,false,117929000000,,
+RevenueFromContractWithCustomerExcludingAssessedTax,year,2021-01-01,2021-12-31,,,,false,117929000000,,
+RevenueFromContractWithCustomerExcludingAssessedTax,year,2021-01-01,2021-12-31,,,,false,117929000000,,
+RevenueFromContractWithCustomerExcludingAssessedTax,year,2021-01-01,2021-12-31,,,,false,117929000000,,
+RevenueFromContractWithCustomerExcludingAssessedTax,year,2021-01-01,2021-12-31,meta:FamilyOfAppsMember,,,false,115655000000,Family of Apps,
+RevenueFromContractWithCustomerExcludingAssessedTax,year,2021-01-01,2021-12-31,meta:FamilyOfAppsMember,,,false,115655000000,Family of Apps,
+RevenueFromContractWithCustomerExcludingAssessedTax,year,2021-01-01,2021-12-31,meta:FamilyOfAppsMember,us-gaap:AdvertisingMember,srt:ProductOrServiceAxis,false,114934000000,Family of Apps,Advertising
+RevenueFromContractWithCustomerExcludingAssessedTax,year,2021-01-01,2021-12-31,meta:FamilyOfAppsMember,us-gaap:ServiceOtherMember,srt:ProductOrServiceAxis,false,721000000,Family of Apps,Other revenue
+RevenueFromContractWithCustomerExcludingAssessedTax,year,2021-01-01,2021-12-31,meta:RealityLabsMember,,,false,2274000000,Reality Labs,
+RevenueFromContractWithCustomerExcludingAssessedTax,year,2021-01-01,2021-12-31,meta:RealityLabsMember,,,false,2274000000,Reality Labs,
+RevenueFromContractWithCustomerExcludingAssessedTax,year,2022-01-01,2022-12-31,,,,false,116609000000,,
+RevenueFromContractWithCustomerExcludingAssessedTax,year,2022-01-01,2022-12-31,,,,false,116609000000,,
+RevenueFromContractWithCustomerExcludingAssessedTax,year,2022-01-01,2022-12-31,,,,false,116609000000,,
+RevenueFromContractWithCustomerExcludingAssessedTax,year,2022-01-01,2022-12-31,,,,false,116609000000,,
+RevenueFromContractWithCustomerExcludingAssessedTax,year,2022-01-01,2022-12-31,meta:FamilyOfAppsMember,,,false,114450000000,Family of Apps,
+RevenueFromContractWithCustomerExcludingAssessedTax,year,2022-01-01,2022-12-31,meta:FamilyOfAppsMember,,,false,114450000000,Family of Apps,
+RevenueFromContractWithCustomerExcludingAssessedTax,year,2022-01-01,2022-12-31,meta:FamilyOfAppsMember,us-gaap:AdvertisingMember,srt:ProductOrServiceAxis,false,113642000000,Family of Apps,Advertising
+RevenueFromContractWithCustomerExcludingAssessedTax,year,2022-01-01,2022-12-31,meta:FamilyOfAppsMember,us-gaap:ServiceOtherMember,srt:ProductOrServiceAxis,false,808000000,Family of Apps,Other revenue
+RevenueFromContractWithCustomerExcludingAssessedTax,year,2022-01-01,2022-12-31,meta:RealityLabsMember,,,false,2159000000,Reality Labs,
+RevenueFromContractWithCustomerExcludingAssessedTax,year,2022-01-01,2022-12-31,meta:RealityLabsMember,,,false,2159000000,Reality Labs,
+RevenueFromContractWithCustomerExcludingAssessedTax,year,2023-01-01,2023-12-31,,,,false,134902000000,,
+RevenueFromContractWithCustomerExcludingAssessedTax,year,2023-01-01,2023-12-31,,,,false,134902000000,,
+RevenueFromContractWithCustomerExcludingAssessedTax,year,2023-01-01,2023-12-31,,,,false,134902000000,,
+RevenueFromContractWithCustomerExcludingAssessedTax,year,2023-01-01,2023-12-31,,,,false,134902000000,,
+RevenueFromContractWithCustomerExcludingAssessedTax,year,2023-01-01,2023-12-31,meta:FamilyOfAppsMember,,,false,133006000000,Family of Apps,
+RevenueFromContractWithCustomerExcludingAssessedTax,year,2023-01-01,2023-12-31,meta:FamilyOfAppsMember,,,false,133006000000,Family of Apps,
+RevenueFromContractWithCustomerExcludingAssessedTax,year,2023-01-01,2023-12-31,meta:FamilyOfAppsMember,us-gaap:AdvertisingMember,srt:ProductOrServiceAxis,false,131948000000,Family of Apps,Advertising
+RevenueFromContractWithCustomerExcludingAssessedTax,year,2023-01-01,2023-12-31,meta:FamilyOfAppsMember,us-gaap:ServiceOtherMember,srt:ProductOrServiceAxis,false,1058000000,Family of Apps,Other revenue
+RevenueFromContractWithCustomerExcludingAssessedTax,year,2023-01-01,2023-12-31,meta:RealityLabsMember,,,false,1896000000,Reality Labs,
+RevenueFromContractWithCustomerExcludingAssessedTax,year,2023-01-01,2023-12-31,meta:RealityLabsMember,,,false,1896000000,Reality Labs,

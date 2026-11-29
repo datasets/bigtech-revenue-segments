@@ -1,0 +1,3 @@
+concept,period,start,end,segment,product,axis,consolidated,value,segment_label,product_label
+SalesRevenueNet,quarter,2015-07-01,2015-09-30,,,,false,20379000000,,
+SalesRevenueNet,quarter,2016-07-01,2016-09-30,,,,false,20453000000,,

@@ -1,0 +1,17 @@
+concept,period,start,end,segment,product,axis,consolidated,value,segment_label,product_label
+RevenueFromContractWithCustomerExcludingAssessedTax,nine_months,2017-01-01,2017-09-30,,,,false,27681000000,,
+Revenues,nine_months,2017-01-01,2017-09-30,,,,false,27681000000,,
+RevenueFromContractWithCustomerExcludingAssessedTax,nine_months,2017-01-01,2017-09-30,,fb:PaymentsandOtherFeesMember,srt:ProductOrServiceAxis,false,518000000,,Payments and other fees
+RevenueFromContractWithCustomerExcludingAssessedTax,nine_months,2017-01-01,2017-09-30,,us-gaap:AdvertisingMember,srt:ProductOrServiceAxis,false,27163000000,,Advertising
+RevenueFromContractWithCustomerExcludingAssessedTax,quarter,2017-07-01,2017-09-30,,,,false,10328000000,,
+Revenues,quarter,2017-07-01,2017-09-30,,,,false,10328000000,,
+RevenueFromContractWithCustomerExcludingAssessedTax,quarter,2017-07-01,2017-09-30,,fb:PaymentsandOtherFeesMember,srt:ProductOrServiceAxis,false,186000000,,Payments and other fees
+RevenueFromContractWithCustomerExcludingAssessedTax,quarter,2017-07-01,2017-09-30,,us-gaap:AdvertisingMember,srt:ProductOrServiceAxis,false,10142000000,,Advertising
+RevenueFromContractWithCustomerExcludingAssessedTax,nine_months,2018-01-01,2018-09-30,,,,false,38924000000,,
+Revenues,nine_months,2018-01-01,2018-09-30,,,,false,38924000000,,
+RevenueFromContractWithCustomerExcludingAssessedTax,nine_months,2018-01-01,2018-09-30,,fb:PaymentsandOtherFeesMember,srt:ProductOrServiceAxis,false,551000000,,Payments and other fees
+RevenueFromContractWithCustomerExcludingAssessedTax,nine_months,2018-01-01,2018-09-30,,us-gaap:AdvertisingMember,srt:ProductOrServiceAxis,false,38373000000,,Advertising
+RevenueFromContractWithCustomerExcludingAssessedTax,quarter,2018-07-01,2018-09-30,,,,false,13727000000,,
+Revenues,quarter,2018-07-01,2018-09-30,,,,false,13727000000,,
+RevenueFromContractWithCustomerExcludingAssessedTax,quarter,2018-07-01,2018-09-30,,fb:PaymentsandOtherFeesMember,srt:ProductOrServiceAxis,false,188000000,,Payments and other fees
+RevenueFromContractWithCustomerExcludingAssessedTax,quarter,2018-07-01,2018-09-30,,us-gaap:AdvertisingMember,srt:ProductOrServiceAxis,false,13539000000,,Advertising

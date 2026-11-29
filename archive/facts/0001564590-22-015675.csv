@@ -1,0 +1,77 @@
+concept,period,start,end,segment,product,axis,consolidated,value,segment_label,product_label
+RevenueFromContractWithCustomerExcludingAssessedTax,nine_months,2020-07-01,2021-03-31,,,,false,121936000000,,
+RevenueFromContractWithCustomerExcludingAssessedTax,nine_months,2020-07-01,2021-03-31,,,,false,121936000000,,
+RevenueFromContractWithCustomerExcludingAssessedTax,nine_months,2020-07-01,2021-03-31,,,,false,121936000000,,
+RevenueFromContractWithCustomerExcludingAssessedTax,nine_months,2020-07-01,2021-03-31,,,,false,121936000000,,
+RevenueFromContractWithCustomerExcludingAssessedTax,nine_months,2020-07-01,2021-03-31,,msft:DevicesMember,srt:ProductOrServiceAxis,false,5339000000,,Devices
+RevenueFromContractWithCustomerExcludingAssessedTax,nine_months,2020-07-01,2021-03-31,,msft:EnterpriseServicesMember,srt:ProductOrServiceAxis,false,5135000000,,Enterprise Services
+RevenueFromContractWithCustomerExcludingAssessedTax,nine_months,2020-07-01,2021-03-31,,msft:GamingMember,srt:ProductOrServiceAxis,false,11656000000,,Gaming
+RevenueFromContractWithCustomerExcludingAssessedTax,nine_months,2020-07-01,2021-03-31,,msft:LinkedInCorporationMember,srt:ProductOrServiceAxis,false,7345000000,,LinkedIn
+RevenueFromContractWithCustomerExcludingAssessedTax,nine_months,2020-07-01,2021-03-31,,msft:MicrosoftCloudMember,msft:ProductsOrServicesSecondaryCategorizationAxis,false,49600000000,,Microsoft Cloud
+RevenueFromContractWithCustomerExcludingAssessedTax,nine_months,2020-07-01,2021-03-31,,msft:OfficeProductsAndCloudServicesMember,srt:ProductOrServiceAxis,false,29175000000,,Office Products and Cloud Services
+RevenueFromContractWithCustomerExcludingAssessedTax,nine_months,2020-07-01,2021-03-31,,msft:OtherProductsAndServicesMember,srt:ProductOrServiceAxis,false,3300000000,,Other
+RevenueFromContractWithCustomerExcludingAssessedTax,nine_months,2020-07-01,2021-03-31,,msft:SearchAndNewsAdvertisingMember,srt:ProductOrServiceAxis,false,6730000000,,Search and News Advertising
+RevenueFromContractWithCustomerExcludingAssessedTax,nine_months,2020-07-01,2021-03-31,,msft:ServerProductsAndCloudServicesMember,srt:ProductOrServiceAxis,false,37128000000,,Server Products and Cloud Services
+RevenueFromContractWithCustomerExcludingAssessedTax,nine_months,2020-07-01,2021-03-31,,msft:WindowsMember,srt:ProductOrServiceAxis,false,16128000000,,Windows
+RevenueFromContractWithCustomerExcludingAssessedTax,nine_months,2020-07-01,2021-03-31,,us-gaap:ProductMember,srt:ProductOrServiceAxis,false,52136000000,,Product
+RevenueFromContractWithCustomerExcludingAssessedTax,nine_months,2020-07-01,2021-03-31,,us-gaap:ServiceOtherMember,srt:ProductOrServiceAxis,false,69800000000,,Service and Other
+RevenueFromContractWithCustomerExcludingAssessedTax,nine_months,2020-07-01,2021-03-31,msft:IntelligentCloudMember,,,false,42705000000,Intelligent Cloud,
+RevenueFromContractWithCustomerExcludingAssessedTax,nine_months,2020-07-01,2021-03-31,msft:MorePersonalComputingMember,,,false,40007000000,More Personal Computing,
+RevenueFromContractWithCustomerExcludingAssessedTax,nine_months,2020-07-01,2021-03-31,msft:ProductivityAndBusinessProcessesMember,,,false,39224000000,Productivity and Business Processes,
+RevenueFromContractWithCustomerExcludingAssessedTax,quarter,2021-01-01,2021-03-31,,,,false,41706000000,,
+RevenueFromContractWithCustomerExcludingAssessedTax,quarter,2021-01-01,2021-03-31,,,,false,41706000000,,
+RevenueFromContractWithCustomerExcludingAssessedTax,quarter,2021-01-01,2021-03-31,,,,false,41706000000,,
+RevenueFromContractWithCustomerExcludingAssessedTax,quarter,2021-01-01,2021-03-31,,,,false,41706000000,,
+RevenueFromContractWithCustomerExcludingAssessedTax,quarter,2021-01-01,2021-03-31,,msft:DevicesMember,srt:ProductOrServiceAxis,false,1599000000,,Devices
+RevenueFromContractWithCustomerExcludingAssessedTax,quarter,2021-01-01,2021-03-31,,msft:EnterpriseServicesMember,srt:ProductOrServiceAxis,false,1803000000,,Enterprise Services
+RevenueFromContractWithCustomerExcludingAssessedTax,quarter,2021-01-01,2021-03-31,,msft:GamingMember,srt:ProductOrServiceAxis,false,3533000000,,Gaming
+RevenueFromContractWithCustomerExcludingAssessedTax,quarter,2021-01-01,2021-03-31,,msft:LinkedInCorporationMember,srt:ProductOrServiceAxis,false,2562000000,,LinkedIn
+RevenueFromContractWithCustomerExcludingAssessedTax,quarter,2021-01-01,2021-03-31,,msft:MicrosoftCloudMember,msft:ProductsOrServicesSecondaryCategorizationAxis,false,17700000000,,Microsoft Cloud
+RevenueFromContractWithCustomerExcludingAssessedTax,quarter,2021-01-01,2021-03-31,,msft:OfficeProductsAndCloudServicesMember,srt:ProductOrServiceAxis,false,10016000000,,Office Products and Cloud Services
+RevenueFromContractWithCustomerExcludingAssessedTax,quarter,2021-01-01,2021-03-31,,msft:OtherProductsAndServicesMember,srt:ProductOrServiceAxis,false,1125000000,,Other
+RevenueFromContractWithCustomerExcludingAssessedTax,quarter,2021-01-01,2021-03-31,,msft:SearchAndNewsAdvertisingMember,srt:ProductOrServiceAxis,false,2401000000,,Search and News Advertising
+RevenueFromContractWithCustomerExcludingAssessedTax,quarter,2021-01-01,2021-03-31,,msft:ServerProductsAndCloudServicesMember,srt:ProductOrServiceAxis,false,13204000000,,Server Products and Cloud Services
+RevenueFromContractWithCustomerExcludingAssessedTax,quarter,2021-01-01,2021-03-31,,msft:WindowsMember,srt:ProductOrServiceAxis,false,5463000000,,Windows
+RevenueFromContractWithCustomerExcludingAssessedTax,quarter,2021-01-01,2021-03-31,,us-gaap:ProductMember,srt:ProductOrServiceAxis,false,16873000000,,Product
+RevenueFromContractWithCustomerExcludingAssessedTax,quarter,2021-01-01,2021-03-31,,us-gaap:ServiceOtherMember,srt:ProductOrServiceAxis,false,24833000000,,Service and Other
+RevenueFromContractWithCustomerExcludingAssessedTax,quarter,2021-01-01,2021-03-31,msft:IntelligentCloudMember,,,false,15118000000,Intelligent Cloud,
+RevenueFromContractWithCustomerExcludingAssessedTax,quarter,2021-01-01,2021-03-31,msft:MorePersonalComputingMember,,,false,13036000000,More Personal Computing,
+RevenueFromContractWithCustomerExcludingAssessedTax,quarter,2021-01-01,2021-03-31,msft:ProductivityAndBusinessProcessesMember,,,false,13552000000,Productivity and Business Processes,
+RevenueFromContractWithCustomerExcludingAssessedTax,nine_months,2021-07-01,2022-03-31,,,,false,146405000000,,
+RevenueFromContractWithCustomerExcludingAssessedTax,nine_months,2021-07-01,2022-03-31,,,,false,146405000000,,
+RevenueFromContractWithCustomerExcludingAssessedTax,nine_months,2021-07-01,2022-03-31,,,,false,146405000000,,
+RevenueFromContractWithCustomerExcludingAssessedTax,nine_months,2021-07-01,2022-03-31,,,,false,146405000000,,
+RevenueFromContractWithCustomerExcludingAssessedTax,nine_months,2021-07-01,2022-03-31,,msft:DevicesMember,srt:ProductOrServiceAxis,false,5410000000,,Devices
+RevenueFromContractWithCustomerExcludingAssessedTax,nine_months,2021-07-01,2022-03-31,,msft:EnterpriseServicesMember,srt:ProductOrServiceAxis,false,5505000000,,Enterprise Services
+RevenueFromContractWithCustomerExcludingAssessedTax,nine_months,2021-07-01,2022-03-31,,msft:GamingMember,srt:ProductOrServiceAxis,false,12775000000,,Gaming
+RevenueFromContractWithCustomerExcludingAssessedTax,nine_months,2021-07-01,2022-03-31,,msft:LinkedInCorporationMember,srt:ProductOrServiceAxis,false,10104000000,,LinkedIn
+RevenueFromContractWithCustomerExcludingAssessedTax,nine_months,2021-07-01,2022-03-31,,msft:MicrosoftCloudMember,msft:ProductsOrServicesSecondaryCategorizationAxis,false,66200000000,,Microsoft Cloud
+RevenueFromContractWithCustomerExcludingAssessedTax,nine_months,2021-07-01,2022-03-31,,msft:OfficeProductsAndCloudServicesMember,srt:ProductOrServiceAxis,false,33223000000,,Office Products and Cloud Services
+RevenueFromContractWithCustomerExcludingAssessedTax,nine_months,2021-07-01,2022-03-31,,msft:OtherProductsAndServicesMember,srt:ProductOrServiceAxis,false,3888000000,,Other
+RevenueFromContractWithCustomerExcludingAssessedTax,nine_months,2021-07-01,2022-03-31,,msft:SearchAndNewsAdvertisingMember,srt:ProductOrServiceAxis,false,8665000000,,Search and News Advertising
+RevenueFromContractWithCustomerExcludingAssessedTax,nine_months,2021-07-01,2022-03-31,,msft:ServerProductsAndCloudServicesMember,srt:ProductOrServiceAxis,false,48482000000,,Server Products and Cloud Services
+RevenueFromContractWithCustomerExcludingAssessedTax,nine_months,2021-07-01,2022-03-31,,msft:WindowsMember,srt:ProductOrServiceAxis,false,18353000000,,Windows
+RevenueFromContractWithCustomerExcludingAssessedTax,nine_months,2021-07-01,2022-03-31,,us-gaap:ProductMember,srt:ProductOrServiceAxis,false,54776000000,,Product
+RevenueFromContractWithCustomerExcludingAssessedTax,nine_months,2021-07-01,2022-03-31,,us-gaap:ServiceOtherMember,srt:ProductOrServiceAxis,false,91629000000,,Service and Other
+RevenueFromContractWithCustomerExcludingAssessedTax,nine_months,2021-07-01,2022-03-31,msft:IntelligentCloudMember,,,false,54342000000,Intelligent Cloud,
+RevenueFromContractWithCustomerExcludingAssessedTax,nine_months,2021-07-01,2022-03-31,msft:MorePersonalComputingMember,,,false,45299000000,More Personal Computing,
+RevenueFromContractWithCustomerExcludingAssessedTax,nine_months,2021-07-01,2022-03-31,msft:ProductivityAndBusinessProcessesMember,,,false,46764000000,Productivity and Business Processes,
+RevenueFromContractWithCustomerExcludingAssessedTax,quarter,2022-01-01,2022-03-31,,,,false,49360000000,,
+RevenueFromContractWithCustomerExcludingAssessedTax,quarter,2022-01-01,2022-03-31,,,,false,49360000000,,
+RevenueFromContractWithCustomerExcludingAssessedTax,quarter,2022-01-01,2022-03-31,,,,false,49360000000,,
+RevenueFromContractWithCustomerExcludingAssessedTax,quarter,2022-01-01,2022-03-31,,,,false,49360000000,,
+RevenueFromContractWithCustomerExcludingAssessedTax,quarter,2022-01-01,2022-03-31,,msft:DevicesMember,srt:ProductOrServiceAxis,false,1764000000,,Devices
+RevenueFromContractWithCustomerExcludingAssessedTax,quarter,2022-01-01,2022-03-31,,msft:EnterpriseServicesMember,srt:ProductOrServiceAxis,false,1891000000,,Enterprise Services
+RevenueFromContractWithCustomerExcludingAssessedTax,quarter,2022-01-01,2022-03-31,,msft:GamingMember,srt:ProductOrServiceAxis,false,3740000000,,Gaming
+RevenueFromContractWithCustomerExcludingAssessedTax,quarter,2022-01-01,2022-03-31,,msft:LinkedInCorporationMember,srt:ProductOrServiceAxis,false,3437000000,,LinkedIn
+RevenueFromContractWithCustomerExcludingAssessedTax,quarter,2022-01-01,2022-03-31,,msft:MicrosoftCloudMember,msft:ProductsOrServicesSecondaryCategorizationAxis,false,23400000000,,Microsoft Cloud
+RevenueFromContractWithCustomerExcludingAssessedTax,quarter,2022-01-01,2022-03-31,,msft:OfficeProductsAndCloudServicesMember,srt:ProductOrServiceAxis,false,11164000000,,Office Products and Cloud Services
+RevenueFromContractWithCustomerExcludingAssessedTax,quarter,2022-01-01,2022-03-31,,msft:OtherProductsAndServicesMember,srt:ProductOrServiceAxis,false,1304000000,,Other
+RevenueFromContractWithCustomerExcludingAssessedTax,quarter,2022-01-01,2022-03-31,,msft:SearchAndNewsAdvertisingMember,srt:ProductOrServiceAxis,false,2945000000,,Search and News Advertising
+RevenueFromContractWithCustomerExcludingAssessedTax,quarter,2022-01-01,2022-03-31,,msft:ServerProductsAndCloudServicesMember,srt:ProductOrServiceAxis,false,17038000000,,Server Products and Cloud Services
+RevenueFromContractWithCustomerExcludingAssessedTax,quarter,2022-01-01,2022-03-31,,msft:WindowsMember,srt:ProductOrServiceAxis,false,6077000000,,Windows
+RevenueFromContractWithCustomerExcludingAssessedTax,quarter,2022-01-01,2022-03-31,,us-gaap:ProductMember,srt:ProductOrServiceAxis,false,17366000000,,Product
+RevenueFromContractWithCustomerExcludingAssessedTax,quarter,2022-01-01,2022-03-31,,us-gaap:ServiceOtherMember,srt:ProductOrServiceAxis,false,31994000000,,Service and Other
+RevenueFromContractWithCustomerExcludingAssessedTax,quarter,2022-01-01,2022-03-31,msft:IntelligentCloudMember,,,false,19051000000,Intelligent Cloud,
+RevenueFromContractWithCustomerExcludingAssessedTax,quarter,2022-01-01,2022-03-31,msft:MorePersonalComputingMember,,,false,14520000000,More Personal Computing,
+RevenueFromContractWithCustomerExcludingAssessedTax,quarter,2022-01-01,2022-03-31,msft:ProductivityAndBusinessProcessesMember,,,false,15789000000,Productivity and Business Processes,

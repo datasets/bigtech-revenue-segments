@@ -1,0 +1,31 @@
+concept,period,start,end,segment,product,axis,consolidated,value,segment_label,product_label
+RevenueFromContractWithCustomerExcludingAssessedTax,quarter,2025-01-01,2025-03-31,,,,false,155667000000,,
+RevenueFromContractWithCustomerExcludingAssessedTax,quarter,2025-01-01,2025-03-31,,,,false,155667000000,,
+RevenueFromContractWithCustomerExcludingAssessedTax,quarter,2025-01-01,2025-03-31,,,,false,155667000000,,
+RevenueFromContractWithCustomerExcludingAssessedTax,quarter,2025-01-01,2025-03-31,,amzn:AdvertisingServicesMember,srt:ProductOrServiceAxis,false,13921000000,,Advertising services
+RevenueFromContractWithCustomerExcludingAssessedTax,quarter,2025-01-01,2025-03-31,,amzn:AmazonWebServicesMember,srt:ProductOrServiceAxis,false,29267000000,,AWS
+RevenueFromContractWithCustomerExcludingAssessedTax,quarter,2025-01-01,2025-03-31,,amzn:OnlineStoresMember,srt:ProductOrServiceAxis,false,57407000000,,Online stores
+RevenueFromContractWithCustomerExcludingAssessedTax,quarter,2025-01-01,2025-03-31,,amzn:OtherServicesMember,srt:ProductOrServiceAxis,false,1312000000,,Other
+RevenueFromContractWithCustomerExcludingAssessedTax,quarter,2025-01-01,2025-03-31,,amzn:PhysicalStoresMember,srt:ProductOrServiceAxis,false,5533000000,,Physical stores
+RevenueFromContractWithCustomerExcludingAssessedTax,quarter,2025-01-01,2025-03-31,,amzn:SubscriptionServicesMember,srt:ProductOrServiceAxis,false,11715000000,,Subscription services
+RevenueFromContractWithCustomerExcludingAssessedTax,quarter,2025-01-01,2025-03-31,,amzn:ThirdPartySellerServicesMember,srt:ProductOrServiceAxis,false,36512000000,,Third-party seller services
+RevenueFromContractWithCustomerExcludingAssessedTax,quarter,2025-01-01,2025-03-31,,us-gaap:ProductMember,srt:ProductOrServiceAxis,false,63970000000,,Net product sales
+RevenueFromContractWithCustomerExcludingAssessedTax,quarter,2025-01-01,2025-03-31,,us-gaap:ServiceMember,srt:ProductOrServiceAxis,false,91697000000,,Net service sales
+RevenueFromContractWithCustomerExcludingAssessedTax,quarter,2025-01-01,2025-03-31,amzn:AmazonWebServicesSegmentMember,,,false,29267000000,AWS,
+RevenueFromContractWithCustomerExcludingAssessedTax,quarter,2025-01-01,2025-03-31,amzn:InternationalSegmentMember,,,false,33513000000,International,
+RevenueFromContractWithCustomerExcludingAssessedTax,quarter,2025-01-01,2025-03-31,amzn:NorthAmericaSegmentMember,,,false,92887000000,North America,
+RevenueFromContractWithCustomerExcludingAssessedTax,quarter,2026-01-01,2026-03-31,,,,false,181519000000,,
+RevenueFromContractWithCustomerExcludingAssessedTax,quarter,2026-01-01,2026-03-31,,,,false,181519000000,,
+RevenueFromContractWithCustomerExcludingAssessedTax,quarter,2026-01-01,2026-03-31,,,,false,181519000000,,
+RevenueFromContractWithCustomerExcludingAssessedTax,quarter,2026-01-01,2026-03-31,,amzn:AdvertisingServicesMember,srt:ProductOrServiceAxis,false,17243000000,,Advertising services
+RevenueFromContractWithCustomerExcludingAssessedTax,quarter,2026-01-01,2026-03-31,,amzn:AmazonWebServicesMember,srt:ProductOrServiceAxis,false,37587000000,,AWS
+RevenueFromContractWithCustomerExcludingAssessedTax,quarter,2026-01-01,2026-03-31,,amzn:OnlineStoresMember,srt:ProductOrServiceAxis,false,64254000000,,Online stores
+RevenueFromContractWithCustomerExcludingAssessedTax,quarter,2026-01-01,2026-03-31,,amzn:OtherServicesMember,srt:ProductOrServiceAxis,false,1645000000,,Other
+RevenueFromContractWithCustomerExcludingAssessedTax,quarter,2026-01-01,2026-03-31,,amzn:PhysicalStoresMember,srt:ProductOrServiceAxis,false,5785000000,,Physical stores
+RevenueFromContractWithCustomerExcludingAssessedTax,quarter,2026-01-01,2026-03-31,,amzn:SubscriptionServicesMember,srt:ProductOrServiceAxis,false,13427000000,,Subscription services
+RevenueFromContractWithCustomerExcludingAssessedTax,quarter,2026-01-01,2026-03-31,,amzn:ThirdPartySellerServicesMember,srt:ProductOrServiceAxis,false,41578000000,,Third-party seller services
+RevenueFromContractWithCustomerExcludingAssessedTax,quarter,2026-01-01,2026-03-31,,us-gaap:ProductMember,srt:ProductOrServiceAxis,false,71304000000,,Net product sales
+RevenueFromContractWithCustomerExcludingAssessedTax,quarter,2026-01-01,2026-03-31,,us-gaap:ServiceMember,srt:ProductOrServiceAxis,false,110215000000,,Net service sales
+RevenueFromContractWithCustomerExcludingAssessedTax,quarter,2026-01-01,2026-03-31,amzn:AmazonWebServicesSegmentMember,,,false,37587000000,AWS,
+RevenueFromContractWithCustomerExcludingAssessedTax,quarter,2026-01-01,2026-03-31,amzn:InternationalSegmentMember,,,false,39789000000,International,
+RevenueFromContractWithCustomerExcludingAssessedTax,quarter,2026-01-01,2026-03-31,amzn:NorthAmericaSegmentMember,,,false,104143000000,North America,
