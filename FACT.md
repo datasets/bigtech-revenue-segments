@@ -1,10 +1,10 @@
 # Fact check: bigtech-revenue-segments
 
-Claim (README "What stands out"): Comparing each still-reported segment or product line at its company's latest archived quarter with the same fiscal quarter twelve quarters earlier, and requiring at least $1 billion of quarterly revenue at the start, Nvidia Data Center ranks first: $10,323 million to $89,023 million, or 8.6 times, between the quarters ending 30 July 2023 and 26 July 2026. Nvidia's Compute & Networking segment ranks second at 8.5 times. Alphabet's Google Cloud segment ranks third at 3.7 times, from $8,411 million in Q3 2023 to $30,709 million in Q3 2026. No `break_before` flags occur in these three comparison windows.
+Claim (README "What stands out"): Nvidia Data Center had the fastest three-year growth among business lines still reported in each company's latest archived quarter, counting only lines with at least $1 billion of revenue in the same quarter three years earlier. Its quarterly revenue rose from $10,323 million in the quarter ending 30 July 2023 to $89,023 million in the quarter ending 26 July 2026, 8.6 times as much. Nvidia's Compute & Networking segment ranks second at 8.5 times. Alphabet's Google Cloud segment ranks third at 3.7 times, from $8,411 million in Q3 2023 to $30,709 million in Q3 2026. No `break_before` flags occur in these three comparison windows.
 
 "Still reported" = the series reaches its company's latest quarter. Other numbers in README and PACK reproduced below: row counts, the headline table, year-earlier values, the corrected Alphabet Google segment quarters, the Nvidia Data Center aggregate comparatives, the segment-versus-total check and the Nvidia annual coverage. The Q4 rejection breakdown and concept-conflict count come from `node scripts/build.mjs --verbose` (second command).
 
-Correction (29 November 2026, after an independent fact check): the first build took Alphabet's Google segment "other revenues" (tagged `RevenueFromContractWithCustomerExcludingAssessedTax` on the segment member) instead of the segment's full revenue (`Revenues`) in its 2017-2019 10-Qs, so 2017 Q1 to 2019 Q3 Google segment values were wrong and two derived Q4s exceeded Alphabet's total. The build now takes `Revenues` where the two concepts disagree and fails if any segment or product row exceeds its company's total.
+Correction (29 November 2026, after an independent fact check): the first build took Alphabet's Google segment "other revenues" (tagged `RevenueFromContractWithCustomerExcludingAssessedTax` on the segment member) instead of the segment's full revenue (`Revenues`) in its 2018-2019 10-Qs, so 2017 Q1 to 2019 Q3 Google segment values were wrong and two derived Q4s exceeded Alphabet's total. The build now takes `Revenues` where the two concepts disagree and fails if any segment or product row exceeds its company's total. A second check (same day) found that the restored 2019 Q4s for Google, Google properties and Google Network subtracted original 2019 nine-month figures (with hedging) from FY2019 10-K annual figures (without hedging); the build now rejects such pairs, leaves those Q4s out, takes their 2019 Q1 to Q3 from the 2020 10-Q comparatives, and fails if any derived Q4 mixes bases. It also no longer marks basis breaks between quarters of one fiscal year taken from the same year's filings (e.g. Alphabet's 2017 quarters).
 
 Recompute (run in the dataset root; Node 18+, no dependencies):
 
@@ -39,13 +39,13 @@ Output:
 
 ```
 {
-  quarterlyRows: 2474,
+  quarterlyRows: 2471,
   series: 90,
   annualRows: 691,
   auditFacts: 6197,
   auditFilings: 247,
-  derivedQ4: 568,
-  quarterlyBreaks: 89,
+  derivedQ4: 565,
+  quarterlyBreaks: 24,
   annualBreaks: 26,
   headlineSeries: 13
 }
@@ -54,7 +54,7 @@ Three-year growth to each company's latest quarter (lines still reported, >= $1b
   8.49 | Nvidia | Compute & Networking | segment | FY2024Q2 to 2023-07-30 | 10402 | FY2027Q2 to 2026-07-26 | 88299 | breaks in window: 0
   3.65 | Alphabet | Google Cloud | segment | FY2023Q3 to 2023-09-30 | 8411 | FY2026Q3 to 2026-09-30 | 30709 | breaks in window: 0
   2.55 | Nvidia | Graphics | segment | FY2024Q2 to 2023-07-30 | 3105 | FY2027Q2 to 2026-07-26 | 7922 | breaks in window: 0
-  2.00 | Microsoft | Microsoft Cloud | product | FY2024Q1 to 2023-09-30 | 31900 | FY2027Q1 to 2026-09-30 | 63900 | breaks in window: 2
+  2.00 | Microsoft | Microsoft Cloud | product | FY2024Q1 to 2023-09-30 | 31900 | FY2027Q1 to 2026-09-30 | 63900 | breaks in window: 0
 Headline series, latest quarter (value, same quarter a year earlier):
   Alphabet | Google Cloud | FY2026 Q3 to 2026-09-30 | 30709 | 15157
   Alphabet | Google Search & other | FY2026 Q3 to 2026-09-30 | 63350 | 56567
@@ -83,10 +83,9 @@ Alphabet Google segment (goog:GoogleInc.Member) quarters, value / Alphabet total
   2018 Q2 32512 / 32657 
   2018 Q3 33594 / 33740 
   2018 Q4 39122 / 39276 (derived)
-  2019 Q1 36169 / 36339 
-  2019 Q2 38782 / 38944 
-  2019 Q3 40344 / 40499 
-  2019 Q4 45448 / 46075 (derived)
+  2019 Q1 36032 / 36339 
+  2019 Q2 38674 / 38944 
+  2019 Q3 40225 / 40499 
   2020 Q1 40975 / 41159 
   2020 Q2 37998 / 38297 
   2020 Q3 46017 / 46173 
@@ -95,6 +94,7 @@ Alphabet Google segment (goog:GoogleInc.Member) quarters, value / Alphabet total
 Nvidia product lines start: annual FY2017 quarterly FY2019
    1 checked: no segment or product row exceeds its company's total revenue for the period
    1 concept conflicts resolved to Revenues: 10
+   3 rejected: full year and nine months on different bases
    3 rejected: negative
   12 rejected: only one re-cast
    4 rejected: quarters do not sum to nine months

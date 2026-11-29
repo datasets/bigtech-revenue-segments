@@ -195,6 +195,14 @@ const rejected = [];
 const quarterly = [];
 const tenKs = new Set(rows.filter((r) => r.form === "10-K").map((r) => `${r.company}|${r.filing_fy}`)); // fiscal years whose 10-K is out
 const near = (a, b) => Math.abs(a - b) <= 2;
+// The 10-K's full year and the Q3 10-Q's nine months are on different bases when a filing made after the
+// 10-K reports the same nine months at a different value: the nine-month figure was later recast while the
+// annual figure used was not (Alphabet's FY2019 10-K moved hedging out of Google revenue; its original 2019
+// 10-Qs included it, and the 2020 10-Qs recast the 2019 nine months, but no later 10-K re-reports the old
+// Google segment's year). Subtracting the two would mix measures, so the pair is rejected.
+const laterNineDiffers = (s, k, n) => (nineReports.get(s)?.get(`${n.fiscal_year}|Q1-Q3`) ?? []).filter((r) => r.filed > k.filed && !near(r.value, n.value));
+const laterYearDiffers = (s, k) => (annualReports.get(s)?.get(`${k.fiscal_year}|FY`) ?? []).some((r) => r.filed > k.filed && r.value !== k.value);
+const basisMismatch = (s, k, n) => laterNineDiffers(s, k, n).length > 0 && !laterYearDiffers(s, k);
 const seriesKeys = new Set([...quarterReports.keys(), ...nineReports.keys()]);
 for (const s of seriesKeys) {
   const years = new Set([...(quarterReports.get(s)?.keys() ?? []), ...(nineReports.get(s)?.keys() ?? [])].map((p) => p.split("|")[0]));
@@ -214,7 +222,8 @@ for (const s of seriesKeys) {
         : !near(qs.reduce((t, q) => t + q.value, 0), n.value) ? "quarters do not sum to nine months"
         : !k.segment_member !== !n.segment_member ? "tagged differently"
         : (k.value !== fulls[0].value) !== (n.value !== nines[0].value) ? "only one re-cast"
-        : k.value - n.value < 0 ? "negative" : "";
+        : k.value - n.value < 0 ? "negative"
+        : basisMismatch(s, k, n) ? "full year and nine months on different bases" : "";
       if (reason) { rejected.push(`${s}|${fy} vintage ${v}: ${k.accession} ${k.value} - ${n.accession} ${n.value} (${reason})`); continue; }
       q4s.push({ ...k, fiscal_quarter: "Q4", period_start: new Date(Date.parse(n.period_end) + 864e5).toISOString().slice(0, 10), value: k.value - n.value, derived: true, minus_accession: n.accession, year_value: k.value });
     }
@@ -236,7 +245,7 @@ function qrow(rs) {
     kind: latest.kind, series: latest.series, label_as_reported: latest.label_as_reported, parent_segment: latest.parent_segment, member: latest.member,
     value: latest.value, unit: latest.unit, derived: !!latest.derived, accession: latest.accession, filing_url: latest.filing_url, filed: latest.filed,
     minus_accession: latest.minus_accession ?? "", first_reported_value: first.value, first_reported_accession: first.accession, restated: first.value !== latest.value,
-    is_aggregate: latest.is_aggregate, headline: latest.headline, year_value: latest.year_value, _rs: rs };
+    is_aggregate: latest.is_aggregate, headline: latest.headline, year_value: latest.year_value, _vintage: latest.filing_fy, _rs: rs };
 }
 // check: fourth quarters a 10-K tags directly
 let directOk = 0, directOff = 0;
@@ -249,13 +258,22 @@ for (const q of quarterly.filter((q) => q.derived)) {
 // If a filing no later than A reported this period with a different value, B restated this period but
 // not the previous one, so the two are on different bases.
 function markBreaks(list, order) {
-  for (const [, ss] of groupBy(list, (a) => `${a.company}|${a.kind}|${a.member}`)) {
+  for (const [k, ss] of groupBy(list, (a) => `${a.company}|${a.kind}|${a.member}`)) {
     ss.sort(order);
     ss.forEach((a, i) => {
       const prev = i > 0 ? ss[i - 1] : null;
       const adjacent = prev && (a.fiscal_quarter ? qnum(a) - qnum(prev) === 1 : a.fiscal_year - prev.fiscal_year === 1);
       const older = adjacent ? a._rs.filter((r) => r.filed <= prev.filed).at(-1) : null;
-      a.break_before = !!(adjacent && prev.accession !== a.accession && older && older.value !== a.value);
+      // Quarterly: rows of one fiscal year taken from one vintage (filings of one fiscal year) are on one basis, even
+      // if each was recast from its original report (e.g. Alphabet's 2017 quarters, all with the Nest reclassification).
+      const sameVintage = !!(a.fiscal_quarter && prev && a.fiscal_year === prev.fiscal_year && a._vintage === prev._vintage);
+      // Quarterly, across vintages: also a break where a filing of a later vintage, up to this row's, re-reported the
+      // previous period (for a derived Q4, its full year) at a different value, so the previous row keeps the old
+      // basis (e.g. Alphabet 2018 Q4, with hedging, against the recast 2019 Q1, without).
+      const prevRecast = !!(adjacent && a.fiscal_quarter && prev._vintage < a._vintage && (prev.derived
+        ? (annualReports.get(k)?.get(`${prev.fiscal_year}|FY`) ?? []).some((r) => r.filing_fy > prev._vintage && r.filing_fy <= a._vintage && r.value !== prev.year_value)
+        : (quarterReports.get(k)?.get(`${prev.fiscal_year}|${prev.fiscal_quarter}`) ?? []).some((r) => r.filing_fy > prev._vintage && r.filing_fy <= a._vintage && !near(r.value, prev.value))));
+      a.break_before = !!(adjacent && !sameVintage && prev.accession !== a.accession && ((older && older.value !== a.value) || prevRecast));
     });
   }
 }
@@ -305,13 +323,22 @@ for (const [list, pk] of [[quarterly, (a) => `${a.company}|${a.period_start}|${a
     if (a.kind !== "total" && t !== undefined && a.value > t) overTotal.push(`${a.company} ${a.kind} ${a.series} FY${a.fiscal_year} ${a.fiscal_quarter ?? "FY"}: ${a.value} > total ${t}`);
   }
 }
+// Sanity check: every derived Q4 subtracts a nine-month figure on the same basis as the full year: no filing made
+// after the 10-K re-reports those nine months at a different value unless a later 10-K also re-reports the year.
+const mixedQ4 = quarterly.filter((q) => q.derived).filter((q) => {
+  const s = `${q.company}|${q.kind}|${q.member}`, k = { fiscal_year: q.fiscal_year, filed: q.filed, value: q.year_value };
+  const n = (nineReports.get(s)?.get(`${q.fiscal_year}|Q1-Q3`) ?? []).find((r) => r.accession === q.minus_accession);
+  return !n || basisMismatch(s, k, n);
+});
+if (mixedQ4.length) { console.error(`FAIL: ${mixedQ4.length} derived Q4s mix bases:\n  ` + mixedQ4.map((q) => `${q.company} ${q.series} FY${q.fiscal_year}`).join("\n  ")); process.exit(1); }
+console.log(`checked: all ${quarterly.filter((q) => q.derived).length} derived Q4s subtract nine months on the full year's basis`);
 if (overTotal.length) { console.error(`FAIL: ${overTotal.length} rows exceed their company's total revenue:\n  ` + overTotal.join("\n  ")); process.exit(1); }
 console.log(`checked: no segment or product row exceeds its company's total revenue for the period`);
 if (conceptConflicts.length) console.log(`concept conflicts resolved to Revenues: ${conceptConflicts.length}`);
 
 // ---- write
 mkdirSync(OUT, { recursive: true });
-const strip = (list) => list.map(({ _rs, ...r }) => r);
+const strip = (list) => list.map(({ _rs, _vintage, ...r }) => r);
 const qcols = ["company", "fiscal_year", "fiscal_quarter", "period_start", "period_end", "kind", "series", "label_as_reported", "parent_segment", "member", "value", "unit",
   "derived", "accession", "filing_url", "filed", "minus_accession", "first_reported_value", "first_reported_accession", "restated", "is_aggregate", "headline", "break_before"];
 const acols = ["company", "fiscal_year", "fiscal_year_end", "kind", "series", "label_as_reported", "parent_segment", "member", "value", "unit", "accession", "filing_url", "filed",
