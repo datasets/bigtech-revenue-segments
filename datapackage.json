@@ -1,7 +1,7 @@
 {
   "name": "bigtech-revenue-segments",
-  "title": "Big Tech Revenue by Segment and Product, Quarterly and Annual (Apple, Alphabet, Amazon, Microsoft, Meta, Nvidia)",
-  "description": "Quarterly and annual revenue of Apple, Alphabet, Amazon, Microsoft, Meta and Nvidia, in total and by business segment and product or service line, exactly as each company tags it in the XBRL data of its 10-Q and 10-K filings with the US SEC, from fiscal 2016 to the latest quarter. Quarterly values are selected by documented filing-vintage rules, which can retain an older report to keep a consistent full-year basis; annual values are from the most recent 10-K. Each row keeps the earliest reported value available in the archive and cites the filing's accession number and URL. Updated quarterly from SEC EDGAR.",
+  "title": "Big Tech Revenue by Business Line: Apple, Alphabet, Amazon, Microsoft, Meta, Nvidia",
+  "description": "Nvidia's data-centre sales grew 25-fold in three and a half years, to $89 billion in the quarter to July 2026. Quarterly and annual revenue of Apple, Alphabet, Amazon, Microsoft, Meta and Nvidia, in total and by business line, from their filings with the US SEC since 2016.",
   "version": "1.0.0",
   "status": "monitored",
   "homepage": "https://github.com/datasets/bigtech-revenue-segments",
@@ -560,7 +560,7 @@
   "views": [
     {
       "name": "nvidia-data-center",
-      "title": "Nvidia Data Center revenue by fiscal quarter (USD millions)",
+      "title": "Nvidia's data-centre sales grew 25-fold in three and a half years",
       "resources": [
         "revenue-quarterly"
       ],
@@ -571,52 +571,122 @@
         "transform": [
           {
             "filter": "datum.company === 'Nvidia' && datum.series === 'Data Center'"
+          },
+          {
+            "calculate": "datum.value / 1000",
+            "as": "billions"
           }
         ],
-        "mark": {
-          "type": "bar"
-        },
-        "encoding": {
-          "x": {
-            "field": "period_end",
-            "type": "temporal",
-            "axis": {
-              "title": "Quarter ending"
+        "layer": [
+          {
+            "mark": {
+              "type": "area",
+              "color": "#111827",
+              "opacity": 0.06
+            },
+            "encoding": {
+              "x": {
+                "field": "period_end",
+                "type": "temporal",
+                "axis": {
+                  "title": null,
+                  "format": "%Y",
+                  "tickCount": {
+                    "interval": "year",
+                    "step": 1
+                  }
+                }
+              },
+              "y": {
+                "field": "billions",
+                "type": "quantitative"
+              }
             }
           },
-          "y": {
-            "field": "value",
-            "type": "quantitative",
-            "axis": {
-              "title": "Revenue, USD millions"
+          {
+            "mark": {
+              "type": "line",
+              "color": "#111827",
+              "strokeWidth": 2
+            },
+            "encoding": {
+              "x": {
+                "field": "period_end",
+                "type": "temporal",
+                "axis": {
+                  "title": null,
+                  "format": "%Y",
+                  "tickCount": {
+                    "interval": "year",
+                    "step": 1
+                  }
+                }
+              },
+              "y": {
+                "field": "billions",
+                "type": "quantitative",
+                "axis": {
+                  "title": "Revenue per quarter, $ billion"
+                }
+              },
+              "tooltip": [
+                {
+                  "field": "fiscal_year",
+                  "type": "quantitative",
+                  "format": "d",
+                  "title": "Fiscal year"
+                },
+                {
+                  "field": "fiscal_quarter",
+                  "type": "nominal",
+                  "title": "Quarter"
+                },
+                {
+                  "field": "period_end",
+                  "type": "temporal",
+                  "format": "%d %b %Y",
+                  "title": "Quarter ending"
+                },
+                {
+                  "field": "billions",
+                  "type": "quantitative",
+                  "format": ",.1f",
+                  "title": "$ billion"
+                }
+              ]
             }
           },
-          "tooltip": [
-            {
-              "field": "fiscal_year",
-              "type": "quantitative",
-              "format": "d",
-              "title": "Fiscal year"
+          {
+            "transform": [
+              {
+                "filter": "datum.fiscal_year == 2027 && datum.fiscal_quarter == 'Q2'"
+              }
+            ],
+            "mark": {
+              "type": "text",
+              "align": "right",
+              "dx": -6,
+              "dy": -4,
+              "fontSize": 11,
+              "color": "#555"
             },
-            {
-              "field": "fiscal_quarter",
-              "type": "nominal",
-              "title": "Quarter"
-            },
-            {
-              "field": "period_end",
-              "type": "temporal",
-              "title": "Quarter ending"
-            },
-            {
-              "field": "value",
-              "type": "quantitative",
-              "format": ",",
-              "title": "USD millions"
+            "encoding": {
+              "x": {
+                "field": "period_end",
+                "type": "temporal"
+              },
+              "y": {
+                "field": "billions",
+                "type": "quantitative"
+              },
+              "text": {
+                "value": "Jul 2026: $89 billion"
+              }
             }
-          ]
-        }
-      }
+          }
+        ]
+      },
+      "description": "Nvidia's Data Center revenue each fiscal quarter, in billions of US dollars: under $4 billion in the quarter to January 2023, $89 billion in the quarter to July 2026."
     }
   ]
 }
