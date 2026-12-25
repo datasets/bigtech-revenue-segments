@@ -1,0 +1,41 @@
+concept,period,start,end,segment,product,axis,consolidated,value,segment_label,product_label
+Revenues,nine_months,2025-01-27,2025-10-26,,,,false,147811000000,,
+Revenues,nine_months,2025-01-27,2025-10-26,,,,true,147811000000,,
+Revenues,nine_months,2025-01-27,2025-10-26,,,,false,147811000000,,
+Revenues,nine_months,2025-01-27,2025-10-26,,,,false,147811000000,,
+Revenues,nine_months,2025-01-27,2025-10-26,,nvda:AICloudsIndustrialEnterpriseMember,srt:ProductOrServiceAxis,false,49855000000,,"AI Clouds, Industrial, & Enterprise"
+Revenues,nine_months,2025-01-27,2025-10-26,,nvda:DataCenterMember,srt:ProductOrServiceAxis,false,131423000000,,Data Center
+Revenues,nine_months,2025-01-27,2025-10-26,,nvda:EdgeComputingMember,srt:ProductOrServiceAxis,false,16388000000,,Edge Computing
+Revenues,nine_months,2025-01-27,2025-10-26,,nvda:HyperscaleMember,srt:ProductOrServiceAxis,false,81568000000,,Hyperscale
+Revenues,nine_months,2025-01-27,2025-10-26,nvda:ComputeAndNetworkingSegmentMember,,,true,131828000000,Compute & Networking,
+Revenues,nine_months,2025-01-27,2025-10-26,nvda:GraphicsSegmentMember,,,true,15983000000,Graphics,
+Revenues,quarter,2025-07-28,2025-10-26,,,,false,57006000000,,
+Revenues,quarter,2025-07-28,2025-10-26,,,,true,57006000000,,
+Revenues,quarter,2025-07-28,2025-10-26,,,,false,57006000000,,
+Revenues,quarter,2025-07-28,2025-10-26,,,,false,57006000000,,
+Revenues,quarter,2025-07-28,2025-10-26,,nvda:AICloudsIndustrialEnterpriseMember,srt:ProductOrServiceAxis,false,16075000000,,"AI Clouds, Industrial, & Enterprise"
+Revenues,quarter,2025-07-28,2025-10-26,,nvda:DataCenterMember,srt:ProductOrServiceAxis,false,51215000000,,Data Center
+Revenues,quarter,2025-07-28,2025-10-26,,nvda:EdgeComputingMember,srt:ProductOrServiceAxis,false,5791000000,,Edge Computing
+Revenues,quarter,2025-07-28,2025-10-26,,nvda:HyperscaleMember,srt:ProductOrServiceAxis,false,35140000000,,Hyperscale
+Revenues,quarter,2025-07-28,2025-10-26,nvda:ComputeAndNetworkingSegmentMember,,,true,50908000000,Compute & Networking,
+Revenues,quarter,2025-07-28,2025-10-26,nvda:GraphicsSegmentMember,,,true,6098000000,Graphics,
+Revenues,nine_months,2026-01-26,2026-10-25,,,,false,293681000000,,
+Revenues,nine_months,2026-01-26,2026-10-25,,,,true,293681000000,,
+Revenues,nine_months,2026-01-26,2026-10-25,,,,false,293681000000,,
+Revenues,nine_months,2026-01-26,2026-10-25,,,,false,293681000000,,
+Revenues,nine_months,2026-01-26,2026-10-25,,nvda:AICloudsIndustrialEnterpriseMember,srt:ProductOrServiceAxis,false,119982000000,,"AI Clouds, Industrial, & Enterprise"
+Revenues,nine_months,2026-01-26,2026-10-25,,nvda:DataCenterMember,srt:ProductOrServiceAxis,false,271879000000,,Data Center
+Revenues,nine_months,2026-01-26,2026-10-25,,nvda:EdgeComputingMember,srt:ProductOrServiceAxis,false,21802000000,,Edge Computing
+Revenues,nine_months,2026-01-26,2026-10-25,,nvda:HyperscaleMember,srt:ProductOrServiceAxis,false,151897000000,,Hyperscale
+Revenues,nine_months,2026-01-26,2026-10-25,nvda:ComputeAndNetworkingSegmentMember,,,true,268820000000,Compute & Networking,
+Revenues,nine_months,2026-01-26,2026-10-25,nvda:GraphicsSegmentMember,,,true,24861000000,Graphics,
+Revenues,quarter,2026-07-27,2026-10-25,,,,false,115844000000,,
+Revenues,quarter,2026-07-27,2026-10-25,,,,true,115844000000,,
+Revenues,quarter,2026-07-27,2026-10-25,,,,false,115844000000,,
+Revenues,quarter,2026-07-27,2026-10-25,,,,false,115844000000,,
+Revenues,quarter,2026-07-27,2026-10-25,,nvda:AICloudsIndustrialEnterpriseMember,srt:ProductOrServiceAxis,false,47474000000,,"AI Clouds, Industrial, & Enterprise"
+Revenues,quarter,2026-07-27,2026-10-25,,nvda:DataCenterMember,srt:ProductOrServiceAxis,false,107610000000,,Data Center
+Revenues,quarter,2026-07-27,2026-10-25,,nvda:EdgeComputingMember,srt:ProductOrServiceAxis,false,8234000000,,Edge Computing
+Revenues,quarter,2026-07-27,2026-10-25,,nvda:HyperscaleMember,srt:ProductOrServiceAxis,false,60136000000,,Hyperscale
+Revenues,quarter,2026-07-27,2026-10-25,nvda:ComputeAndNetworkingSegmentMember,,,true,105970000000,Compute & Networking,
+Revenues,quarter,2026-07-27,2026-10-25,nvda:GraphicsSegmentMember,,,true,9874000000,Graphics,

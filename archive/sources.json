@@ -1,5 +1,5 @@
 {
-  "retrieved": "2026-11-29",
+  "retrieved": "2026-12-25",
   "user_agent": "DataHub Research hello@datahub.io",
   "submissions": [
     "https://data.sec.gov/submissions/CIK0000320193.json",
@@ -9,6 +9,6 @@
     "https://data.sec.gov/submissions/CIK0000789019.json",
     "https://data.sec.gov/submissions/CIK0001045810.json"
   ],
-  "filings": 247,
-  "extracts": 247
+  "filings": 248,
+  "extracts": 248
 }
